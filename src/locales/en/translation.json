@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "home",
+    "skills": "skills",
+    "projects": "projects",
+    "contacts": "contacts"
+  },
+  "hero": {
+    "title": "Lintang Luthfiantoni — Mobile Developer | React Developer | Front-end Engineer",
+    "desc": "Mobile & Front-End Developer with 5+ years building cross-platform apps using React Native, React JS, and TypeScript. Skilled in performance optimization, state management (Redux, Zustand), API integration, CI/CD, and Agile collaboration.",
+    "cta": "Contact me"
+  },
+  "quote": {
+    "text": "Anyone can write code that a computer understands. Great programmers write code that humans can understand.",
+    "author": "Martin Fowler"
+  },
+  "sections": {
+    "viewAll": "View all →",
+    "skills": "skills",
+    "projects": "projects",
+    "contacts": "contacts"
+  },
+  "projects": {
+    "repo": "Repo",
+    "demo": "Demo",
+    "items": {
+      "jod": {
+        "title": "Jod",
+        "desc": "Real-time job-matching platform connecting freelance job seekers with businesses."
+      },
+      "getride-car": {
+        "title": "Get&Ride: Car Rental",
+        "desc": "Cross-platform car rental app supporting multiple service categories with chat and order management."
+      },
+      "getride-driver": {
+        "title": "Get&Ride: Driver",
+        "desc": "Driver companion app for task management, wallet, and real-time job updates."
+      },
+      "aroma-medan": {
+        "title": "Aroma Medan",
+        "desc": "E-commerce & food delivery app for specialty products with real-time tracking and analytics."
+      },
+      "sis": {
+        "title": "Service Information System (SIS)",
+        "desc": "Comprehensive platform for service operations, assignments, inventory, and automated reports."
+      }
+    }
+  },
+  "contacts": {
+    "sayHello": "Say hello →",
+    "email": {
+      "title": "Email",
+      "desc": "Want to discuss a project or collaborate? Send a message anytime.",
+      "send": "Send an email"
+    },
+    "socials": {
+      "title": "Socials",
+      "desc": "Connect via professional platforms and public repositories."
+    }
+  },
+  "skills": {
+    "items": {
+      "languages": {
+        "title": "Languages",
+        "desc": "Fundamental programming & web languages."
+      },
+      "frameworks": {
+        "title": "Frameworks & Libraries",
+        "desc": "Core stack for mobile & web development."
+      },
+      "database": {
+        "title": "Database",
+        "desc": "Relational & realtime data stores."
+      },
+      "tools": {
+        "title": "Tools",
+        "desc": "Daily drivers for development & delivery."
+      },
+      "others": {
+        "title": "Others",
+        "desc": "Practices and architectures."
+      }
+    }
+  }
+}

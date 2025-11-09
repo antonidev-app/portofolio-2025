@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "home",
+    "skills": "skills",
+    "projects": "projects",
+    "contacts": "contacts"
+  },
+  "hero": {
+    "title": "Lintang Luthfiantoni — Mobile Developer | React Developer | Front-end Engineer",
+    "desc": "Mobile & Front-End Developer dengan 5+ tahun pengalaman membangun aplikasi lintas platform menggunakan React Native, React JS, dan TypeScript. Terampil dalam optimasi performa, state management (Redux, Zustand), integrasi API, serta CI/CD dan kolaborasi Agile.",
+    "cta": "Hubungi saya"
+  },
+  "quote": {
+    "text": "Siapa pun bisa menulis kode yang dipahami komputer. Programmer hebat menulis kode yang dipahami manusia.",
+    "author": "Martin Fowler"
+  },
+  "sections": {
+    "viewAll": "Lihat semua →",
+    "skills": "skills",
+    "projects": "projects",
+    "contacts": "contacts"
+  },
+  "projects": {
+    "repo": "Repo",
+    "demo": "Demo",
+    "items": {
+      "jod": {
+        "title": "Jod",
+        "desc": "Platform pencocokan pekerjaan secara real-time yang menghubungkan pencari kerja lepas dengan bisnis."
+      },
+      "getride-car": {
+        "title": "Get&Ride: Car Rental",
+        "desc": "Aplikasi sewa mobil lintas platform yang mendukung banyak kategori layanan dengan chat dan manajemen pesanan."
+      },
+      "getride-driver": {
+        "title": "Get&Ride: Driver",
+        "desc": "Aplikasi pendamping pengemudi untuk manajemen tugas, dompet, dan pembaruan pekerjaan real-time."
+      },
+      "aroma-medan": {
+        "title": "Aroma Medan",
+        "desc": "Aplikasi e-commerce & pengantaran makanan untuk produk spesial dengan pelacakan real-time dan analitik."
+      },
+      "sis": {
+        "title": "Sistem Informasi Servis (SIS)",
+        "desc": "Platform komprehensif untuk operasi layanan, penugasan, inventaris, dan laporan otomatis."
+      }
+    }
+  },
+  "contacts": {
+    "sayHello": "Sapa saya →",
+    "email": {
+      "title": "Email",
+      "desc": "Ingin berdiskusi proyek atau kolaborasi? Kirim pesan kapan saja.",
+      "send": "Kirim email"
+    },
+    "socials": {
+      "title": "Sosial",
+      "desc": "Terhubung lewat platform profesional dan repositori publik."
+    }
+  },
+  "skills": {
+    "items": {
+      "languages": {
+        "title": "Bahasa",
+        "desc": "Bahasa pemrograman & web dasar."
+      },
+      "frameworks": {
+        "title": "Framework & Library",
+        "desc": "Stack inti untuk pengembangan mobile & web."
+      },
+      "database": {
+        "title": "Basis Data",
+        "desc": "Penyimpanan data relasional & realtime."
+      },
+      "tools": {
+        "title": "Peralatan",
+        "desc": "Peralatan harian untuk development & delivery."
+      },
+      "others": {
+        "title": "Lainnya",
+        "desc": "Praktik dan arsitektur."
+      }
+    }
+  }
+}
