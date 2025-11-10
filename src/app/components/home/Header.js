@@ -51,7 +51,7 @@ export default function Header() {
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
-        <a href="#home" className="flex items-center gap-2 text-base font-semibold text-white" onClick={() => setIsMenuOpen(false)}>
+        <a href="/" className="flex items-center gap-2 text-base font-semibold text-white" onClick={() => setIsMenuOpen(false)}>
           &lt;AntoniDev /&gt;
         </a>
 
