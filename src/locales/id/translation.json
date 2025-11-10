@@ -18,7 +18,9 @@
     "viewAll": "Lihat semua →",
     "skills": "skills",
     "projects": "projects",
-    "contacts": "contacts"
+    "contacts": "contacts",
+    "realWorldProjects": "real-world-projects",
+    "personalProjects": "project-pribadi"
   },
   "projects": {
     "repo": "Repo",

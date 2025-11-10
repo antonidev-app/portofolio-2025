@@ -43,7 +43,7 @@ export default function ProjectsSection() {
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.projects')}
         </h2>
-        <a href="#" className="text-zinc-400 hover:text-white text-sm">{t('sections.viewAll')}</a>
+        <a href="/projects" className="text-zinc-400 hover:text-white text-sm">{t('sections.viewAll')}</a>
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
