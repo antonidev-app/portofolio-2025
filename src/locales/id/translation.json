@@ -20,7 +20,8 @@
     "projects": "projects",
     "contacts": "contacts",
     "realWorldProjects": "real-world-projects",
-    "personalProjects": "project-pribadi"
+    "personalProjects": "project-pribadi",
+    "certificates": "sertifikasi"
   },
   "projects": {
     "repo": "Repo",

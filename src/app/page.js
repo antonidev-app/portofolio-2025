@@ -8,6 +8,7 @@ import SkillsSection from "./components/home/SkillsSection";
 import ProjectsSection from "./components/home/ProjectsSection";
 import ContactsSection from "./components/home/ContactsSection";
 import Footer from "./components/home/Footer";
+import Script from "next/script";
 
 export default function Home() {
   return (
@@ -24,6 +25,25 @@ export default function Home() {
       </main>
 
       <Footer />
+
+      <Script
+        id="person-jsonld"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Lintang Luthfiantoni",
+            "url": "https://yourdomain.com",
+            "jobTitle": "Mobile & Front-End Developer",
+            "knowsAbout": ["React Native", "React", "TypeScript", "CI/CD", "Firebase"],
+            "sameAs": [
+              "https://github.com/antoniluthfi",
+              "https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/"
+            ]
+          })
+        }}
+      />
     </div>
   );
 }
