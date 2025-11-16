@@ -52,12 +52,11 @@ export default function CertificatesSection() {
 
             <div className="p-4">
               <div className="flex items-center justify-between">
-                <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{c.slug}</span>
+                <h3 className="text-lg font-semibold text-white">
+                  {c.title}
+                </h3>
                 <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
               </div>
-              <h3 className="text-lg font-semibold text-white">
-                {c.title}
-              </h3>
               <p className="mt-2 text-sm text-zinc-400">
                 {c.issuer} • {c.issueDate}
               </p>
