@@ -46,6 +46,10 @@
       "sis": {
         "title": "Sistem Informasi Servis (SIS)",
         "desc": "Platform komprehensif untuk operasi layanan, penugasan, inventaris, dan laporan otomatis."
+      },
+      "atma-education": {
+        "title": "Atma Education",
+        "desc": "Layanan les privat untuk siswa SD, SMP, dan SMA, menawarkan pengajaran online dan offline untuk memberikan opsi pembelajaran yang fleksibel."
       }
     }
   },

@@ -46,6 +46,10 @@
       "sis": {
         "title": "Service Information System (SIS)",
         "desc": "Comprehensive platform for service operations, assignments, inventory, and automated reports."
+      },
+      "atma-education": {
+        "title": "Atma Education",
+        "desc": "A private tutoring service for elementary, middle, and high school students, offering both online and offline lessons to provide flexible learning options."
       }
     }
   },

@@ -34,7 +34,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "Person",
             "name": "Lintang Luthfiantoni",
-            "url": "https://yourdomain.com",
+            "url": "https://antonidev-portofolio.vercel.app",
             "jobTitle": "Mobile & Front-End Developer",
             "knowsAbout": ["React Native", "React", "TypeScript", "CI/CD", "Firebase"],
             "sameAs": [

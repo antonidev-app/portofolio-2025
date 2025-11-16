@@ -8,23 +8,17 @@ import { projects } from "../../../data/projects";
 function projectImage(slug) {
   switch (slug) {
     case "jod":
-      return "/globe.svg";
+      return "/images/jod.png";
     case "getride-car":
-      return "/window.svg";
+      return "/images/get-ride-car-rental.png";
     case "getride-driver":
-      return "/file.svg";
+      return "/images/get-ride-driver.png";
     case "aroma-medan":
-      return "/next.svg";
+      return "/images/aroma-medan.png";
     case "sis":
-      return "/vercel.svg";
-    case "movie-app":
-      return "/globe.svg";
-    case "ecommerce-ui":
-      return "/window.svg";
-    case "task-manager":
-      return "/file.svg";
-    case "portfolio":
-      return "/next.svg";
+      return "/images/sis.png";
+    case "atma-education":
+      return "/images/atma-education.png";
     default:
       return "/file.svg";
   }
@@ -84,11 +78,8 @@ export default function ProjectsSection() {
               </div>
 
               <div className="mt-4 flex gap-4 text-sm">
-                {p.repo && (
-                  <a href={p.repo} className="text-zinc-400 hover:text-white">{t('projects.repo')}</a>
-                )}
                 {p.demo && (
-                  <a href={p.demo} className="text-zinc-400 hover:text-white">{t('projects.demo')}</a>
+                  <a href={p.demo} target="_blank" className="text-zinc-400 hover:text-white">{t('projects.demo')}</a>
                 )}
               </div>
             </div>

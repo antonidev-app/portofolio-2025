@@ -13,9 +13,16 @@ export const metadata = {
   openGraph: {
     title: "Lintang Luthfiantoni — Mobile & Front-End Developer",
     description: "Portfolio: real-world apps, case studies, and technical stack.",
-    url: "https://yourdomain.com",
+    url: "https://antonidev-portofolio.vercel.app",
     siteName: "Antonidev",
-    images: [{ url: "https://yourdomain.com/og-cover.png", width: 1200, height: 630, alt: "Lintang Portfolio" }],
+    images: [
+      {
+        url: "https://antonidev-portofolio.vercel.app/og-cover.png",
+        width: 1200,
+        height: 630,
+        alt: "Lintang Portfolio"
+      }
+    ],
     locale: "en_US",
     type: "website"
   },
@@ -23,10 +30,10 @@ export const metadata = {
     card: "summary_large_image",
     title: "Lintang Luthfiantoni — Mobile & Front-End Developer",
     description: "Cross-platform apps, performance, CI/CD.",
-    images: ["https://yourdomain.com/og-cover.png"]
+    images: ["https://antonidev-portofolio.vercel.app/og-cover.png"]
   },
   alternates: {
-    canonical: "https://yourdomain.com"
+    canonical: "https://antonidev-portofolio.vercel.app"
   }
 };
 
