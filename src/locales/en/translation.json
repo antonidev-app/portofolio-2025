@@ -61,6 +61,22 @@
       }
     }
   },
+  "personalProjects": {
+    "items": {
+      "rss-kemendikbud": {
+        "title": "RSS Kemendikbud",
+        "desc": "Lightweight Node.js application that scrapes the latest announcements from the official Kemendikbud Dikti website and converts them into a valid RSS feed."
+      },
+      "sipres-mobile": {
+        "title": "Sipres Mobile",
+        "desc": "A GPS-based attendance app for university students, enabling simple check-in and check-out via smartphone with real-time synchronization to the campus system. It improves accuracy, prevents fraudulent attendance, and streamlines academic presence tracking."
+      },
+      "sipres-frontend": {
+        "title": "Sipres Frontend",
+        "desc": "A modern web interface for the Sipres Mobile app, providing a user-friendly experience for lecturers and administrators to manage student attendance records."
+      }
+    }
+  },
   "contacts": {
     "sayHello": "Say hello →",
     "email": {

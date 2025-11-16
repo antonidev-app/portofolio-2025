@@ -61,6 +61,22 @@
       }
     }
   },
+  "personalProjects": {
+    "items": {
+      "rss-kemendikbud": {
+        "title": "RSS Kemendikbud",
+        "desc": "Aplikasi Node.js ringan yang mengumpulkan pengumuman terbaru dari situs web resmi Kemendikbud Dikti dan mengubahnya menjadi feed RSS yang valid."
+      },
+      "sipres-mobile": {
+        "title": "Sipres Mobile",
+        "desc": "Aplikasi kehadiran berbasis GPS untuk mahasiswa perguruan tinggi, yang memungkinkan pendaftaran dan pencatatan kehadiran secara sederhana melalui smartphone dengan sinkronisasi real-time ke sistem kampus. Aplikasi ini meningkatkan akurasi, mencegah kecurangan dalam pencatatan kehadiran, dan mempermudah pemantauan kehadiran akademik."
+      },
+      "sipres-frontend": {
+        "title": "Sipres Frontend",
+        "desc": "Antarmuka web modern untuk aplikasi Sipres Mobile, yang menyediakan pengalaman pengguna yang ramah bagi dosen dan administrator untuk mengelola catatan kehadiran mahasiswa."
+      }
+    }
+  },
   "contacts": {
     "sayHello": "Sapa saya →",
     "email": {
