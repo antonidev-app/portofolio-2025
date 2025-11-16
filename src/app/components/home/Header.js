@@ -52,9 +52,9 @@ export default function Header() {
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
-        <a href="/" className="flex items-center gap-2 text-base font-semibold text-white" onClick={() => setIsMenuOpen(false)}>
+        <Link href="/" className="flex items-center gap-2 text-base font-semibold text-white" onClick={() => setIsMenuOpen(false)}>
           &lt;AntoniDev /&gt;
-        </a>
+        </Link>
 
         <button
           className="md:hidden inline-flex items-center justify-center h-10 w-10 rounded border border-white/20 text-zinc-300 hover:text-white hover:border-violet-500/50"

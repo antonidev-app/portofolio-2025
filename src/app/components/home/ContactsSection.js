@@ -3,6 +3,7 @@
 import { Github, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import Link from "next/link";
 
 export default function ContactsSection() {
   const { t } = useTranslation();
@@ -17,7 +18,12 @@ export default function ContactsSection() {
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.contacts')}
         </h2>
-        <a href="mailto:luthfiantoni027@gmail.com" className="text-zinc-400 hover:text-white text-sm">{t('contacts.sayHello')}</a>
+        <Link
+          href="mailto:luthfiantoni027@gmail.com"
+          className="text-zinc-400 hover:text-white text-sm"
+        >
+          {t('contacts.sayHello')}
+        </Link>
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -33,9 +39,12 @@ export default function ContactsSection() {
             {t('contacts.email.desc')}
           </p>
           <div className="mt-3">
-            <a href="mailto:luthfiantoni027@gmail.com" className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-3 py-1 text-sm text-violet-300 hover:bg-violet-500/20">
+            <Link
+              href="mailto:luthfiantoni027@gmail.com"
+              className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-3 py-1 text-sm text-violet-300 hover:bg-violet-500/20"
+            >
               {t('contacts.email.send')}
-            </a>
+            </Link>
           </div>
         </motion.article>
 
@@ -51,20 +60,22 @@ export default function ContactsSection() {
             {t('contacts.socials.desc')}
           </p>
           <div className="mt-3 flex items-center gap-4">
-            <a
+            <Link
               href="https://github.com/antoniluthfi"
+              target="_blank"
               aria-label="github"
               className="flex h-8 w-8 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20"
             >
               <Github />
-            </a>
-            <a
+            </Link>
+            <Link
               href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/"
+              target="_blank"
               aria-label="linkedin"
               className="flex h-8 w-8 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20"
             >
               <Linkedin />
-            </a>
+            </Link>
           </div>
         </motion.article>
       </div>

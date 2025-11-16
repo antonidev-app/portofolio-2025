@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { personalProjects } from "../../../data/personal-projects";
+import Link from "next/link";
 
 export default function PersonalProjectsSection() {
   const { t } = useTranslation();
@@ -36,36 +37,48 @@ export default function PersonalProjectsSection() {
 
             <div className="p-4">
               <div className="flex items-center justify-between">
-              <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{p.slug}</span>
-              <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
-            </div>
-            <h3 className="mt-2 text-lg font-semibold text-white">
-              {t(p.titleKey, { defaultValue: p.title })}
-            </h3>
+                <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{p.slug}</span>
+                <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
+              </div>
+              <h3 className="mt-2 text-lg font-semibold text-white">
+                {t(p.titleKey, { defaultValue: p.title })}
+              </h3>
 
-            <p className="mt-2 text-sm text-zinc-400">
-              {t(p.descriptionKey, { defaultValue: p.description })}
-            </p>
+              <p className="mt-2 text-sm text-zinc-400">
+                {t(p.descriptionKey, { defaultValue: p.description })}
+              </p>
 
-            <div className="mt-3 flex flex-wrap gap-2">
-              {p.tech.map((tech) => (
-                <span
+              <div className="mt-3 flex flex-wrap gap-2">
+                {p.tech.map((tech) => (
+                  <span
                     key={`${p.slug}-${tech}`}
                     className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-2 py-1 text-xs text-violet-300"
                   >
-                  {tech}
-                </span>
-              ))}
-            </div>
+                    {tech}
+                  </span>
+                ))}
+              </div>
 
-            <div className="mt-4 flex gap-4 text-sm">
-              {p.repo && (
-                <a href={p.repo} className="text-zinc-400 hover:text-white">{t('projects.repo', { defaultValue: 'Repo' })}</a>
-              )}
-              {p.demo && (
-                <a href={p.demo} className="text-zinc-400 hover:text-white">{t('projects.demo', { defaultValue: 'Demo' })}</a>
-              )}
-            </div>
+              <div className="mt-4 flex gap-4 text-sm">
+                {p.repo && (
+                  <Link
+                    href={p.repo}
+                    className="text-zinc-400 hover:text-white"
+                    target="_blank"
+                  >
+                    {t('projects.repo', { defaultValue: 'Repo' })}
+                  </Link>
+                )}
+                {p.demo && (
+                  <Link
+                    href={p.demo}
+                    className="text-zinc-400 hover:text-white"
+                    target="_blank"
+                  >
+                    {t('projects.demo', { defaultValue: 'Demo' })}
+                  </Link>
+                )}
+              </div>
             </div>
           </motion.article>
         ))}

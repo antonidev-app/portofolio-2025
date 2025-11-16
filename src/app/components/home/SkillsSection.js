@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { skills } from "../../../data/skills";
+import Link from "next/link";
 
 export default function SkillsSection() {
   const { t } = useTranslation();
@@ -17,7 +18,12 @@ export default function SkillsSection() {
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.skills')}
         </h2>
-        <a href="/skills" className="text-zinc-400 hover:text-white text-sm">{t('sections.viewAll')}</a>
+        <Link
+          href="/skills"
+          className="text-zinc-400 hover:text-white text-sm"
+        >
+          {t('sections.viewAll')}
+        </Link>
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">

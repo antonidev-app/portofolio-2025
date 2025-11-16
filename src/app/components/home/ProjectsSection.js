@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { projects } from "../../../data/projects";
+import Link from "next/link";
 
 export default function ProjectsSection() {
   const { t } = useTranslation();
@@ -20,7 +21,12 @@ export default function ProjectsSection() {
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.projects')}
         </h2>
-        <a href="/projects" className="text-zinc-400 hover:text-white text-sm">{t('sections.viewAll')}</a>
+        <Link
+          href="/projects"
+          className="text-zinc-400 hover:text-white text-sm"
+        >
+          {t('sections.viewAll')}
+        </Link>
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -70,7 +76,13 @@ export default function ProjectsSection() {
 
               <div className="mt-4 flex gap-4 text-sm">
                 {p.demo && (
-                  <a href={p.demo} target="_blank" className="text-zinc-400 hover:text-white">{t('projects.demo')}</a>
+                  <Link
+                    href={p.demo}
+                    target="_blank"
+                    className="text-zinc-400 hover:text-white"
+                  >
+                    {t('projects.demo')}
+                  </Link>
                 )}
               </div>
             </div>

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { certificates } from "../../../data/certificates";
+import Link from "next/link";
 
 export default function CertificatesSection() {
   const { t } = useTranslation();
@@ -63,14 +64,14 @@ export default function CertificatesSection() {
 
               <div className="mt-4 flex gap-4 text-sm">
                 {c.credentialUrl && (
-                  <a
+                  <Link
                     href={c.credentialUrl}
                     className="text-zinc-400 hover:text-white"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     {t('certificates.viewCredential', { defaultValue: 'View Credential' })}
-                  </a>
+                  </Link>
                 )}
               </div>
             </div>

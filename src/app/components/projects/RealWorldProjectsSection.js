@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { projects } from "../../../data/projects";
+import Link from "next/link";
 
 export default function RealWorldProjectsSection() {
   const { t } = useTranslation();
@@ -67,7 +68,13 @@ export default function RealWorldProjectsSection() {
 
               <div className="mt-4 flex gap-4 text-sm">
                 {p.demo && (
-                  <a href={p.demo} className="text-zinc-400 hover:text-white">{t('projects.demo')}</a>
+                  <Link
+                    href={p.demo}
+                    className="text-zinc-400 hover:text-white"
+                    target="_blank"
+                  >
+                    {t('projects.demo')}
+                  </Link>
                 )}
               </div>
             </div>

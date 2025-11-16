@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import Link from "next/link";
 
 export default function HeroSection() {
   const { t } = useTranslation();
@@ -34,12 +35,12 @@ export default function HeroSection() {
         </p>
 
         <div className="flex items-center gap-4">
-          <a
+          <Link
             href="#contacts"
             className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-4 py-2 text-sm font-medium text-violet-300 hover:bg-violet-500/20"
           >
             {t('hero.cta')}
-          </a>
+          </Link>
         </div>
       </motion.div>
 
