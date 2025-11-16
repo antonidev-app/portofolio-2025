@@ -17,9 +17,9 @@ export default function Sidebar() {
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >
-      <span className="h-24 w-px bg-zinc-700"></span>
-      <a className="flex h-6 w-6 items-center justify-center text-xs" href="https://github.com/antoniluthfi" aria-label="github"><Github /></a>
-      <a className="flex h-6 w-6 items-center justify-center text-xs" href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/" aria-label="linkedin"><Linkedin /></a>
+      <span className="h-24 w-px bg-white/20"></span>
+      <a className="flex h-6 w-6 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20" href="https://github.com/antoniluthfi" aria-label="github"><Github /></a>
+      <a className="flex h-6 w-6 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20" href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/" aria-label="linkedin"><Linkedin /></a>
     </motion.aside>
   );
 }

@@ -13,7 +13,7 @@ export default function Footer() {
 
   return (
     <motion.footer
-      className="mx-auto max-w-6xl px-8 py-8 mt-12 border-t border-white"
+      className="mx-auto max-w-6xl px-8 py-8 mt-12 border-t border-white/20"
       variants={fadeIn}
       initial="show"
       whileInView="show"

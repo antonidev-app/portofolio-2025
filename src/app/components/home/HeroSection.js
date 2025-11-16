@@ -36,7 +36,7 @@ export default function HeroSection() {
         <div className="flex items-center gap-4">
           <a
             href="#contacts"
-            className="inline-flex items-center border border-violet-500 px-4 py-2 text-sm font-medium hover:bg-zinc-800"
+            className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-4 py-2 text-sm font-medium text-violet-300 hover:bg-violet-500/20"
           >
             {t('hero.cta')}
           </a>

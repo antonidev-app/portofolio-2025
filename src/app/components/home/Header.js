@@ -46,7 +46,7 @@ export default function Header() {
     <>
       <motion.header
         ref={headerRef}
-        className="sticky top-0 z-50 mx-auto max-w-6xl px-8 py-6 flex items-center justify-between bg-[#1f1f29] border-b border-zinc-800/60"
+        className="sticky top-0 z-50 mx-auto max-w-6xl px-8 py-6 flex items-center justify-between bg-[#1f1f29] border-b border-white/20"
         variants={fadeIn}
         initial="show"
         whileInView="show"
@@ -57,7 +57,7 @@ export default function Header() {
         </a>
 
         <button
-          className="md:hidden inline-flex items-center justify-center h-10 w-10 rounded border border-zinc-700 text-zinc-300 hover:text-white hover:border-zinc-500"
+          className="md:hidden inline-flex items-center justify-center h-10 w-10 rounded border border-white/20 text-zinc-300 hover:text-white hover:border-violet-500/50"
           aria-label={isMenuOpen ? "Tutup menu" : "Buka menu"}
           onClick={() => setIsMenuOpen((v) => !v)}
         >
@@ -93,7 +93,7 @@ export default function Header() {
               onClick={() => setIsMenuOpen(false)}
             />
             <motion.nav
-              className="absolute left-0 right-0 bg-[#1f1f29] border-b border-zinc-800/60 px-8 py-4"
+              className="absolute left-0 right-0 bg-[#1f1f29] border-b border-white/20 px-8 py-4"
               style={{ top: menuOffset }}
               initial={{ y: -12, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
@@ -128,7 +128,7 @@ export default function Header() {
                   {isLangDropdownOpen && (
                     <div
                       role="listbox"
-                      className="absolute mt-2 w-40 rounded border border-zinc-700 bg-[#1f1f29] shadow-lg"
+                      className="absolute mt-2 w-40 rounded border border-white/20 bg-[#1f1f29] shadow-lg"
                     >
                       <button
                         role="option"

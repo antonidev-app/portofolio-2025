@@ -19,13 +19,13 @@ export default function QuoteSection() {
       viewport={{ once: true, amount: 0.2 }}
     >
       <div className="flex w-fit flex-col">
-        <div className="relative w-fit border border-white p-8 z-20">
+        <div className="relative w-fit rounded-md border border-white/20 bg-zinc-900/40 p-8 z-20">
           <p className="text-center md:text-left text-2xl leading-relaxed">
             {`“${t('quote.text')}”`}
           </p>
         </div>
 
-        <div className="relative w-fit border border-white p-4 self-end">
+        <div className="relative w-fit rounded-md border border-white/20 bg-zinc-900/40 p-4 self-end">
           <span className="text-zinc-400 text-sm">– {t('quote.author')}</span>
         </div>
       </div>

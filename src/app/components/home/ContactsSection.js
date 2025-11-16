@@ -22,7 +22,7 @@ export default function ContactsSection() {
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
         <motion.article
-          className="relative w-full border border-white p-4"
+          className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-4 overflow-hidden hover:border-violet-500/50 transition-colors"
           variants={fadeIn}
           initial="show"
           whileInView="show"
@@ -33,14 +33,14 @@ export default function ContactsSection() {
             {t('contacts.email.desc')}
           </p>
           <div className="mt-3">
-            <a href="mailto:luthfiantoni027@gmail.com" className="inline-flex items-center border border-violet-500 px-3 py-1 text-sm text-violet-400 hover:bg-zinc-800">
+            <a href="mailto:luthfiantoni027@gmail.com" className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-3 py-1 text-sm text-violet-300 hover:bg-violet-500/20">
               {t('contacts.email.send')}
             </a>
           </div>
         </motion.article>
 
         <motion.article
-          className="relative w-full border border-white p-4"
+          className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-4 overflow-hidden hover:border-violet-500/50 transition-colors"
           variants={fadeIn}
           initial="show"
           whileInView="show"
@@ -54,14 +54,14 @@ export default function ContactsSection() {
             <a
               href="https://github.com/antoniluthfi"
               aria-label="github"
-              className="flex h-8 w-8 items-center justify-center text-xs border border-violet-500 text-violet-400 hover:bg-zinc-800"
+              className="flex h-8 w-8 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20"
             >
               <Github />
             </a>
             <a
               href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/"
               aria-label="linkedin"
-              className="flex h-8 w-8 items-center justify-center text-xs border border-violet-500 text-violet-400 hover:bg-zinc-800"
+              className="flex h-8 w-8 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20"
             >
               <Linkedin />
             </a>
