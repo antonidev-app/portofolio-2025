@@ -25,7 +25,11 @@ export default function ProjectsSection() {
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
         {featuredProjects.map((p) => (
-          <motion.article key={p.slug ?? p.title} className="group relative w-full border border-white p-0 overflow-hidden" variants={fadeIn} initial="show" whileInView="show" viewport={{ once: true, amount: 0.2 }} whileHover={{ y: -4 }}>
+          <motion.article key={p.slug ?? p.title} className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-0 overflow-hidden hover:border-violet-500/50 transition-colors" variants={fadeIn} initial="show" whileInView="show" viewport={{ once: true, amount: 0.2 }} whileHover={{ y: -4 }}>
+            <div className="relative w-full h-1">
+              <div className="absolute inset-0 bg-linear-to-r from-violet-600/25 via-transparent to-transparent"></div>
+            </div>
+
             <div className="relative h-36 w-full">
               <Image
                 src={p.image}
@@ -36,12 +40,16 @@ export default function ProjectsSection() {
                 priority={false}
               />
               <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
-              <span className="absolute bottom-2 left-2 text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">
+              <span className="absolute bottom-2 left-2 inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">
                 #{p.category}
               </span>
             </div>
 
             <div className="p-4">
+              <div className="flex items-center justify-between">
+                <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{p.slug}</span>
+                <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
+              </div>
               <h3 className="text-lg font-semibold text-white">
                 {t(p.titleKey, { defaultValue: p.title })}
               </h3>
@@ -53,7 +61,7 @@ export default function ProjectsSection() {
                 {p.tech.map((tech) => (
                   <span
                     key={`${p.slug}-${tech}`}
-                    className="inline-flex items-center border border-violet-500 px-2 py-1 text-xs text-violet-400"
+                    className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-2 py-1 text-xs text-violet-300"
                   >
                     {tech}
                   </span>

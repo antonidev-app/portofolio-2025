@@ -23,21 +23,25 @@ export default function PersonalProjectsSection() {
         {personalProjects.map((p) => (
           <motion.article
             key={p.slug ?? p.title}
-            className="group w-full border border-white p-4 overflow-hidden"
+            className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-0 overflow-hidden hover:border-violet-500/50 transition-colors"
             variants={fadeIn}
             initial="show"
             whileInView="show"
             viewport={{ once: true, amount: 0.2 }}
             whileHover={{ y: -4 }}
           >
-            <div className="flex items-start justify-between">
-              <h3 className="text-lg font-semibold text-white">
-                {t(p.titleKey, { defaultValue: p.title })}
-              </h3>
-              <span className="text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">
-                #{p.slug}
-              </span>
+            <div className="relative w-full h-1">
+              <div className="absolute inset-0 bg-linear-to-r from-violet-600/25 via-transparent to-transparent"></div>
             </div>
+
+            <div className="p-4">
+              <div className="flex items-center justify-between">
+              <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{p.slug}</span>
+              <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
+            </div>
+            <h3 className="mt-2 text-lg font-semibold text-white">
+              {t(p.titleKey, { defaultValue: p.title })}
+            </h3>
 
             <p className="mt-2 text-sm text-zinc-400">
               {t(p.descriptionKey, { defaultValue: p.description })}
@@ -46,9 +50,9 @@ export default function PersonalProjectsSection() {
             <div className="mt-3 flex flex-wrap gap-2">
               {p.tech.map((tech) => (
                 <span
-                  key={`${p.slug}-${tech}`}
-                  className="inline-flex items-center border border-violet-500 px-2 py-1 text-xs text-violet-400"
-                >
+                    key={`${p.slug}-${tech}`}
+                    className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-2 py-1 text-xs text-violet-300"
+                  >
                   {tech}
                 </span>
               ))}
@@ -61,6 +65,7 @@ export default function PersonalProjectsSection() {
               {p.demo && (
                 <a href={p.demo} className="text-zinc-400 hover:text-white">{t('projects.demo', { defaultValue: 'Demo' })}</a>
               )}
+            </div>
             </div>
           </motion.article>
         ))}
