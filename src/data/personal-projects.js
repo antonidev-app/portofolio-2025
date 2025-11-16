@@ -25,5 +25,32 @@ export const personalProjects = [
     demo: "https://sipress-frontend.vercel.app",
     titleKey: "personalProjects.items.sipres-frontend.title",
     descriptionKey: "personalProjects.items.sipres-frontend.desc",
-  }
+  },
+  {
+    slug: "sipres-backend",
+    title: "Sipres Backend",
+    tech: ["JavaScript", "Node JS", "Express", "MySQL", "Sequelize"],
+    repo: "https://github.com/antoniluthfi/press-backend",
+    demo: "",
+    titleKey: "personalProjects.items.sipres-backend.title",
+    descriptionKey: "personalProjects.items.sipres-backend.desc",
+  },
+  {
+    slug: "geo-voyager",
+    title: "Geo Voyager",
+    tech: ["Kotlin", "XML", "Android Studio"],
+    repo: "https://github.com/antoniluthfi/geo-voyager",
+    demo: "",
+    titleKey: "personalProjects.items.geo-voyager.title",
+    descriptionKey: "personalProjects.items.geo-voyager.desc",
+  },
+  {
+    slug: "covera",
+    title: "Covera",
+    tech: ["TypeScript", "Next JS", "Socket.io", "Prisma", "Tailwind CSS", "MySQL"],
+    repo: "https://github.com/antoniluthfi/covera",
+    demo: "",
+    titleKey: "personalProjects.items.covera.title",
+    descriptionKey: "personalProjects.items.covera.desc",
+  },
 ];

@@ -74,6 +74,18 @@
       "sipres-frontend": {
         "title": "Sipres Frontend",
         "desc": "Antarmuka web modern untuk aplikasi Sipres Mobile, yang menyediakan pengalaman pengguna yang ramah bagi dosen dan administrator untuk mengelola catatan kehadiran mahasiswa."
+      },
+      "sipres-backend": {
+        "title": "Sipres Backend",
+        "desc": "RESTful API yang dirancang untuk mendukung sistem kehadiran mobile bagi mahasiswa dan dosen. API ini menangani autentikasi pengguna, data kehadiran berbasis GPS, dan sinkronisasi catatan kehadiran ke basis data kampus terpusat, memastikan pelacakan kehadiran yang akurat dan aman."
+      },
+      "geo-voyager": {
+        "title": "Geo Voyager",
+        "desc": "Aplikasi pembelajaran matematika berbasis penjelasan modular dan kuis interaktif, dikembangkan untuk mendukung proses pengajaran yang lebih terstruktur dan meningkatkan kemampuan berpikir murid."
+      },
+      "covera": {
+        "title": "Covera",
+        "desc": "Aplikasi chat real-time mirip Discord. Mendukung pesan teks, lampiran, manajemen anggota, serta video call 1:1. Dirancang dengan UI modern menggunakan Tailwind dan Shadcn UI, serta autentikasi melalui Clerk dan database PlanetScale."
       }
     }
   },

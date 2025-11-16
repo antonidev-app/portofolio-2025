@@ -74,6 +74,18 @@
       "sipres-frontend": {
         "title": "Sipres Frontend",
         "desc": "A modern web interface for the Sipres Mobile app, providing a user-friendly experience for lecturers and administrators to manage student attendance records."
+      },
+      "sipres-backend": {
+        "title": "Sipres Backend",
+        "desc": "RESTful backend API designed to support a mobile attendance system for students and lecturers. It handles user authentication, GPS-based presence data, and syncing attendance records to a centralized campus database, ensuring accurate and secure presence tracking."
+      },
+      "geo-voyager": {
+        "title": "Geo Voyager",
+        "desc": "A mathematics learning application based on modular explanations and interactive quizzes, developed to support a more structured teaching process and improve students' thinking skills."
+      },
+      "covera": {
+        "title": "Covera",
+        "desc": "A real-time chat application similar to Discord. Features text messaging, file attachments, member management, and video calls. Designed with a modern UI using Tailwind CSS and Shadcn UI, and authentication via Clerk and PlanetScale database."
       }
     }
   },
