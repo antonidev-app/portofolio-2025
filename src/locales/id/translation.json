@@ -31,6 +31,10 @@
         "title": "Jod",
         "desc": "Platform pencocokan pekerjaan secara real-time yang menghubungkan pencari kerja lepas dengan bisnis."
       },
+      "jod-gig-partners": {
+        "title": "Jod: Gig Partners",
+        "desc": "Platform pencocokan pekerjaan secara real-time yang menghubungkan pencari kerja lepas dengan bisnis."
+      },
       "getride-car": {
         "title": "Get&Ride: Car Rental",
         "desc": "Aplikasi sewa mobil lintas platform yang mendukung banyak kategori layanan dengan chat dan manajemen pesanan."
@@ -49,7 +53,11 @@
       },
       "atma-education": {
         "title": "Atma Education",
-        "desc": "Layanan les privat untuk siswa SD, SMP, dan SMA, menawarkan pengajaran online dan offline untuk memberikan opsi pembelajaran yang fleksibel."
+        "desc": "A private tutoring management application for elementary, junior high, and high school students, offering online and offline teaching to provide flexible learning options."
+      },
+      "citra-mutiara-ilmu": {
+        "title": "Citra Mutiara Ilmu",
+        "desc": "Platform untuk perusahaan penerbitan pendidikan yang menjual buku pembelajaran untuk anak usia dini, alat bantu mengajar, dan berbagai perlengkapan sekolah untuk mendukung PAUD dan lembaga pendidikan lainnya."
       }
     }
   },

@@ -31,6 +31,10 @@
         "title": "Jod",
         "desc": "Real-time job-matching platform connecting freelance job seekers with businesses."
       },
+      "jod-gig-partners": {
+        "title": "Jod: Gig Partners",
+        "desc": "Real-time job-matching platform connecting freelance job seekers with businesses."
+      },
       "getride-car": {
         "title": "Get&Ride: Car Rental",
         "desc": "Cross-platform car rental app supporting multiple service categories with chat and order management."
@@ -50,6 +54,10 @@
       "atma-education": {
         "title": "Atma Education",
         "desc": "A private tutoring service for elementary, middle, and high school students, offering both online and offline lessons to provide flexible learning options."
+      },
+      "citra-mutiara-ilmu": {
+        "title": "Citra Mutiara Ilmu",
+        "desc": "Platform for an educational publishing company that sells early-childhood learning books, teaching aids, and various school supplies to support PAUD and other educational institutions."
       }
     }
   },

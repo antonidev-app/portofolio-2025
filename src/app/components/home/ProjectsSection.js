@@ -5,31 +5,14 @@ import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { projects } from "../../../data/projects";
 
-function projectImage(slug) {
-  switch (slug) {
-    case "jod":
-      return "/images/jod.png";
-    case "getride-car":
-      return "/images/get-ride-car-rental.png";
-    case "getride-driver":
-      return "/images/get-ride-driver.png";
-    case "aroma-medan":
-      return "/images/aroma-medan.png";
-    case "sis":
-      return "/images/sis.png";
-    case "atma-education":
-      return "/images/atma-education.png";
-    default:
-      return "/file.svg";
-  }
-}
-
 export default function ProjectsSection() {
   const { t } = useTranslation();
   const fadeIn = {
     hidden: { opacity: 0, y: 24 },
     show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
   };
+
+  const featuredProjects = projects.filter((p) => p.featured);
 
   return (
     <section id="projects" className="mt-20 scroll-mt-24">
@@ -41,11 +24,11 @@ export default function ProjectsSection() {
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-        {projects.map((p) => (
+        {featuredProjects.map((p) => (
           <motion.article key={p.slug ?? p.title} className="group relative w-full border border-white p-0 overflow-hidden" variants={fadeIn} initial="show" whileInView="show" viewport={{ once: true, amount: 0.2 }} whileHover={{ y: -4 }}>
             <div className="relative h-36 w-full">
               <Image
-                src={projectImage(p.slug)}
+                src={p.image}
                 alt={`${p.title} banner`}
                 fill
                 sizes="(min-width: 768px) 33vw, 100vw"
@@ -54,7 +37,7 @@ export default function ProjectsSection() {
               />
               <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
               <span className="absolute bottom-2 left-2 text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">
-                #{p.slug}
+                #{p.category}
               </span>
             </div>
 

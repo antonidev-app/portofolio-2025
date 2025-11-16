@@ -5,31 +5,6 @@ import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { projects } from "../../../data/projects";
 
-function projectImage(slug) {
-  switch (slug) {
-    case "jod":
-      return "/globe.svg";
-    case "getride-car":
-      return "/window.svg";
-    case "getride-driver":
-      return "/file.svg";
-    case "aroma-medan":
-      return "/next.svg";
-    case "sis":
-      return "/vercel.svg";
-    case "movie-app":
-      return "/globe.svg";
-    case "ecommerce-ui":
-      return "/window.svg";
-    case "task-manager":
-      return "/file.svg";
-    case "portfolio":
-      return "/next.svg";
-    default:
-      return "/file.svg";
-  }
-}
-
 export default function RealWorldProjectsSection() {
   const { t } = useTranslation();
   const fadeIn = {
@@ -38,7 +13,7 @@ export default function RealWorldProjectsSection() {
   };
 
   return (
-    <section id="projects" className="mt-20 scroll-mt-24">
+    <section id="projects" className="scroll-mt-24">
       <div className="flex items-center justify-between">
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.realWorldProjects')}
@@ -50,7 +25,7 @@ export default function RealWorldProjectsSection() {
           <motion.article key={p.slug ?? p.title} className="group relative w-full border border-white p-0 overflow-hidden" variants={fadeIn} initial="show" whileInView="show" viewport={{ once: true, amount: 0.2 }} whileHover={{ y: -4 }}>
             <div className="relative h-36 w-full">
               <Image
-                src={projectImage(p.slug)}
+                src={p.image}
                 alt={`${p.title} banner`}
                 fill
                 sizes="(min-width: 768px) 33vw, 100vw"
@@ -59,7 +34,7 @@ export default function RealWorldProjectsSection() {
               />
               <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
               <span className="absolute bottom-2 left-2 text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">
-                #{p.slug}
+                #{p.category}
               </span>
             </div>
 
@@ -83,9 +58,6 @@ export default function RealWorldProjectsSection() {
               </div>
 
               <div className="mt-4 flex gap-4 text-sm">
-                {p.repo && (
-                  <a href={p.repo} className="text-zinc-400 hover:text-white">{t('projects.repo')}</a>
-                )}
                 {p.demo && (
                   <a href={p.demo} className="text-zinc-400 hover:text-white">{t('projects.demo')}</a>
                 )}
