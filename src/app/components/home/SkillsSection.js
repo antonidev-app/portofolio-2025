@@ -1,34 +1,8 @@
 'use client'
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { skills } from "../../../data/skills";
-
-function skillImage(slug) {
-  switch (slug) {
-    case "languages":
-      return "/file.svg";
-    case "frameworks":
-      return "/next.svg";
-    case "database":
-      return "/globe.svg";
-    case "tools":
-      return "/vercel.svg";
-    case "os":
-      return "/window.svg";
-    case "others":
-      return "/file.svg";
-    case "frontend":
-      return "/next.svg";
-    case "mobile":
-      return "/globe.svg";
-    case "tooling":
-      return "/vercel.svg";
-    default:
-      return "/window.svg";
-  }
-}
 
 export default function SkillsSection() {
   const { t } = useTranslation();
@@ -50,30 +24,23 @@ export default function SkillsSection() {
         {skills.map((s) => (
           <motion.article
             key={s.slug ?? s.title}
-            className="group relative w-full border border-white p-0 overflow-hidden"
+            className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-0 overflow-hidden hover:border-violet-500/50 transition-colors"
             variants={fadeIn}
             initial="show"
             whileInView="show"
             viewport={{ once: true, amount: 0.2 }}
             whileHover={{ y: -4 }}
           >
-            <div className="relative h-28 w-full">
-              <Image
-                src={skillImage(s.slug)}
-                alt={`${s.title} banner`}
-                fill
-                sizes="(min-width: 768px) 33vw, 100vw"
-                className="object-cover opacity-80 transition-transform duration-300 group-hover:scale-[1.03]"
-                priority={false}
-              />
+            <div className="relative w-full h-1">
               <div className="absolute inset-0 bg-linear-to-r from-violet-600/25 via-transparent to-transparent"></div>
-              <span className="absolute bottom-2 left-2 text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">
-                #{s.slug}
-              </span>
             </div>
 
             <div className="p-4">
-              <h3 className="text-lg font-semibold text-white">
+              <div className="flex items-center justify-between">
+                <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{s.slug}</span>
+                <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
+              </div>
+              <h3 className="mt-2 text-lg font-semibold text-white">
                 {t(s.titleKey, { defaultValue: s.title })}
               </h3>
               <p className="mt-2 text-sm text-zinc-400">
@@ -84,7 +51,7 @@ export default function SkillsSection() {
                 {s.items.map((item) => (
                   <span
                     key={`${s.slug}-${item}`}
-                    className="inline-flex items-center border border-violet-500 px-2 py-1 text-xs text-violet-400"
+                    className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-2 py-1 text-xs text-violet-300"
                   >
                     {item}
                   </span>
