@@ -13,7 +13,7 @@ export default function Sidebar() {
     <motion.aside
       className="fixed left-4 top-24 hidden md:flex flex-col items-center gap-6"
       variants={fadeInX}
-      initial="hidden"
+      initial="show"
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >

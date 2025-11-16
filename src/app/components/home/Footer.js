@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import Link from "next/link";
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -14,7 +15,7 @@ export default function Footer() {
     <motion.footer
       className="mx-auto max-w-6xl px-8 py-8 mt-12 border-t border-white"
       variants={fadeIn}
-      initial="hidden"
+      initial="show"
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >
@@ -23,18 +24,18 @@ export default function Footer() {
           © {new Date().getFullYear()} <span className="text-white font-semibold">AntoniDev</span>
         </p>
         <nav className="hidden md:flex items-center gap-8 text-sm">
-          <a href="#home" className="text-zinc-400 hover:text-white">
+          <Link href="/#home" className="text-zinc-400 hover:text-white">
             <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.home')}
-          </a>
-          <a href="#projects" className="text-zinc-400 hover:text-white">
+          </Link>
+          <Link href="/projects#projects" className="text-zinc-400 hover:text-white">
             <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.projects')}
-          </a>
-          <a href="#skills" className="text-zinc-400 hover:text-white">
+          </Link>
+          <Link href="/skills#skills" className="text-zinc-400 hover:text-white">
             <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.skills')}
-          </a>
-          <a href="#contacts" className="text-zinc-400 hover:text-white">
+          </Link>
+          <Link href="/#contacts" className="text-zinc-400 hover:text-white">
             <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.contacts')}
-          </a>
+          </Link>
         </nav>
       </div>
     </motion.footer>

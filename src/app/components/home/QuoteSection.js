@@ -14,7 +14,7 @@ export default function QuoteSection() {
     <motion.section
       className="mt-20 flex justify-center"
       variants={fadeIn}
-      initial="hidden"
+      initial="show"
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >

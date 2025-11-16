@@ -37,7 +37,7 @@ export default function CertificatesSection() {
             key={c.slug ?? c.title}
             className="group relative w-full border border-white p-0 overflow-hidden"
             variants={fadeIn}
-            initial="hidden"
+            initial="show"
             whileInView="show"
             viewport={{ once: true, amount: 0.2 }}
             whileHover={{ y: -4 }}

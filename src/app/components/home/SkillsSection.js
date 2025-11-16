@@ -38,7 +38,7 @@ export default function SkillsSection() {
   };
 
   return (
-    <section id="skills" className="mt-20">
+    <section id="skills" className="mt-20 scroll-mt-24">
       <div className="flex items-center justify-between">
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.skills')}
@@ -52,7 +52,7 @@ export default function SkillsSection() {
             key={s.slug ?? s.title}
             className="group relative w-full border border-white p-0 overflow-hidden"
             variants={fadeIn}
-            initial="hidden"
+            initial="show"
             whileInView="show"
             viewport={{ once: true, amount: 0.2 }}
             whileHover={{ y: -4 }}

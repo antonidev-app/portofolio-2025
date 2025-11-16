@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
+import Link from "next/link";
 
 export default function Header() {
   const fadeIn = {
@@ -47,7 +48,7 @@ export default function Header() {
         ref={headerRef}
         className="sticky top-0 z-50 mx-auto max-w-6xl px-8 py-6 flex items-center justify-between bg-[#1f1f29] border-b border-zinc-800/60"
         variants={fadeIn}
-        initial="hidden"
+        initial="show"
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
@@ -64,10 +65,10 @@ export default function Header() {
         </button>
 
         <nav className="hidden md:flex items-center gap-8 text-base">
-          <a href="#home" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>home</a>
-          <a href="#skills" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>skills</a>
-          <a href="#projects" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>projects</a>
-          <a href="#contacts" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>contacts</a>
+          <Link href="/#home" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>home</Link>
+          <Link href="/skills#skills" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>skills</Link>
+          <Link href="/projects#projects" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>projects</Link>
+          <Link href="/#contacts" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>contacts</Link>
           <button
             type="button"
             className="text-zinc-400 hover:text-white"
@@ -100,18 +101,18 @@ export default function Header() {
               transition={{ duration: 0.25, ease: "easeOut" }}
             >
               <div className="flex flex-col gap-4 text-base">
-                <a href="#home" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
+                <Link href="/#home" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
                   <span className="text-violet-400 hover:text-violet-500">#</span>home
-                </a>
-                <a href="#skills" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
+                </Link>
+                <Link href="/skills#skills" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
                   <span className="text-violet-400 hover:text-violet-500">#</span>skills
-                </a>
-                <a href="#projects" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
+                </Link>
+                <Link href="/projects#projects" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
                   <span className="text-violet-400 hover:text-violet-500">#</span>projects
-                </a>
-                <a href="#contacts" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
+                </Link>
+                <Link href="/#contacts" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
                   <span className="text-violet-400 hover:text-violet-500">#</span>contacts
-                </a>
+                </Link>
 
                 <div className="relative">
                   <button

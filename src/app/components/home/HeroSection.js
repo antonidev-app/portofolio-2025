@@ -20,7 +20,7 @@ export default function HeroSection() {
       id="home"
       className="grid grid-cols-1 md:grid-cols-2 items-center gap-4 scroll-mt-24"
       variants={stagger}
-      initial="hidden"
+      initial="show"
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >

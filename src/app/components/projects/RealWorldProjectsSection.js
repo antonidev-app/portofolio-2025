@@ -38,7 +38,7 @@ export default function RealWorldProjectsSection() {
   };
 
   return (
-    <section id="projects" className="mt-20">
+    <section id="projects" className="mt-20 scroll-mt-24">
       <div className="flex items-center justify-between">
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.realWorldProjects')}
@@ -47,7 +47,7 @@ export default function RealWorldProjectsSection() {
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
         {projects.map((p) => (
-          <motion.article key={p.slug ?? p.title} className="group relative w-full border border-white p-0 overflow-hidden" variants={fadeIn} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.2 }} whileHover={{ y: -4 }}>
+          <motion.article key={p.slug ?? p.title} className="group relative w-full border border-white p-0 overflow-hidden" variants={fadeIn} initial="show" whileInView="show" viewport={{ once: true, amount: 0.2 }} whileHover={{ y: -4 }}>
             <div className="relative h-36 w-full">
               <Image
                 src={projectImage(p.slug)}

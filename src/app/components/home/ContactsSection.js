@@ -12,7 +12,7 @@ export default function ContactsSection() {
   };
 
   return (
-    <section id="contacts" className="mt-20">
+    <section id="contacts" className="mt-20 scroll-mt-24">
       <div className="flex items-center justify-between">
         <h2 className="text-base font-semibold text-white">
           <span className="text-violet-400">#</span>{t('sections.contacts')}
@@ -21,7 +21,13 @@ export default function ContactsSection() {
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <motion.article className="relative w-full border border-white p-4" variants={fadeIn} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.2 }}>
+        <motion.article
+          className="relative w-full border border-white p-4"
+          variants={fadeIn}
+          initial="show"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.2 }}
+        >
           <h3 className="text-lg font-semibold text-white">{t('contacts.email.title')}</h3>
           <p className="mt-2 text-sm text-zinc-400">
             {t('contacts.email.desc')}
@@ -33,7 +39,13 @@ export default function ContactsSection() {
           </div>
         </motion.article>
 
-        <motion.article className="relative w-full border border-white p-4" variants={fadeIn} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.2 }}>
+        <motion.article
+          className="relative w-full border border-white p-4"
+          variants={fadeIn}
+          initial="show"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.2 }}
+        >
           <h3 className="text-lg font-semibold text-white">{t('contacts.socials.title')}</h3>
           <p className="mt-2 text-sm text-zinc-400">
             {t('contacts.socials.desc')}
