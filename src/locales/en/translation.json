@@ -35,6 +35,10 @@
         "title": "Jod: Gig Partners",
         "desc": "Real-time job-matching platform connecting freelance job seekers with businesses."
       },
+      "getride-web": {
+        "title": "Get&Ride: Car Rental",
+        "desc": "A car rental website that supports multiple service categories with chat and order management."
+      },
       "getride-car": {
         "title": "Get&Ride: Car Rental",
         "desc": "Cross-platform car rental app supporting multiple service categories with chat and order management."

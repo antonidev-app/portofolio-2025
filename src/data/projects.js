@@ -24,6 +24,18 @@ export const projects = [
     category: "website",
   },
   {
+    slug: "getride-web",
+    title: "Get&Ride: Car Rental",
+    tech: ["TypeScript", "Next.js", "Firebase", "Redux", "CI/CD", "Jest"],
+    repo: "#",
+    demo: "https://getandride.com",
+    titleKey: "projects.items.getride-web.title",
+    descriptionKey: "projects.items.getride-web.desc",
+    image: "/images/get-ride-car-rental-web.png",
+    featured: true,
+    category: "website",
+  },
+  {
     slug: "getride-car",
     title: "Get&Ride: Car Rental",
     tech: ["TypeScript", "React Native", "Codepush", "Firebase", "Redux", "CI/CD", "Jest", "RTL"],

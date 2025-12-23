@@ -35,6 +35,10 @@
         "title": "Jod: Gig Partners",
         "desc": "Platform pencocokan pekerjaan secara real-time yang menghubungkan pencari kerja lepas dengan bisnis."
       },
+      "getride-web": {
+        "title": "Get&Ride: Car Rental",
+        "desc": "Website sewa mobil yang mendukung banyak kategori layanan dengan chat dan manajemen pesanan."
+      },
       "getride-car": {
         "title": "Get&Ride: Car Rental",
         "desc": "Aplikasi sewa mobil lintas platform yang mendukung banyak kategori layanan dengan chat dan manajemen pesanan."
