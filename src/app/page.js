@@ -5,6 +5,7 @@ import Sidebar from "./components/home/Sidebar";
 import HeroSection from "./components/home/HeroSection";
 import QuoteSection from "./components/home/QuoteSection";
 import SkillsSection from "./components/home/SkillsSection";
+import ExperienceSection from "./components/home/ExperienceSection";
 import ProjectsSection from "./components/home/ProjectsSection";
 import ContactsSection from "./components/home/ContactsSection";
 import Footer from "./components/home/Footer";
@@ -20,6 +21,7 @@ export default function Home() {
         <HeroSection />
         <QuoteSection />
         <SkillsSection />
+        <ExperienceSection />
         <ProjectsSection />
         <ContactsSection />
       </main>
@@ -35,8 +37,8 @@ export default function Home() {
             "@type": "Person",
             "name": "Lintang Luthfiantoni",
             "url": "https://antonidev-portofolio.vercel.app",
-            "jobTitle": "Mobile & Front-End Developer",
-            "knowsAbout": ["React Native", "React", "TypeScript", "CI/CD", "Firebase"],
+            "jobTitle": "Senior React Native Developer | Mobile Software Developer",
+            "knowsAbout": ["React Native", "React", "Next.js", "TypeScript", "Ruby on Rails", "CI/CD", "Firebase"],
             "sameAs": [
               "https://github.com/antoniluthfi",
               "https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/"

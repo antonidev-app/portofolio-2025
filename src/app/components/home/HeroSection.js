@@ -27,7 +27,7 @@ export default function HeroSection() {
     >
       <motion.div className="flex flex-col gap-6" variants={fadeIn}>
         <h1 className="text-xl sm:text-2xl md:text-3xl font-semibold leading-tight">
-          Lintang Luthfiantoni — <span className="text-violet-400">Mobile</span> Developer | <span className="text-violet-400">React</span> Developer | <span className="text-violet-400">Front-end</span> Engineer
+          Lintang Luthfiantoni — Senior <span className="text-violet-400">React Native</span> Developer | <span className="text-violet-400">Mobile Software</span> Developer
         </h1>
 
         <p className="w-full text-sm sm:text-base text-zinc-400">

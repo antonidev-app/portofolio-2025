@@ -67,6 +67,12 @@ export default function RealWorldProjectsSection() {
               </div>
 
               <div className="mt-4 flex gap-4 text-sm">
+                <Link
+                  href={`/projects/${p.slug}`}
+                  className="text-violet-300 hover:text-violet-200"
+                >
+                  {t('projects.details')} →
+                </Link>
                 {p.demo && (
                   <Link
                     href={p.demo}
@@ -74,6 +80,24 @@ export default function RealWorldProjectsSection() {
                     target="_blank"
                   >
                     {t('projects.demo')}
+                  </Link>
+                )}
+                {p.playStore && (
+                  <Link
+                    href={p.playStore}
+                    className="text-zinc-400 hover:text-white"
+                    target="_blank"
+                  >
+                    {t('projects.playStore')}
+                  </Link>
+                )}
+                {p.appStore && (
+                  <Link
+                    href={p.appStore}
+                    className="text-zinc-400 hover:text-white"
+                    target="_blank"
+                  >
+                    {t('projects.appStore')}
                   </Link>
                 )}
               </div>

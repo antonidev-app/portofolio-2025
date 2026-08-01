@@ -33,6 +33,9 @@ export default function Footer() {
           <Link href="/skills#skills" className="text-zinc-400 hover:text-white">
             <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.skills')}
           </Link>
+          <Link href="/#experience" className="text-zinc-400 hover:text-white">
+            <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.experience')}
+          </Link>
           <Link href="/#contacts" className="text-zinc-400 hover:text-white">
             <span className="text-violet-400 hover:text-violet-500">#</span>{t('nav.contacts')}
           </Link>

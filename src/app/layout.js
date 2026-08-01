@@ -8,10 +8,10 @@ const firaCode = Fira_Code({
 });
 
 export const metadata = {
-  title: "Lintang Luthfiantoni — Mobile & Front-End Developer",
-  description: "Mobile & Front-End Developer (React Native, React, TypeScript). 5+ years experience delivering cross-platform apps, performance optimization, state management, CI/CD.",
+  title: "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
+  description: "Senior React Native Developer & Mobile Software Developer with a strong focus on maintainability, automated testing, CI/CD pipelines, and cross-platform apps for iOS and Android.",
   openGraph: {
-    title: "Lintang Luthfiantoni — Mobile & Front-End Developer",
+    title: "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
     description: "Portfolio: real-world apps, case studies, and technical stack.",
     url: "https://antonidev-portofolio.vercel.app",
     siteName: "Antonidev",
@@ -28,7 +28,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lintang Luthfiantoni — Mobile & Front-End Developer",
+    title: "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
     description: "Cross-platform apps, performance, CI/CD.",
     images: ["https://antonidev-portofolio.vercel.app/og-cover.png"]
   },

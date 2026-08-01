@@ -60,6 +60,12 @@ export default function PersonalProjectsSection() {
               </div>
 
               <div className="mt-4 flex gap-4 text-sm">
+                <Link
+                  href={`/projects/${p.slug}`}
+                  className="text-violet-300 hover:text-violet-200"
+                >
+                  {t('projects.details')} →
+                </Link>
                 {p.repo && (
                   <Link
                     href={p.repo}

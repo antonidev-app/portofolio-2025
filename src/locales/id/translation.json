@@ -2,12 +2,13 @@
   "nav": {
     "home": "home",
     "skills": "skills",
+    "experience": "pengalaman",
     "projects": "projects",
     "contacts": "contacts"
   },
   "hero": {
-    "title": "Lintang Luthfiantoni — Mobile Developer | React Developer | Front-end Engineer",
-    "desc": "Mobile & Front-End Developer dengan 5+ tahun pengalaman membangun aplikasi lintas platform menggunakan React Native, React JS, dan TypeScript. Terampil dalam optimasi performa, state management (Redux, Zustand), integrasi API, serta CI/CD dan kolaborasi Agile.",
+    "title": "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
+    "desc": "Fokus kuat pada maintainability, automated testing, CI/CD pipeline, serta peningkatan produktivitas engineering, kualitas, dan alur kerja pengembangan, dengan pengalaman dalam pengembangan mobile React Native untuk iOS dan Android, sinkronisasi alur kerja yang mendukung offline, aplikasi mobile berbasis JavaScript, komponen UI, integrasi RESTful API, Redux, Zustand, React Query, build Expo/EAS, version control Git, UI mobile yang responsif, komponen frontend yang reusable, prinsip UI/UX mobile, dan kapabilitas perangkat native pada aplikasi production.",
     "cta": "Hubungi saya"
   },
   "quote": {
@@ -17,79 +18,172 @@
   "sections": {
     "viewAll": "Lihat semua →",
     "skills": "skills",
+    "experience": "pengalaman",
     "projects": "projects",
     "contacts": "contacts",
     "realWorldProjects": "real-world-projects",
     "personalProjects": "project-pribadi",
     "certificates": "sertifikasi"
   },
+  "experience": {
+    "items": {
+      "jod-fullstack": {
+        "bullets": [
+          "Mengembangkan fitur frontend web end-to-end untuk jodapp.com, mendukung operasional bisnis inti, alur kerja admin, dan antarmuka yang responsif berpusat pada pengguna.",
+          "Mengembangkan dan memelihara solusi backend dan frontend yang scalable, termasuk API dan dukungan bergaya BFF, untuk menjaga stabilitas dan pertumbuhan platform.",
+          "Membangun RESTful API (Ruby on Rails) dan mengintegrasikan AWS S3 untuk pengelolaan data dan file yang aman dan efisien.",
+          "Menerapkan praktik terbaik SEO untuk meningkatkan visibilitas pencarian, traffic organik, dan keterlihatan produk.",
+          "Mengoptimalkan performa dan fungsionalitas aplikasi agar lebih selaras dengan kebutuhan bisnis yang terus berkembang."
+        ]
+      },
+      "jod-mobile": {
+        "bullets": [
+          "Meningkatkan responsivitas aplikasi mobile dengan mengoptimalkan penanganan data Redux dan penggunaan Context API, mengurangi pemanggilan RESTful API yang tidak perlu di iOS dan Android pada aplikasi React Native.",
+          "Meningkatkan stabilitas aplikasi dengan merefaktor modul lama serta memperkuat penanganan error, debugging, dan pola bug-fixing untuk menangani perangkat keras, variabilitas jaringan, konektivitas offline, dan masalah production.",
+          "Menerapkan SSL pinning dan secure storage untuk memperkuat keamanan mobile dan mengurangi risiko kerentanan.",
+          "Berkolaborasi dengan tim lintas fungsi untuk mengubah kebutuhan menjadi fitur yang siap digunakan pengguna dan merilis fitur roadmap untuk ribuan gig worker aktif.",
+          "Meningkatkan keandalan CI/CD dengan mengintegrasikan automated testing, quality checks, code review, alur rilis, dan versioning untuk memperkuat kualitas dan kecepatan rilis di iOS dan Android."
+        ]
+      },
+      "indo-teknologi-cemerlang": {
+        "bullets": [
+          "Mengembangkan fitur aplikasi React Native termasuk pelacakan pesanan real-time, alur penugasan driver, chat dalam aplikasi, sinkronisasi yang mendukung offline, dan penyimpanan data lokal di iOS dan Android.",
+          "Berkolaborasi dengan tim backend dan produk untuk memastikan integrasi RESTful API yang mulus, rilis yang stabil, dan pengalaman pengguna yang konsisten di iOS dan Android.",
+          "Membangun komponen UI yang reusable dan meningkatkan maintainability codebase melalui arsitektur frontend modular dan praktik coding yang terstandardisasi."
+        ]
+      },
+      "solusi-teknologi-nusantara": {
+        "bullets": [
+          "Membangun komponen UI yang responsif dan mobile-first menggunakan React.js dan Tailwind CSS, dengan perhatian khusus pada kualitas desain dan pengalaman pengguna.",
+          "Merefaktor komponen lama menjadi hooks modular untuk mengurangi redundansi kode dan meningkatkan maintainability.",
+          "Meningkatkan performa rendering pada halaman-halaman utama untuk meningkatkan UX di perangkat low-end."
+        ]
+      },
+      "sentra-aktiva": {
+        "bullets": [
+          "Mengembangkan dan meningkatkan fitur mobile termasuk push notification, pembaruan real-time, deep linking, dan optimasi performa aplikasi untuk meningkatkan kenyamanan penggunaan.",
+          "Meningkatkan stabilitas aplikasi dengan mengoptimalkan mekanisme caching dan strategi pengambilan data untuk performa aplikasi mobile yang lebih andal."
+        ]
+      },
+      "twin-group": {
+        "bullets": [
+          "Membangun modul fullstack menggunakan React.js, Laravel, dan MySQL untuk pelacakan layanan, monitoring stok, dan pelaporan keuangan.",
+          "Meningkatkan komunikasi backend-frontend, menghasilkan peningkatan performa sistem sebesar 25%.",
+          "Mengotomatisasi pembuatan laporan, mengurangi waktu pemrosesan manual sebesar 40%."
+        ]
+      }
+    }
+  },
   "projects": {
     "repo": "Repo",
     "demo": "Demo",
+    "playStore": "Play Store",
+    "appStore": "App Store",
+    "details": "Detail",
+    "backToProjects": "Kembali ke projects",
     "items": {
+      "jod-board": {
+        "title": "Jod — Jod Board",
+        "desc": "Platform web pencarian kerja paruh waktu, gig, dan penuh waktu di Singapura, dengan fokus pada pekerja blue-collar, menawarkan asuransi dan poin reward untuk gig worker setiap pekerjaan selesai.",
+        "bullets": [
+          "Mengembangkan dan merilis fitur web end-to-end, termasuk manajemen iklan dan alur kerja peran talent, untuk mendukung operasional bisnis inti.",
+          "Menjaga codebase yang bersih dan modular di frontend (React.js) dan backend (Ruby on Rails) untuk skalabilitas jangka panjang dan onboarding yang lebih mudah.",
+          "Mengintegrasikan PostgreSQL dan AWS S3 untuk persistensi data yang andal dan manajemen file yang aman di seluruh platform."
+        ]
+      },
       "jod": {
-        "title": "Jod",
-        "desc": "Platform pencocokan pekerjaan secara real-time yang menghubungkan pencari kerja lepas dengan bisnis."
-      },
-      "jod-gig-partners": {
-        "title": "Jod: Gig Partners",
-        "desc": "Platform pencocokan pekerjaan secara real-time yang menghubungkan pencari kerja lepas dengan bisnis."
-      },
-      "getride-web": {
-        "title": "Get&Ride: Car Rental",
-        "desc": "Website sewa mobil yang mendukung banyak kategori layanan dengan chat dan manajemen pesanan."
+        "title": "Jod — Gig Job Platform",
+        "desc": "Aplikasi bisnis untuk mencari pekerjaan fleksibel dengan pembayaran keesokan harinya, menghubungkan pengguna dengan peluang kerja jangka pendek atau fleksibel.",
+        "bullets": [
+          "Meningkatkan alur kerja real-time (clock-in/out, pembaruan pekerjaan) untuk sinkronisasi tugas yang lebih akurat di layar mobile React Native, mendukung deep linking dan sinkronisasi alur kerja yang mendukung offline.",
+          "Memperkuat keamanan aplikasi mobile dengan secure storage dan SSL pinning untuk pengiriman aplikasi React Native yang lebih aman.",
+          "Merefaktor modul-modul utama untuk mengurangi crash dan meningkatkan stabilitas."
+        ]
       },
       "getride-car": {
-        "title": "Get&Ride: Car Rental",
-        "desc": "Aplikasi sewa mobil lintas platform yang mendukung banyak kategori layanan dengan chat dan manajemen pesanan."
+        "title": "Get&Ride — Car Rental Platform",
+        "desc": "Aplikasi sewa mobil lintas platform untuk mencari rental terjangkau dan terpercaya di Bali dan Singapura, dengan chat dan manajemen pesanan real-time.",
+        "bullets": [
+          "Mengembangkan alur rental, chat real-time, dan manajemen pesanan di Bali dan Singapura.",
+          "Mengoptimalkan performa startup sebesar 30% melalui bundle splitting dan asset caching, meningkatkan kualitas aplikasi dan responsivitas aplikasi mobile.",
+          "Meningkatkan stabilitas integrasi API melalui koordinasi yang lebih erat dengan tim backend terkait struktur data."
+        ]
       },
       "getride-driver": {
-        "title": "Get&Ride: Driver",
-        "desc": "Aplikasi pendamping pengemudi untuk manajemen tugas, dompet, dan pembaruan pekerjaan real-time."
+        "title": "Get&Ride Driver — Driver Operations App",
+        "desc": "Aplikasi driver untuk menerima dan menyelesaikan pesanan sewa mobil, membantu driver mengelola permintaan sewa dan menyelesaikan perjalanan dengan mudah.",
+        "bullets": [
+          "Mengembangkan alur kerja operasional driver termasuk penerimaan pekerjaan, eksekusi tugas, dan manajemen wallet.",
+          "Meningkatkan kecepatan loading dengan mengoptimalkan caching dan performa render."
+        ]
       },
       "aroma-medan": {
-        "title": "Aroma Medan",
-        "desc": "Aplikasi e-commerce & pengantaran makanan untuk produk spesial dengan pelacakan real-time dan analitik."
+        "title": "Aroma Medan — E-commerce & Food Delivery",
+        "desc": "Aplikasi belanja makanan dan minuman yang memudahkan pengguna membeli produk Aroma Medan dengan lebih cepat.",
+        "bullets": [
+          "Meningkatkan alur pemrosesan pesanan dan mengintegrasikan Firebase Analytics untuk insight bisnis.",
+          "Menghadirkan perbaikan UI dan performa berdasarkan masukan pengguna."
+        ]
       },
       "sis": {
-        "title": "Sistem Informasi Servis (SIS)",
-        "desc": "Platform komprehensif untuk operasi layanan, penugasan, inventaris, dan laporan otomatis."
+        "title": "SIS - Sistem Informasi Servis Twincom",
+        "desc": "Sistem informasi layanan untuk Twincom Service Center yang mendukung pengelolaan aktivitas perbaikan dan servis.",
+        "bullets": [
+          "Memimpin seluruh siklus pengembangan software secara independen, mulai dari analisis kebutuhan, arsitektur sistem, frontend, backend, desain database, deployment, hingga maintenance.",
+          "Membangun modul untuk permintaan servis, pelacakan perbaikan, manajemen pelanggan, penugasan teknisi, dan monitoring status perbaikan.",
+          "Mengonfigurasi pipeline CI/CD dan mengelola deployment production untuk memastikan pengiriman software yang andal."
+        ]
       },
-      "atma-education": {
-        "title": "Atma Education",
-        "desc": "A private tutoring management application for elementary, junior high, and high school students, offering online and offline teaching to provide flexible learning options."
+      "kbm-digital": {
+        "title": "KBM Digital",
+        "desc": "Aplikasi manajemen untuk kegiatan belajar mengajar masjid, membantu mengoordinasikan program pendidikan di lingkungan masjid.",
+        "bullets": [
+          "Merancang dan mengembangkan sistem manajemen berbasis web dari nol untuk menyederhanakan operasional masjid dan lembaga pembelajaran Islam (TPA).",
+          "Membangun modul untuk mengelola guru, siswa, kelas, absensi, jadwal, dan kegiatan belajar.",
+          "Menerapkan autentikasi yang aman dan role-based access control (RBAC) untuk admin, guru, dan staf."
+        ]
       },
       "citra-mutiara-ilmu": {
         "title": "Citra Mutiara Ilmu",
-        "desc": "Platform untuk perusahaan penerbitan pendidikan yang menjual buku pembelajaran untuk anak usia dini, alat bantu mengajar, dan berbagai perlengkapan sekolah untuk mendukung PAUD dan lembaga pendidikan lainnya."
+        "desc": "Platform untuk perusahaan percetakan dan penerbitan buku asal Surabaya, meliputi buku PAUD, jasa cetak umum, dan perlengkapan sekolah.",
+        "bullets": [
+          "Merancang dan mengembangkan sistem manajemen inventaris dan stok full-stack menggunakan Laravel, Livewire, dan MySQL, termasuk pengembangan dan integrasi backend API.",
+          "Berkolaborasi langsung dengan klien untuk menggali kebutuhan, menerjemahkan alur bisnis menjadi solusi teknis, dan menghadirkan fitur yang siap production.",
+          "Mengonfigurasi environment development dan production berbasis Docker untuk menjaga konsistensi deployment.",
+          "Mengelola version control, pipeline CI/CD, perbaikan bug, peningkatan fitur, dan dukungan pasca-peluncuran."
+        ]
       }
     }
   },
   "personalProjects": {
     "items": {
-      "rss-kemendikbud": {
-        "title": "RSS Kemendikbud",
-        "desc": "Aplikasi Node.js ringan yang mengumpulkan pengumuman terbaru dari situs web resmi Kemendikbud Dikti dan mengubahnya menjadi feed RSS yang valid."
+      "grinstock": {
+        "title": "Grinstock — Inventory Management SaaS",
+        "desc": "SaaS manajemen inventaris dan pelacakan stok full-stack dengan pelacakan real-time, manajemen pesanan, dan smart reordering, termasuk autentikasi aman dan role-based access control.",
+        "bullets": [
+          "Merancang dan mengembangkan SaaS Inventory Management full-stack dari nol menggunakan React, Next.js, TypeScript, Node.js, Prisma, dan PostgreSQL.",
+          "Mengembangkan autentikasi yang aman dan role-based access control (RBAC) untuk admin dan staf.",
+          "Melakukan containerize aplikasi dengan Docker dan mengonfigurasi pipeline CI/CD untuk deployment otomatis.",
+          "Melakukan deployment dan maintenance aplikasi di VPS, termasuk konfigurasi server, SSL, reverse proxy, dan production monitoring."
+        ]
       },
-      "sipres-mobile": {
-        "title": "Sipres Mobile",
-        "desc": "Aplikasi kehadiran berbasis GPS untuk mahasiswa perguruan tinggi, yang memungkinkan pendaftaran dan pencatatan kehadiran secara sederhana melalui smartphone dengan sinkronisasi real-time ke sistem kampus. Aplikasi ini meningkatkan akurasi, mencegah kecurangan dalam pencatatan kehadiran, dan mempermudah pemantauan kehadiran akademik."
+      "ai-resume-builder": {
+        "title": "AI Resume Builder",
+        "desc": "Pembuat resume berbasis AI yang membantu pengguna membuat resume ramah ATS yang disesuaikan dengan deskripsi pekerjaan tertentu, dengan editor live-preview yang responsif.",
+        "bullets": [
+          "Membangun resume builder berbasis AI yang membantu pengguna membuat resume ramah ATS yang disesuaikan untuk masing-masing deskripsi pekerjaan.",
+          "Mengintegrasikan alur kerja AI untuk menulis ulang ringkasan profesional, memperbaiki poin-poin bullet, dan mengoptimalkan resume berdasarkan kata kunci ATS.",
+          "Membangun editor resume yang responsif dengan live preview, komponen reusable, dan state management yang scalable menggunakan Zustand."
+        ]
       },
-      "sipres-frontend": {
-        "title": "Sipres Frontend",
-        "desc": "Antarmuka web modern untuk aplikasi Sipres Mobile, yang menyediakan pengalaman pengguna yang ramah bagi dosen dan administrator untuk mengelola catatan kehadiran mahasiswa."
-      },
-      "sipres-backend": {
-        "title": "Sipres Backend",
-        "desc": "RESTful API yang dirancang untuk mendukung sistem kehadiran mobile bagi mahasiswa dan dosen. API ini menangani autentikasi pengguna, data kehadiran berbasis GPS, dan sinkronisasi catatan kehadiran ke basis data kampus terpusat, memastikan pelacakan kehadiran yang akurat dan aman."
-      },
-      "geo-voyager": {
-        "title": "Geo Voyager",
-        "desc": "Aplikasi pembelajaran matematika berbasis penjelasan modular dan kuis interaktif, dikembangkan untuk mendukung proses pengajaran yang lebih terstruktur dan meningkatkan kemampuan berpikir murid."
-      },
-      "covera": {
-        "title": "Covera",
-        "desc": "Aplikasi chat real-time mirip Discord. Mendukung pesan teks, lampiran, manajemen anggota, serta video call 1:1. Dirancang dengan UI modern menggunakan Tailwind dan Shadcn UI, serta autentikasi melalui Clerk dan database PlanetScale."
+      "live-gallery-photo-app": {
+        "title": "Live Gallery Photo App",
+        "desc": "Platform berbagi foto acara secara real-time dari kamera ke cloud, dibangun dengan React Native dan Cloudflare Workers, mendukung upload gambar yang aman, manajemen metadata, dan pengambilan galeri.",
+        "bullets": [
+          "Membangun platform berbagi foto dari kamera ke cloud secara real-time dari nol menggunakan React Native dan Cloudflare Workers.",
+          "Mengimplementasikan alur capture kamera dan UI galeri berbasis Expo dengan editor yang responsif dan mobile-first untuk berbagi foto acara secara hampir real-time.",
+          "Mengembangkan RESTful API dengan Hono dan TypeScript untuk upload gambar yang aman, manajemen metadata, dan pengambilan galeri, mendukung alur kerja aplikasi mobile."
+        ]
       }
     }
   },
@@ -116,8 +210,8 @@
         "desc": "Stack inti untuk pengembangan mobile & web."
       },
       "database": {
-        "title": "Basis Data",
-        "desc": "Penyimpanan data relasional & realtime."
+        "title": "Basis Data & Penyimpanan",
+        "desc": "Penyimpanan data relasional, realtime, dan object storage."
       },
       "tools": {
         "title": "Peralatan",

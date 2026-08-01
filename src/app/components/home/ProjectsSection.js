@@ -75,6 +75,12 @@ export default function ProjectsSection() {
               </div>
 
               <div className="mt-4 flex gap-4 text-sm">
+                <Link
+                  href={`/projects/${p.slug}`}
+                  className="text-violet-300 hover:text-violet-200"
+                >
+                  {t('projects.details')} →
+                </Link>
                 {p.demo && (
                   <Link
                     href={p.demo}
@@ -82,6 +88,24 @@ export default function ProjectsSection() {
                     className="text-zinc-400 hover:text-white"
                   >
                     {t('projects.demo')}
+                  </Link>
+                )}
+                {p.playStore && (
+                  <Link
+                    href={p.playStore}
+                    target="_blank"
+                    className="text-zinc-400 hover:text-white"
+                  >
+                    {t('projects.playStore')}
+                  </Link>
+                )}
+                {p.appStore && (
+                  <Link
+                    href={p.appStore}
+                    target="_blank"
+                    className="text-zinc-400 hover:text-white"
+                  >
+                    {t('projects.appStore')}
                   </Link>
                 )}
               </div>

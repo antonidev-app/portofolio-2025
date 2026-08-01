@@ -2,12 +2,13 @@
   "nav": {
     "home": "home",
     "skills": "skills",
+    "experience": "experience",
     "projects": "projects",
     "contacts": "contacts"
   },
   "hero": {
-    "title": "Lintang Luthfiantoni — Mobile Developer | React Developer | Front-end Engineer",
-    "desc": "Mobile & Front-End Developer with 5+ years building cross-platform apps using React Native, React JS, and TypeScript. Skilled in performance optimization, state management (Redux, Zustand), API integration, CI/CD, and Agile collaboration.",
+    "title": "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
+    "desc": "Strong focus on maintainability, automated testing, CI/CD pipelines, and improving engineering productivity, quality, and development workflows, with experience in React Native mobile development for iOS and Android, offline-capable workflow synchronization, JavaScript-based mobile apps, UI components, RESTful API integration, Redux, Zustand, React Query, Expo/EAS builds, Git version control, responsive mobile UI, reusable frontend components, mobile UI/UX principles, and native device capabilities in production apps.",
     "cta": "Contact me"
   },
   "quote": {
@@ -17,79 +18,172 @@
   "sections": {
     "viewAll": "View all →",
     "skills": "skills",
+    "experience": "experience",
     "projects": "projects",
     "contacts": "contacts",
     "realWorldProjects": "real-world-projects",
     "personalProjects": "personal-projects",
     "certificates": "certificates"
   },
+  "experience": {
+    "items": {
+      "jod-fullstack": {
+        "bullets": [
+          "Delivered end-to-end frontend web features for jodapp.com, supporting core business operations, admin workflows, and responsive user-centric interfaces.",
+          "Developed and maintained scalable backend and frontend solutions, including APIs and BFF-style support, to support platform stability and growth.",
+          "Built RESTful APIs (Ruby on Rails) and integrated AWS S3 to enable secure and efficient data and file management.",
+          "Implemented SEO best practices to improve search visibility, organic traffic, and product discoverability.",
+          "Optimized application performance and functionality to better align with evolving business needs."
+        ]
+      },
+      "jod-mobile": {
+        "bullets": [
+          "Improved mobile app responsiveness by optimizing Redux data handling and Context API usage, reducing unnecessary RESTful API calls across iOS and Android in React Native apps.",
+          "Enhanced app stability by refactoring legacy modules and strengthening error-handling, debugging, and bug-fixing patterns to better handle hardware, network variability, offline connectivity, and production issues.",
+          "Implemented SSL pinning and secure storage to strengthen mobile security and reduce vulnerability risks.",
+          "Collaborated with cross-functional teams to turn requirements into user-facing features and ship roadmap features for thousands of active gig workers.",
+          "Improved CI/CD reliability by integrating automated testing, quality checks, code reviews, release workflows, and versioning to strengthen release quality and delivery across iOS and Android."
+        ]
+      },
+      "indo-teknologi-cemerlang": {
+        "bullets": [
+          "Delivered React Native app features including real-time order tracking, driver assignment workflows, in-app chat, offline-capable synchronization, and local data storage across iOS and Android.",
+          "Collaborated with backend and product teams to ensure seamless RESTful API integration, stable releases, and a consistent user experience across iOS and Android.",
+          "Built reusable UI components and improved codebase maintainability through modular frontend architecture and standardized coding practices."
+        ]
+      },
+      "solusi-teknologi-nusantara": {
+        "bullets": [
+          "Built responsive, mobile-first UI components using React.js and Tailwind CSS, with close attention to design quality and user experience.",
+          "Refactored legacy components into modular hooks to reduce code redundancy and improve maintainability.",
+          "Improved rendering performance across key pages to enhance UX on low-end devices."
+        ]
+      },
+      "sentra-aktiva": {
+        "bullets": [
+          "Developed and improved mobile features including push notifications, real-time updates, deep linking, and app performance optimizations to enhance app usability.",
+          "Improved app stability by optimizing caching mechanisms and data-fetching strategies for more reliable mobile app performance."
+        ]
+      },
+      "twin-group": {
+        "bullets": [
+          "Built fullstack modules using React.js, Laravel, and MySQL for service tracking, stock monitoring, and financial reporting.",
+          "Improved backend–frontend communication, resulting in a 25% improvement in system performance.",
+          "Automated report generation, reducing manual processing time by 40%."
+        ]
+      }
+    }
+  },
   "projects": {
     "repo": "Repo",
     "demo": "Demo",
+    "playStore": "Play Store",
+    "appStore": "App Store",
+    "details": "Details",
+    "backToProjects": "Back to projects",
     "items": {
+      "jod-board": {
+        "title": "Jod — Jod Board",
+        "desc": "Job-search web platform for part-time, gig, and full-time jobs in Singapore, with a focus on blue-collar workers, offering insurance and rewards points for gig workers after each completed job.",
+        "bullets": [
+          "Developed and shipped end-to-end web features, including ads management and talent role workflows, to support core business operations.",
+          "Maintained clean, modular codebases across frontend (React.js) and backend (Ruby on Rails) for long-term scalability and easier onboarding.",
+          "Integrated PostgreSQL and AWS S3 to enable reliable data persistence and secure file management across the platform."
+        ]
+      },
       "jod": {
-        "title": "Jod",
-        "desc": "Real-time job-matching platform connecting freelance job seekers with businesses."
-      },
-      "jod-gig-partners": {
-        "title": "Jod: Gig Partners",
-        "desc": "Real-time job-matching platform connecting freelance job seekers with businesses."
-      },
-      "getride-web": {
-        "title": "Get&Ride: Car Rental",
-        "desc": "A car rental website that supports multiple service categories with chat and order management."
+        "title": "Jod — Gig Job Platform",
+        "desc": "Business app for finding flexible jobs with next-day payment, connecting users with short-term or flexible work opportunities.",
+        "bullets": [
+          "Improved real-time workflows (clock-in/out, job updates) for more accurate task synchronization across React Native mobile screens, supporting deep linking and offline-capable workflow synchronization.",
+          "Strengthened mobile app security with secure storage and SSL pinning for safer React Native app delivery.",
+          "Refactored major modules to reduce crashes and improve stability."
+        ]
       },
       "getride-car": {
-        "title": "Get&Ride: Car Rental",
-        "desc": "Cross-platform car rental app supporting multiple service categories with chat and order management."
+        "title": "Get&Ride — Car Rental Platform",
+        "desc": "Cross-platform car rental app for finding affordable and trusted rentals in Bali and Singapore, with real-time chat and order management.",
+        "bullets": [
+          "Delivered rental flows, real-time chat, and order management across Bali and Singapore.",
+          "Optimized startup performance by 30% through bundle splitting and asset caching, improving app quality and mobile app responsiveness.",
+          "Improved API integration stability through closer coordination on data structures with backend teams."
+        ]
       },
       "getride-driver": {
-        "title": "Get&Ride: Driver",
-        "desc": "Driver companion app for task management, wallet, and real-time job updates."
+        "title": "Get&Ride Driver — Driver Operations App",
+        "desc": "Driver app for accepting and completing car rental orders, helping drivers manage rental requests and finish trips easily.",
+        "bullets": [
+          "Developed a driver operations workflow including job acceptance, task execution, and wallet management.",
+          "Improved loading speed by optimizing caching and render performance."
+        ]
       },
       "aroma-medan": {
-        "title": "Aroma Medan",
-        "desc": "E-commerce & food delivery app for specialty products with real-time tracking and analytics."
+        "title": "Aroma Medan — E-commerce & Food Delivery",
+        "desc": "Food and drink shopping app that lets users buy Aroma Medan products more quickly.",
+        "bullets": [
+          "Enhanced the order processing flow and integrated Firebase Analytics for business insights.",
+          "Delivered UI and performance improvements based on user feedback."
+        ]
       },
       "sis": {
-        "title": "Service Information System (SIS)",
-        "desc": "Comprehensive platform for service operations, assignments, inventory, and automated reports."
+        "title": "SIS - Sistem Informasi Servis Twincom",
+        "desc": "Service information system for Twincom Service Center supporting the management of repair and service activities.",
+        "bullets": [
+          "Led the complete software development lifecycle independently, including requirements analysis, system architecture, frontend, backend, database design, deployment, and maintenance.",
+          "Built modules for service requests, repair tracking, customer management, technician assignment, and repair status monitoring.",
+          "Configured CI/CD pipelines and managed production deployments to ensure reliable software delivery."
+        ]
       },
-      "atma-education": {
-        "title": "Atma Education",
-        "desc": "A private tutoring service for elementary, middle, and high school students, offering both online and offline lessons to provide flexible learning options."
+      "kbm-digital": {
+        "title": "KBM Digital",
+        "desc": "Management app for mosque learning and teaching activities, helping coordinate educational programs within a mosque setting.",
+        "bullets": [
+          "Designed and developed a web-based management system from scratch to streamline mosque and Islamic learning center (TPA) operations.",
+          "Built modules for managing teachers, students, classes, attendance, schedules, and learning activities.",
+          "Implemented secure authentication and role-based access control (RBAC) for administrators, teachers, and staff."
+        ]
       },
       "citra-mutiara-ilmu": {
         "title": "Citra Mutiara Ilmu",
-        "desc": "Platform for an educational publishing company that sells early-childhood learning books, teaching aids, and various school supplies to support PAUD and other educational institutions."
+        "desc": "Platform for a Surabaya-based book printing and publishing company, including PAUD books, general printing services, and school supplies.",
+        "bullets": [
+          "Designed and developed a full-stack inventory and stock management system using Laravel, Livewire, and MySQL, with backend API development and integration.",
+          "Collaborated directly with the client to gather requirements, translate business workflows into technical solutions, and deliver production-ready features.",
+          "Configured Docker-based development and production environments to ensure deployment consistency.",
+          "Managed source control, CI/CD pipelines, bug fixes, feature enhancements, and post-launch support."
+        ]
       }
     }
   },
   "personalProjects": {
     "items": {
-      "rss-kemendikbud": {
-        "title": "RSS Kemendikbud",
-        "desc": "Lightweight Node.js application that scrapes the latest announcements from the official Kemendikbud Dikti website and converts them into a valid RSS feed."
+      "grinstock": {
+        "title": "Grinstock — Inventory Management SaaS",
+        "desc": "Full-stack inventory management and stock tracking SaaS with real-time tracking, order management, and smart reordering, including secure authentication and role-based access control.",
+        "bullets": [
+          "Designed and developed a full-stack Inventory Management SaaS from scratch using React, Next.js, TypeScript, Node.js, Prisma, and PostgreSQL.",
+          "Developed secure authentication and role-based access control (RBAC) for administrators and staff.",
+          "Containerized the application with Docker and configured CI/CD pipelines for automated deployment.",
+          "Deployed and maintained the application on a VPS, including server configuration, SSL, reverse proxy, and production monitoring."
+        ]
       },
-      "sipres-mobile": {
-        "title": "Sipres Mobile",
-        "desc": "A GPS-based attendance app for university students, enabling simple check-in and check-out via smartphone with real-time synchronization to the campus system. It improves accuracy, prevents fraudulent attendance, and streamlines academic presence tracking."
+      "ai-resume-builder": {
+        "title": "AI Resume Builder",
+        "desc": "AI-powered resume builder that helps users create ATS-friendly resumes tailored to specific job descriptions, with a responsive live-preview editor.",
+        "bullets": [
+          "Engineered an AI-powered resume builder that helps users create ATS-friendly resumes customized for individual job descriptions.",
+          "Integrated AI workflows to rewrite professional summaries, improve bullet points, and optimize resumes based on ATS keywords.",
+          "Built a responsive resume editor with live preview, reusable components, and scalable state management using Zustand."
+        ]
       },
-      "sipres-frontend": {
-        "title": "Sipres Frontend",
-        "desc": "A modern web interface for the Sipres Mobile app, providing a user-friendly experience for lecturers and administrators to manage student attendance records."
-      },
-      "sipres-backend": {
-        "title": "Sipres Backend",
-        "desc": "RESTful backend API designed to support a mobile attendance system for students and lecturers. It handles user authentication, GPS-based presence data, and syncing attendance records to a centralized campus database, ensuring accurate and secure presence tracking."
-      },
-      "geo-voyager": {
-        "title": "Geo Voyager",
-        "desc": "A mathematics learning application based on modular explanations and interactive quizzes, developed to support a more structured teaching process and improve students' thinking skills."
-      },
-      "covera": {
-        "title": "Covera",
-        "desc": "A real-time chat application similar to Discord. Features text messaging, file attachments, member management, and video calls. Designed with a modern UI using Tailwind CSS and Shadcn UI, and authentication via Clerk and PlanetScale database."
+      "live-gallery-photo-app": {
+        "title": "Live Gallery Photo App",
+        "desc": "Camera-to-cloud live event photo sharing platform built with React Native and Cloudflare Workers, supporting secure image upload, metadata management, and gallery retrieval.",
+        "bullets": [
+          "Built a camera-to-cloud live photo sharing platform from scratch using React Native and Cloudflare Workers.",
+          "Implemented Expo-based camera capture and gallery UI flows with a responsive, mobile-first editor for near real-time event photo sharing.",
+          "Developed RESTful APIs with Hono and TypeScript for secure image upload, metadata management, and gallery retrieval, supporting a mobile app workflow."
+        ]
       }
     }
   },
@@ -116,8 +210,8 @@
         "desc": "Core stack for mobile & web development."
       },
       "database": {
-        "title": "Database",
-        "desc": "Relational & realtime data stores."
+        "title": "Database & Storage",
+        "desc": "Relational, realtime, and object data stores."
       },
       "tools": {
         "title": "Tools",
