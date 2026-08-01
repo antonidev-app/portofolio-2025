@@ -4,11 +4,12 @@
     "skills": "skills",
     "experience": "experience",
     "projects": "projects",
+    "askMe": "ask-me",
     "contacts": "contacts"
   },
   "hero": {
-    "title": "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
-    "desc": "Strong focus on maintainability, automated testing, CI/CD pipelines, and improving engineering productivity, quality, and development workflows, with experience in React Native mobile development for iOS and Android, offline-capable workflow synchronization, JavaScript-based mobile apps, UI components, RESTful API integration, Redux, Zustand, React Query, Expo/EAS builds, Git version control, responsive mobile UI, reusable frontend components, mobile UI/UX principles, and native device capabilities in production apps.",
+    "title": "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
+    "desc": "Full-stack engineer with a strong focus on maintainability, automated testing, CI/CD pipelines, and improving engineering productivity, quality, and development workflows — across React Native mobile apps for iOS and Android, React/Next.js frontend, and backend systems built with Ruby on Rails, Laravel, and Node.js. Experienced in offline-capable workflow synchronization, RESTful API integration, Redux, Zustand, React Query, Expo/EAS builds, PostgreSQL/MySQL database design, Git version control, responsive UI, and reusable, production-grade components across mobile and web.",
     "cta": "Contact me"
   },
   "quote": {
@@ -23,7 +24,8 @@
     "contacts": "contacts",
     "realWorldProjects": "real-world-projects",
     "personalProjects": "personal-projects",
-    "certificates": "certificates"
+    "certificates": "certificates",
+    "askMe": "ask-me-anything"
   },
   "experience": {
     "items": {
@@ -186,6 +188,23 @@
         ]
       }
     }
+  },
+  "askMe": {
+    "intro": "Curious about something specific? Ask my AI assistant — it's trained on my real experience, skills, and projects.",
+    "placeholder": "Ask me anything about my work...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "disclaimer": "Answers are AI-generated from my profile data and may not always be accurate.",
+    "promptLabel": "visitor@antonidev:~$",
+    "aiLabel": "lintang-ai@antonidev:~$",
+    "errorGeneric": "Something went wrong. Please try again in a moment.",
+    "errorRateLimited": "Too many questions at once — please wait a bit before trying again.",
+    "suggestions": [
+      "What's your tech stack?",
+      "Tell me about your experience at Jod",
+      "Are you open for freelance work?",
+      "What was the hardest project you've worked on?"
+    ]
   },
   "contacts": {
     "sayHello": "Say hello →",

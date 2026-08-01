@@ -4,11 +4,12 @@
     "skills": "skills",
     "experience": "pengalaman",
     "projects": "projects",
+    "askMe": "ask-me",
     "contacts": "contacts"
   },
   "hero": {
-    "title": "Lintang Luthfiantoni — Senior React Native Developer | Mobile Software Developer",
-    "desc": "Fokus kuat pada maintainability, automated testing, CI/CD pipeline, serta peningkatan produktivitas engineering, kualitas, dan alur kerja pengembangan, dengan pengalaman dalam pengembangan mobile React Native untuk iOS dan Android, sinkronisasi alur kerja yang mendukung offline, aplikasi mobile berbasis JavaScript, komponen UI, integrasi RESTful API, Redux, Zustand, React Query, build Expo/EAS, version control Git, UI mobile yang responsif, komponen frontend yang reusable, prinsip UI/UX mobile, dan kapabilitas perangkat native pada aplikasi production.",
+    "title": "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
+    "desc": "Full-stack engineer dengan fokus kuat pada maintainability, automated testing, CI/CD pipeline, serta peningkatan produktivitas engineering, kualitas, dan alur kerja pengembangan — mencakup aplikasi mobile React Native untuk iOS dan Android, frontend React/Next.js, hingga sistem backend menggunakan Ruby on Rails, Laravel, dan Node.js. Berpengalaman dalam sinkronisasi alur kerja yang mendukung offline, integrasi RESTful API, Redux, Zustand, React Query, build Expo/EAS, desain database PostgreSQL/MySQL, version control Git, UI yang responsif, serta komponen production-grade yang reusable di mobile maupun web.",
     "cta": "Hubungi saya"
   },
   "quote": {
@@ -23,7 +24,8 @@
     "contacts": "contacts",
     "realWorldProjects": "real-world-projects",
     "personalProjects": "project-pribadi",
-    "certificates": "sertifikasi"
+    "certificates": "sertifikasi",
+    "askMe": "tanya-apa-saja"
   },
   "experience": {
     "items": {
@@ -186,6 +188,23 @@
         ]
       }
     }
+  },
+  "askMe": {
+    "intro": "Penasaran soal sesuatu yang spesifik? Tanya AI assistant saya — dilatih dengan pengalaman, skill, dan project saya yang sebenarnya.",
+    "placeholder": "Tanya apa saja soal pekerjaan saya...",
+    "send": "Kirim",
+    "thinking": "Sedang berpikir...",
+    "disclaimer": "Jawaban dihasilkan AI berdasarkan data profil saya dan mungkin tidak selalu akurat.",
+    "promptLabel": "visitor@antonidev:~$",
+    "aiLabel": "lintang-ai@antonidev:~$",
+    "errorGeneric": "Terjadi kesalahan. Silakan coba lagi sebentar.",
+    "errorRateLimited": "Terlalu banyak pertanyaan sekaligus — mohon tunggu sebentar sebelum mencoba lagi.",
+    "suggestions": [
+      "Apa tech stack kamu?",
+      "Ceritakan pengalaman kamu di Jod",
+      "Apakah kamu terbuka untuk kerja freelance?",
+      "Apa project tersulit yang pernah kamu kerjakan?"
+    ]
   },
   "contacts": {
     "sayHello": "Sapa saya →",

@@ -2514,6 +2514,11 @@ object.values@^1.1.6, object.values@^1.2.1:
     define-properties "^1.2.1"
     es-object-atoms "^1.0.0"
 
+openai@^7.3.0:
+  version "7.3.0"
+  resolved "https://registry.yarnpkg.com/openai/-/openai-7.3.0.tgz#97a6b514396b20ef01ad0afbcbd86d512bfa1d20"
+  integrity sha512-FLnIAkDEP3grs+BSDpqxEWVR37yG97/hs95lajF8SnHuA5nqtssh0uJVXbPhODNEoZqar+nEd+fIeGJgwoLUmg==
+
 optionator@^0.9.3:
   version "0.9.4"
   resolved "https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz"

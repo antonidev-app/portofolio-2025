@@ -69,6 +69,7 @@ export default function Header() {
           <Link href="/skills#skills" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>skills</Link>
           <Link href="/#experience" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>experience</Link>
           <Link href="/projects#projects" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>projects</Link>
+          <Link href="/#ask-me" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>ask-me</Link>
           <Link href="/#contacts" className="text-zinc-400 hover:text-white"><span className="text-violet-400 hover:text-violet-500">#</span>contacts</Link>
           <button
             type="button"
@@ -113,6 +114,9 @@ export default function Header() {
                 </Link>
                 <Link href="/projects#projects" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
                   <span className="text-violet-400 hover:text-violet-500">#</span>projects
+                </Link>
+                <Link href="/#ask-me" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
+                  <span className="text-violet-400 hover:text-violet-500">#</span>ask-me
                 </Link>
                 <Link href="/#contacts" className="text-zinc-400 hover:text-white" onClick={() => setIsMenuOpen(false)}>
                   <span className="text-violet-400 hover:text-violet-500">#</span>contacts
