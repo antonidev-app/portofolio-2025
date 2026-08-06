@@ -1,10 +1,10 @@
 'use client'
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { projects } from "../../../data/projects";
 import Link from "next/link";
+import ProjectImage from "./ProjectImage";
 
 export default function RealWorldProjectsSection() {
   const { t } = useTranslation();
@@ -29,13 +29,10 @@ export default function RealWorldProjectsSection() {
             </div>
 
             <div className="relative h-36 w-full">
-              <Image
+              <ProjectImage
                 src={p.image}
                 alt={`${p.title} banner`}
-                fill
-                sizes="(min-width: 768px) 33vw, 100vw"
-                className="object-cover opacity-80 transition-transform duration-300 group-hover:scale-[1.03]"
-                priority={false}
+                imgClassName="transition-transform duration-300 group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
               <span className="absolute bottom-2 left-2 inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">

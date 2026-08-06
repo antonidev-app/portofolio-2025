@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { personalProjects } from "../../../data/personal-projects";
 import Link from "next/link";
+import ProjectImage from "./ProjectImage";
 
 export default function PersonalProjectsSection() {
   const { t } = useTranslation();
@@ -31,8 +32,13 @@ export default function PersonalProjectsSection() {
             viewport={{ once: true, amount: 0.2 }}
             whileHover={{ y: -4 }}
           >
-            <div className="relative w-full h-1">
-              <div className="absolute inset-0 bg-linear-to-r from-violet-600/25 via-transparent to-transparent"></div>
+            <div className="relative h-36 w-full">
+              <ProjectImage
+                src={p.image}
+                alt={`${p.title} banner`}
+                imgClassName="transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+              <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
             </div>
 
             <div className="p-4">

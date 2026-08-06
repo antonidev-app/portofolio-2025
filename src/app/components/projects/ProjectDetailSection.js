@@ -1,9 +1,9 @@
 'use client'
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import Link from "next/link";
+import ProjectImage from "./ProjectImage";
 
 export default function ProjectDetailSection({ project }) {
   const { t } = useTranslation();
@@ -34,19 +34,10 @@ export default function ProjectDetailSection({ project }) {
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
-        {project.image && (
-          <div className="relative h-56 sm:h-72 w-full">
-            <Image
-              src={project.image}
-              alt={`${title} banner`}
-              fill
-              sizes="100vw"
-              className="object-cover opacity-80"
-              priority
-            />
-            <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
-          </div>
-        )}
+        <div className="relative h-56 sm:h-72 w-full">
+          <ProjectImage src={project.image} alt={`${title} banner`} priority />
+          <div className="absolute inset-0 bg-linear-to-tr from-violet-600/25 via-transparent to-transparent"></div>
+        </div>
 
         <div className="p-6">
           <div className="flex items-center justify-between">
