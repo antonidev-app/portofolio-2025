@@ -76,7 +76,7 @@ export async function POST(req) {
     stream = await client.chat.completions.create({
       model: process.env.OPENAI_MODEL || "gpt-5-mini",
       messages: [{ role: "system", content: buildSystemPrompt() }, ...history],
-      max_completion_tokens: 400,
+      max_completion_tokens: 700,
       temperature: 0.7,
       stream: true,
     });
