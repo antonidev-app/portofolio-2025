@@ -112,19 +112,19 @@ export default function HeroSection() {
         >
           <div className="relative aspect-[4/5]">
             {/* shapes behind the portrait */}
-            <div className="absolute inset-0 translate-x-4 translate-y-3 -skew-x-6 rounded-[2.5rem] bg-lime" />
-            <div className="absolute inset-0 -translate-x-3 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
+            <div className="absolute inset-0 translate-x-4 translate-y-4 -skew-x-6 rounded-[2.5rem] bg-lime" />
+            <div className="absolute inset-0 -translate-x-3 -translate-y-2 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
 
-            {/* card: the portrait is cropped (head to arms) and stays fully inside the card */}
-            <div className="absolute inset-0 overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-b from-accent-strong to-[#0d4a22]">
-              <div className="absolute inset-x-[5%] bottom-0 top-[9%]">
+            {/* original 4:5 card; the image file itself is pre-cropped (head to arms) and fits inside it */}
+            <div className="absolute inset-0 overflow-hidden rounded-[2.5rem] border border-white/10 bg-linear-to-b from-accent-strong to-[#0d4a22]">
+              <div className="absolute inset-x-[6%] bottom-0 top-[8%]">
                 <Image
-                  src="/images/hero-cutout.webp"
+                  src="/images/hero-portrait.webp"
                   alt="Lintang Luthfiantoni"
                   fill
                   priority
-                  sizes="(min-width: 768px) 380px, 90vw"
-                  className="object-cover object-top drop-shadow-[0_10px_30px_rgba(0,0,0,0.35)]"
+                  sizes="(min-width: 768px) 360px, 90vw"
+                  className="object-contain object-bottom drop-shadow-[0_10px_30px_rgba(0,0,0,0.35)]"
                 />
               </div>
             </div>
