@@ -1,65 +1,11 @@
 'use client'
 
-import { motion } from "framer-motion";
-import { useTranslation } from "react-i18next";
-import { skills } from "../../../data/skills";
+import SkillsGrid from "./SkillsGrid";
 
 export default function AllSkillsSection() {
-  const { t } = useTranslation();
-  const fadeIn = {
-    hidden: { opacity: 0, y: 24 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-  };
-
   return (
-    <section id="skills" className="scroll-mt-24">
-      <div className="flex items-center justify-between">
-        <h2 className="text-base font-semibold text-white">
-          <span className="text-violet-400">#</span>{t('sections.skills')}
-        </h2>
-      </div>
-
-      <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-        {skills.map((s) => (
-          <motion.article
-            key={s.slug ?? s.title}
-            className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-0 overflow-hidden hover:border-violet-500/50 transition-colors"
-            variants={fadeIn}
-            initial="show"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.2 }}
-            whileHover={{ y: -4 }}
-          >
-            <div className="relative w-full h-1">
-              <div className="absolute inset-0 bg-linear-to-r from-violet-600/25 via-transparent to-transparent"></div>
-            </div>
-
-            <div className="p-4">
-              <div className="flex items-center justify-between">
-                <span className="inline-flex items-center text-[11px] px-2 py-1 border border-white/20 bg-zinc-900/60 text-zinc-200">#{s.slug}</span>
-                <div className="h-2 w-2 rounded-full bg-violet-500/80 group-hover:bg-violet-400 transition-colors"></div>
-              </div>
-              <h3 className="mt-2 text-lg font-semibold text-white">
-                {t(s.titleKey, { defaultValue: s.title })}
-              </h3>
-              <p className="mt-2 text-sm text-zinc-400">
-                {t(s.descriptionKey, { defaultValue: s.description })}
-              </p>
-
-              <div className="mt-3 flex flex-wrap gap-2">
-                {s.items.map((item) => (
-                  <span
-                    key={`${s.slug}-${item}`}
-                    className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-2 py-1 text-xs text-violet-300"
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </motion.article>
-        ))}
-      </div>
+    <section id="skills" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-14">
+      <SkillsGrid />
     </section>
   );
 }

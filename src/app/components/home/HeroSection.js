@@ -3,66 +3,130 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import { ArrowRight, Github, Linkedin } from "lucide-react";
 import Link from "next/link";
+import { experience } from "../../../data/experience";
+
+const badges = [
+  { label: "React Native", cls: "-left-2 top-8 sm:-left-8", r: "-6deg", d: "0s" },
+  { label: "Next.js", cls: "-right-2 top-24 sm:-right-6", r: "5deg", d: "1.2s" },
+  { label: "Rails", cls: "-left-2 bottom-20 sm:-left-10", r: "4deg", d: "2.4s" },
+];
+
+const rise = (delay = 0) => ({
+  initial: { opacity: 0, y: 24 },
+  animate: { opacity: 1, y: 0 },
+  transition: { delay, duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+});
 
 export default function HeroSection() {
   const { t } = useTranslation();
-  const fadeIn = {
-    hidden: { opacity: 0, y: 24 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-  };
-  const stagger = {
-    hidden: {},
-    show: { transition: { staggerChildren: 0.12 } },
-  };
+  const current = experience[0];
 
   return (
-    <motion.section
-      id="home"
-      className="grid grid-cols-1 md:grid-cols-2 items-center gap-4 scroll-mt-24"
-      variants={stagger}
-      initial="show"
-      whileInView="show"
-      viewport={{ once: true, amount: 0.2 }}
-    >
-      <motion.div className="flex flex-col gap-6" variants={fadeIn}>
-        <h1 className="text-xl sm:text-2xl md:text-3xl font-semibold leading-tight">
-          Lintang Luthfiantoni — <span className="text-violet-400">Full Stack</span> Engineer | <span className="text-violet-400">React Native</span> Developer | <span className="text-violet-400">Frontend</span> Developer
-        </h1>
+    <section id="home" className="relative scroll-mt-24 overflow-hidden">
+      <div className="bg-grid pointer-events-none absolute inset-0" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-accent-strong/20 blur-[120px]" />
 
-        <p className="w-full text-sm sm:text-base text-zinc-400">
-          {t('hero.desc')}
-        </p>
+      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 px-6 pb-24 pt-14 md:grid-cols-[1.15fr_1fr] md:pt-20">
+        <div className="min-w-0">
+          <motion.p {...rise()} className="font-mono text-sm font-medium text-accent">
+            {t("hero.eyebrow")}
+          </motion.p>
 
-        <div className="flex items-center gap-4">
-          <Link
-            href="#contacts"
-            className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-4 py-2 text-sm font-medium text-violet-300 hover:bg-violet-500/20"
+          <motion.h1
+            {...rise(0.08)}
+            className="mt-4 text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl"
           >
-            {t('hero.cta')}
-          </Link>
-        </div>
-      </motion.div>
+            Full Stack{" "}
+            <span className="bg-gradient-to-r from-accent to-lime bg-clip-text text-transparent">Engineer</span>
+            <br />& React Native Developer
+          </motion.h1>
 
-      <div className="relative">
-        <div className="relative mx-auto w-full max-w-sm">
-          <Image
-            src="/images/hero.png"
-            alt="Hero"
-            width={469}
-            height={386}
-            className="w-full rounded-lg object-cover grayscale"
-            priority
-          />
-          <div className="absolute -left-12 top-12 h-24 w-24 border-2 border-violet-500"></div>
-          <div className="absolute left-8 top-32 h-24 w-24 border border-violet-500"></div>
-          <div className="absolute -right-10 top-28 grid grid-cols-6 gap-1 p-2">
-            {Array.from({ length: 24 }).map((_, i) => (
-              <span key={i} className="h-1.5 w-1.5 rounded-sm bg-zinc-300/70"></span>
-            ))}
-          </div>
+          <motion.p {...rise(0.16)} className="mt-6 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+            {t("hero.tagline")}
+          </motion.p>
+
+          <motion.div {...rise(0.24)} className="mt-8 flex flex-wrap items-center gap-4">
+            <Link
+              href="/#contacts"
+              className="group inline-flex h-12 items-center gap-3 rounded-full bg-accent-strong pl-6 pr-1.5 text-sm font-semibold text-white transition-colors hover:bg-accent-strong/90"
+            >
+              {t("hero.cta")}
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-black transition-transform group-hover:translate-x-0.5">
+                <ArrowRight size={16} />
+              </span>
+            </Link>
+            <Link href="/#projects" className="inline-flex h-12 items-center rounded-full border border-line px-6 text-sm font-medium text-zinc-300 transition-colors hover:border-accent/60 hover:text-white">
+              {t("hero.viewWork")}
+            </Link>
+            <div className="flex items-center gap-2">
+              <Link
+                href="https://github.com/antoniluthfi"
+                target="_blank"
+                aria-label="github"
+                className="flex h-12 w-12 items-center justify-center rounded-full border border-line text-zinc-300 transition-colors hover:border-accent/60 hover:text-white"
+              >
+                <Github size={17} />
+              </Link>
+              <Link
+                href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/"
+                target="_blank"
+                aria-label="linkedin"
+                className="flex h-12 w-12 items-center justify-center rounded-full border border-line text-zinc-300 transition-colors hover:border-accent/60 hover:text-white"
+              >
+                <Linkedin size={17} />
+              </Link>
+            </div>
+          </motion.div>
+
+          {current && (
+            <motion.div
+              {...rise(0.4)}
+              className="mt-10 inline-flex max-w-full items-center gap-3 rounded-2xl border border-line bg-surface/70 px-4 py-2 text-xs text-zinc-400"
+            >
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+              </span>
+              <span>
+                {t("hero.currently")}: <span className="text-zinc-200">{current.title}</span> @ {current.company}
+              </span>
+            </motion.div>
+          )}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ delay: 0.15, duration: 0.8 }}
+          className="relative mx-auto w-full max-w-sm"
+        >
+          <div className="absolute inset-0 translate-x-4 translate-y-4 -skew-x-6 rounded-[2.5rem] bg-lime/90" />
+          <div className="absolute inset-0 -translate-x-3 -translate-y-2 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border border-white/10 bg-surface-2">
+            <Image
+              src="/images/hero.png"
+              alt="Lintang Luthfiantoni"
+              fill
+              priority
+              sizes="(min-width: 768px) 380px, 90vw"
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          </div>
+
+          {badges.map((b) => (
+            <span
+              key={b.label}
+              className={`float absolute ${b.cls} rounded-2xl border border-white/15 bg-surface/80 px-3.5 py-2 font-mono text-xs text-white shadow-xl backdrop-blur-md`}
+              style={{ "--r": b.r, animationDelay: b.d }}
+            >
+              {b.label}
+            </span>
+          ))}
+        </motion.div>
       </div>
-    </motion.section>
+    </section>
   );
 }

@@ -1,7 +1,6 @@
 import "../../i18n";
 
 import Header from "../../components/home/Header";
-import Sidebar from "../../components/home/Sidebar";
 import Footer from "../../components/home/Footer";
 import ProjectDetailSection from "../../components/projects/ProjectDetailSection";
 import { projects } from "../../../data/projects";
@@ -36,13 +35,15 @@ export default async function ProjectDetailPage({ params }) {
     notFound();
   }
 
-  return (
-    <div className="min-h-screen bg-[#1f1f29] text-zinc-200 antialiased">
-      <Header />
-      <Sidebar />
+  const index = allProjects.indexOf(project);
+  const next = allProjects[(index + 1) % allProjects.length];
 
-      <main className="mx-auto max-w-6xl px-8 pt-8 pb-24">
-        <ProjectDetailSection project={project} />
+  return (
+    <div className="min-h-screen bg-background text-zinc-200 antialiased">
+      <Header />
+
+      <main>
+        <ProjectDetailSection project={project} next={next.slug === project.slug ? null : next} />
       </main>
 
       <Footer />

@@ -1,8 +1,9 @@
 'use client'
 
-import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { experience } from "../../../data/experience";
+import Reveal from "../ui/Reveal";
+import SectionHeading from "../ui/SectionHeading";
 
 function groupByCompany(list) {
   const groups = [];
@@ -20,86 +21,64 @@ function groupByCompany(list) {
 
 export default function ExperienceSection() {
   const { t } = useTranslation();
-  const fadeIn = {
-    hidden: { opacity: 0, y: 24 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-  };
-
   const groups = groupByCompany(experience);
 
   return (
-    <section id="experience" className="mt-20 scroll-mt-24">
-      <div className="flex items-center justify-between">
-        <h2 className="text-base font-semibold text-white">
-          <span className="text-violet-400">#</span>{t('sections.experience')}
-        </h2>
-      </div>
+    <section id="experience" className="border-y border-line bg-surface/40 scroll-mt-24">
+      <div className="mx-auto max-w-6xl px-6 py-24">
+        <SectionHeading index="02 / EXPERIENCE" title={t("sections.experience")} />
 
-      <div className="mt-6 flex flex-col gap-6">
-        {groups.map((group) => {
-          const isGrouped = group.roles.length > 1;
-          const overallStart = group.roles[group.roles.length - 1].startDate;
-          const overallEnd = group.roles[0].endDate;
+        <div className="relative mt-12 ml-2 border-l border-line pl-8 sm:ml-0 sm:pl-10">
+          {groups.map((group, gi) => {
+            const overallStart = group.roles[group.roles.length - 1].startDate;
+            const overallEnd = group.roles[0].endDate;
+            const isCurrent = gi === 0 && /present/i.test(overallEnd);
 
-          return (
-            <motion.article
-              key={group.company}
-              className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-4 overflow-hidden hover:border-violet-500/50 transition-colors"
-              variants={fadeIn}
-              initial="show"
-              whileInView="show"
-              viewport={{ once: true, amount: 0.2 }}
-            >
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-                <h3 className="text-lg font-semibold text-white">
-                  {isGrouped ? (
-                    group.company
-                  ) : (
-                    <>
-                      {group.roles[0].title} <span className="text-zinc-400 font-normal">@ {group.company}</span>
-                    </>
-                  )}
-                </h3>
-                <span className="text-xs text-zinc-400 shrink-0">
-                  {overallStart} — {overallEnd}
-                </span>
-              </div>
-              <p className="mt-1 text-xs text-zinc-500">{group.location}</p>
+            return (
+              <Reveal key={group.company} className="relative pb-14 last:pb-0">
+                <span
+                  className={`absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-4 border-background sm:-left-[49px] ${
+                    isCurrent ? "bg-lime" : "bg-accent-strong"
+                  }`}
+                />
+                <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+                  <h3 className="text-xl font-bold text-white">{group.company}</h3>
+                  <span className="font-mono text-xs text-accent">
+                    {overallStart} — {overallEnd}
+                  </span>
+                </div>
+                <p className="mt-1 text-sm text-zinc-500">{group.location}</p>
 
-              {isGrouped ? (
-                <div className="mt-4 flex flex-col gap-4 border-l border-white/20 pl-4">
+                <div className="mt-6 grid gap-5 lg:grid-cols-2">
                   {group.roles.map((exp) => {
                     const bullets = t(exp.bulletsKey, { returnObjects: true, defaultValue: exp.bullets });
                     return (
-                      <div key={exp.slug} className="relative">
-                        <span className="absolute -left-5 top-1.5 h-2 w-2 rounded-full border-2 border-violet-400 bg-[#1f1f29]" />
-                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-                          <h4 className="text-sm font-semibold text-zinc-200">{exp.title}</h4>
-                          <span className="text-xs text-zinc-500 shrink-0">
+                      <div
+                        key={exp.slug}
+                        className="rounded-3xl border border-line bg-surface p-6 transition-colors hover:border-accent/40"
+                      >
+                        <div className="flex flex-wrap items-baseline justify-between gap-2">
+                          <h4 className="font-semibold text-white">{exp.title}</h4>
+                          <span className="text-xs text-zinc-500">
                             {exp.startDate} — {exp.endDate}
                           </span>
                         </div>
-                        <ul className="mt-2 flex flex-col gap-2 text-sm text-zinc-400 list-disc list-inside">
-                          {bullets.map((bullet, i) => (
-                            <li key={`${exp.slug}-${i}`}>{bullet}</li>
+                        <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-zinc-400">
+                          {bullets.map((b, i) => (
+                            <li key={`${exp.slug}-${i}`} className="flex gap-3">
+                              <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                              <span>{b}</span>
+                            </li>
                           ))}
                         </ul>
                       </div>
                     );
                   })}
                 </div>
-              ) : (
-                <ul className="mt-3 flex flex-col gap-2 text-sm text-zinc-400 list-disc list-inside">
-                  {t(group.roles[0].bulletsKey, { returnObjects: true, defaultValue: group.roles[0].bullets }).map(
-                    (bullet, i) => (
-                      <li key={`${group.roles[0].slug}-${i}`}>{bullet}</li>
-                    )
-                  )}
-                </ul>
-              )}
-            </motion.article>
-          );
-        })}
+              </Reveal>
+            );
+          })}
+        </div>
       </div>
     </section>
   );
