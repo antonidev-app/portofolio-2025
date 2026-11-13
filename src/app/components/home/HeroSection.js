@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { ArrowRight, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin, MapPin } from "lucide-react";
 import Link from "next/link";
 import { experience } from "../../../data/experience";
 
@@ -57,9 +57,14 @@ export default function HeroSection() {
                 <ArrowRight size={16} />
               </span>
             </Link>
-            <Link href="/#projects" className="inline-flex h-12 items-center rounded-full border border-line px-6 text-sm font-medium text-zinc-300 transition-colors hover:border-accent/60 hover:text-white">
-              {t("hero.viewWork")}
-            </Link>
+            <a
+              href="/Lintang_Luthfiantoni_Resume.pdf"
+              download
+              className="inline-flex h-12 items-center gap-2 rounded-full border border-line px-6 text-sm font-medium text-zinc-300 transition-colors hover:border-accent/60 hover:text-white"
+            >
+              <Download size={16} />
+              {t("hero.downloadCv")}
+            </a>
             <div className="flex items-center gap-2">
               <Link
                 href="https://github.com/antoniluthfi"
@@ -80,20 +85,23 @@ export default function HeroSection() {
             </div>
           </motion.div>
 
-          {current && (
-            <motion.div
-              {...rise(0.4)}
-              className="mt-10 inline-flex max-w-full items-center gap-3 rounded-2xl border border-line bg-surface/70 px-4 py-2 text-xs text-zinc-400"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+          <motion.div {...rise(0.4)} className="mt-10 flex flex-wrap items-center gap-3 text-xs text-zinc-400">
+            <span className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-4 py-2">
+              <MapPin size={13} className="text-accent" />
+              Banjarbaru, Indonesia
+            </span>
+            {current && (
+              <span className="inline-flex max-w-full items-center gap-3 rounded-2xl border border-line bg-surface/70 px-4 py-2">
+                <span className="relative flex h-2 w-2 shrink-0">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+                </span>
+                <span>
+                  {t("hero.currently")}: <span className="text-zinc-200">{current.title}</span> @ {current.company}
+                </span>
               </span>
-              <span>
-                {t("hero.currently")}: <span className="text-zinc-200">{current.title}</span> @ {current.company}
-              </span>
-            </motion.div>
-          )}
+            )}
+          </motion.div>
         </div>
 
         <motion.div

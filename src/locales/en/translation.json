@@ -14,7 +14,8 @@
     "eyebrow": "Hi, I'm Lintang",
     "tagline": "I build fast, maintainable web and mobile products, from React Native apps to Rails APIs, with tests and CI/CD that let teams ship with confidence.",
     "currently": "Currently",
-    "viewWork": "View my work"
+    "viewWork": "View my work",
+    "downloadCv": "Download CV"
   },
   "quote": {
     "text": "Anyone can write code that a computer understands. Great programmers write code that humans can understand.",
@@ -256,7 +257,16 @@
   "about": {
     "title": "About me",
     "subtitle": "Engineering with a focus on quality, maintainability and delivery speed.",
-    "stack": "Tech stack"
+    "stack": "Tech stack",
+    "summary": "Full-stack engineer with a strong focus on maintainability, automated testing and CI/CD. I ship React Native apps for iOS and Android, React and Next.js frontends, and Ruby on Rails, Laravel and Node.js backends, from database design to deployment.",
+    "focus": [
+      "Maintainability",
+      "Automated testing",
+      "CI/CD pipelines",
+      "Offline-capable sync",
+      "Mobile security",
+      "RESTful APIs"
+    ]
   },
   "filters": {
     "all": "All",
@@ -280,5 +290,19 @@
     "projectsDesc": "Production apps I have shipped for real businesses, plus personal products I build on the side.",
     "skillsDesc": "The languages, frameworks and tools I use every day to build and ship web and mobile products.",
     "certificatesDesc": "Courses and credentials that back up my learning."
+  },
+  "stats": {
+    "years": "Years of experience",
+    "projects": "Projects delivered",
+    "performance": "Faster system performance",
+    "reports": "Less manual report processing"
+  },
+  "education": {
+    "title": "Education",
+    "items": {
+      "universitas-terbuka": {
+        "degree": "Bachelor's Degree in Information Systems"
+      }
+    }
   }
 }

@@ -3,11 +3,12 @@ import { skills } from "@/data/skills";
 import { projects } from "@/data/projects";
 import { personalProjects } from "@/data/personal-projects";
 import { certificates } from "@/data/certificates";
+import { education } from "@/data/education";
 
 const PROFILE = {
   name: "Lintang Luthfiantoni",
   role: "Full Stack Engineer | React Native Developer | Frontend Developer",
-  location: "Indonesia (works remotely, incl. Singapore-based teams)",
+  location: "Banjarbaru, Indonesia (works remotely, incl. Singapore-based teams)",
   summary:
     "Full-stack engineer with hands-on experience across React Native mobile development (iOS & Android), React/Next.js frontend, and backend work in Ruby on Rails, Laravel, and Node.js. Strong focus on maintainability, automated testing, CI/CD pipelines, and clean, scalable architecture — from shipping production mobile apps for thousands of gig workers to leading full SDLC delivery on web platforms end-to-end, including database design, API development, and deployment.",
   email: "luthfiantoni027@gmail.com",
@@ -38,6 +39,11 @@ function formatProjects(list, label) {
     .join("\n");
 }
 
+function formatEducation() {
+  return education.map((e) => `- ${e.degree}, ${e.school} (${e.startYear} – ${e.endYear})`).join("
+");
+}
+
 function formatCertificates() {
   return certificates.map((c) => `- ${c.title} (${c.issuer}, ${c.issueDate})`).join("\n");
 }
@@ -52,6 +58,9 @@ Contact: ${PROFILE.email} | GitHub: ${PROFILE.github} | LinkedIn: ${PROFILE.link
 
 ## Work Experience
 ${formatExperience()}
+
+## Education
+${formatEducation()}
 
 ## Skills
 ${formatSkills()}

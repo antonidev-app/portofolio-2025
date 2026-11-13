@@ -1,7 +1,9 @@
 'use client'
 
 import { useTranslation } from "react-i18next";
+import { GraduationCap } from "lucide-react";
 import { experience } from "../../../data/experience";
+import { education } from "../../../data/education";
 import Reveal from "../ui/Reveal";
 import SectionHeading from "../ui/SectionHeading";
 
@@ -79,6 +81,29 @@ export default function ExperienceSection() {
             );
           })}
         </div>
+
+        <Reveal className="mt-16">
+          <h3 className="text-2xl font-bold text-white">{t("education.title")}</h3>
+          <div className="mt-6 grid gap-5 md:grid-cols-2">
+            {education.map((e) => (
+              <div
+                key={e.slug}
+                className="flex items-start gap-4 rounded-3xl border border-line bg-surface p-6 transition-colors hover:border-accent/40"
+              >
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent/15 text-accent">
+                  <GraduationCap size={22} />
+                </span>
+                <div>
+                  <h4 className="font-semibold text-white">{t(e.degreeKey, { defaultValue: e.degree })}</h4>
+                  <p className="mt-1 text-sm text-zinc-400">{e.school}</p>
+                  <p className="mt-2 font-mono text-xs text-accent">
+                    {e.startYear} — {e.endYear}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

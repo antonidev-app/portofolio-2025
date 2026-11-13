@@ -14,7 +14,8 @@
     "eyebrow": "Hai, saya Lintang",
     "tagline": "Saya membangun produk web dan mobile yang cepat dan mudah dirawat, dari aplikasi React Native hingga API Rails, lengkap dengan testing dan CI/CD agar tim bisa merilis dengan percaya diri.",
     "currently": "Saat ini",
-    "viewWork": "Lihat karya saya"
+    "viewWork": "Lihat karya saya",
+    "downloadCv": "Unduh CV"
   },
   "quote": {
     "text": "Siapa pun bisa menulis kode yang dipahami komputer. Programmer hebat menulis kode yang dipahami manusia.",
@@ -256,7 +257,16 @@
   "about": {
     "title": "Tentang saya",
     "subtitle": "Engineering dengan fokus pada kualitas, maintainability, dan kecepatan pengiriman.",
-    "stack": "Tech stack"
+    "stack": "Tech stack",
+    "summary": "Full-stack engineer dengan fokus kuat pada maintainability, automated testing, dan CI/CD. Saya merilis aplikasi React Native untuk iOS dan Android, frontend React dan Next.js, serta backend Ruby on Rails, Laravel, dan Node.js, dari desain database hingga deployment.",
+    "focus": [
+      "Maintainability",
+      "Automated testing",
+      "CI/CD pipeline",
+      "Sinkronisasi offline",
+      "Keamanan mobile",
+      "RESTful API"
+    ]
   },
   "filters": {
     "all": "Semua",
@@ -280,5 +290,19 @@
     "projectsDesc": "Aplikasi produksi yang saya rilis untuk bisnis nyata, ditambah produk pribadi yang saya bangun di sela waktu.",
     "skillsDesc": "Bahasa, framework, dan tools yang saya pakai setiap hari untuk membangun dan merilis produk web dan mobile.",
     "certificatesDesc": "Kursus dan kredensial yang mendukung proses belajar saya."
+  },
+  "stats": {
+    "years": "Tahun pengalaman",
+    "projects": "Proyek dikerjakan",
+    "performance": "Performa sistem lebih cepat",
+    "reports": "Pemrosesan laporan manual berkurang"
+  },
+  "education": {
+    "title": "Pendidikan",
+    "items": {
+      "universitas-terbuka": {
+        "degree": "Sarjana Sistem Informasi"
+      }
+    }
   }
 }
