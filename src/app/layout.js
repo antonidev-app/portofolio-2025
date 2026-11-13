@@ -1,9 +1,14 @@
-import { Fira_Code } from "next/font/google";
+import { Fira_Code, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import I18nProvider from './i18n-provider';
 
 const firaCode = Fira_Code({
   variable: "--font-fira-code",
+  subsets: ["latin"],
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
   subsets: ["latin"],
 });
 
@@ -40,7 +45,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${firaCode.variable} antialiased`}>
+      <body className={`${jakarta.variable} ${firaCode.variable} antialiased`}>
         <I18nProvider>
           {children}
         </I18nProvider>

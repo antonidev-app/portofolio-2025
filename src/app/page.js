@@ -1,10 +1,9 @@
 import "./i18n";
 
 import Header from "./components/home/Header";
-import Sidebar from "./components/home/Sidebar";
 import HeroSection from "./components/home/HeroSection";
-import QuoteSection from "./components/home/QuoteSection";
-import SkillsSection from "./components/home/SkillsSection";
+import MarqueeSection from "./components/home/MarqueeSection";
+import AboutSection from "./components/home/AboutSection";
 import ExperienceSection from "./components/home/ExperienceSection";
 import ProjectsSection from "./components/home/ProjectsSection";
 import AskMeSection from "./components/home/AskMeSection";
@@ -14,14 +13,13 @@ import Script from "next/script";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#1f1f29] text-zinc-200 antialiased">
+    <div className="min-h-screen bg-background text-zinc-200 antialiased">
       <Header />
-      <Sidebar />
 
-      <main className="mx-auto max-w-6xl px-8 pt-8 pb-24">
+      <main>
         <HeroSection />
-        <QuoteSection />
-        <SkillsSection />
+        <MarqueeSection />
+        <AboutSection />
         <ExperienceSection />
         <ProjectsSection />
         <AskMeSection />

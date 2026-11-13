@@ -1,83 +1,97 @@
 'use client'
 
-import { Github, Linkedin } from "lucide-react";
-import { motion } from "framer-motion";
+import { useState } from "react";
+import { ArrowRight, Check, Copy, Github, Linkedin, Mail } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import Link from "next/link";
+import Reveal from "../ui/Reveal";
+
+const EMAIL = "luthfiantoni027@gmail.com";
+// Opens Gmail compose in a new tab, so it works even without a desktop mail client (unlike mailto:).
+const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent("Hello Lintang")}`;
 
 export default function ContactsSection() {
   const { t } = useTranslation();
-  const fadeIn = {
-    hidden: { opacity: 0, y: 24 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-  };
+  const [copied, setCopied] = useState(false);
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      window.prompt(t("cta.copy"), EMAIL);
+    }
+  }
 
   return (
-    <section id="contacts" className="mt-20 scroll-mt-24">
-      <div className="flex items-center justify-between">
-        <h2 className="text-base font-semibold text-white">
-          <span className="text-violet-400">#</span>{t('sections.contacts')}
-        </h2>
-        <Link
-          href="mailto:luthfiantoni027@gmail.com"
-          className="text-zinc-400 hover:text-white text-sm"
-        >
-          {t('contacts.sayHello')}
-        </Link>
-      </div>
+    <section id="contacts" className="relative scroll-mt-24 overflow-hidden border-t border-line">
+      <div className="pointer-events-none absolute -left-24 top-10 h-72 w-56 -skew-x-12 rounded-[3rem] bg-white/[0.05]" />
+      <div className="pointer-events-none absolute -right-20 bottom-24 h-64 w-52 -skew-x-12 rounded-[3rem] bg-accent-strong/20" />
 
-      <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <motion.article
-          className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-4 overflow-hidden hover:border-violet-500/50 transition-colors"
-          variants={fadeIn}
-          initial="show"
-          whileInView="show"
-          viewport={{ once: true, amount: 0.2 }}
-        >
-          <h3 className="text-lg font-semibold text-white">{t('contacts.email.title')}</h3>
-          <p className="mt-2 text-sm text-zinc-400">
-            {t('contacts.email.desc')}
-          </p>
-          <div className="mt-3">
-            <Link
-              href="mailto:luthfiantoni027@gmail.com"
-              className="inline-flex items-center rounded-md border border-violet-500/50 bg-violet-500/10 px-3 py-1 text-sm text-violet-300 hover:bg-violet-500/20"
-            >
-              {t('contacts.email.send')}
-            </Link>
-          </div>
-        </motion.article>
+      <div className="relative mx-auto max-w-6xl px-6 py-28">
+        <Reveal>
+          <h2 className="max-w-3xl text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-6xl">
+            {t("cta.title")}
+          </h2>
+          <p className="mt-6 max-w-xl text-lg text-zinc-400">{t("cta.desc")}</p>
 
-        <motion.article
-          className="group relative w-full rounded-md border border-white/20 bg-zinc-900/40 p-4 overflow-hidden hover:border-violet-500/50 transition-colors"
-          variants={fadeIn}
-          initial="show"
-          whileInView="show"
-          viewport={{ once: true, amount: 0.2 }}
-        >
-          <h3 className="text-lg font-semibold text-white">{t('contacts.socials.title')}</h3>
-          <p className="mt-2 text-sm text-zinc-400">
-            {t('contacts.socials.desc')}
-          </p>
-          <div className="mt-3 flex items-center gap-4">
+          <div className="mt-10 flex flex-wrap items-center gap-4">
             <Link
-              href="https://github.com/antoniluthfi"
+              href={GMAIL_COMPOSE}
               target="_blank"
-              aria-label="github"
-              className="flex h-8 w-8 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20"
+              rel="noopener noreferrer"
+              className="group inline-flex h-14 items-center gap-3 rounded-full bg-accent-strong pl-7 pr-1.5 text-base font-semibold text-white transition-colors hover:bg-accent-strong/90"
             >
-              <Github />
+              {t("cta.button")}
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-black transition-transform group-hover:translate-x-1">
+                <ArrowRight size={18} />
+              </span>
             </Link>
-            <Link
-              href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/"
-              target="_blank"
-              aria-label="linkedin"
-              className="flex h-8 w-8 items-center justify-center text-xs rounded-md border border-violet-500/50 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20"
+
+            <button
+              type="button"
+              onClick={copyEmail}
+              className="inline-flex h-14 items-center gap-2 rounded-full border border-line px-6 text-base font-medium text-zinc-300 transition-colors hover:border-accent/60 hover:text-white"
             >
-              <Linkedin />
-            </Link>
+              {copied ? <Check size={16} className="text-lime" /> : <Copy size={16} />}
+              {copied ? t("cta.copied") : t("cta.copy")}
+            </button>
           </div>
-        </motion.article>
+        </Reveal>
+
+        <Reveal delay={0.1} className="mt-20 border-t border-line pt-10">
+          <h3 className="text-2xl font-bold text-white">{t("cta.getInTouch")}</h3>
+          <p className="mt-3 text-zinc-400">
+            {t("cta.businessInquiry")}{" "}
+            <button
+              type="button"
+              onClick={copyEmail}
+              title={t("cta.copy")}
+              className="text-white underline underline-offset-4 hover:text-lime"
+            >
+              {EMAIL}
+            </button>
+          </p>
+          <div className="mt-6 flex items-center gap-3">
+            {[
+              { href: GMAIL_COMPOSE, label: "email", Icon: Mail },
+              { href: "https://github.com/antoniluthfi", label: "github", Icon: Github },
+              { href: "https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/", label: "linkedin", Icon: Linkedin },
+            ].map(({ href, label, Icon }) => (
+              <Link
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="flex h-12 w-12 items-center justify-center rounded-full border border-line text-zinc-300 transition-all hover:-translate-y-0.5 hover:border-lime hover:bg-lime hover:text-black"
+              >
+                <Icon size={19} />
+              </Link>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

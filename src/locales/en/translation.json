@@ -1,31 +1,35 @@
 {
   "nav": {
-    "home": "home",
-    "skills": "skills",
-    "experience": "experience",
-    "projects": "projects",
-    "askMe": "ask-me",
-    "contacts": "contacts"
+    "home": "Home",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "askMe": "Ask Me",
+    "contacts": "Contact"
   },
   "hero": {
     "title": "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
     "desc": "Full-stack engineer with a strong focus on maintainability, automated testing, CI/CD pipelines, and improving engineering productivity, quality, and development workflows — across React Native mobile apps for iOS and Android, React/Next.js frontend, and backend systems built with Ruby on Rails, Laravel, and Node.js. Experienced in offline-capable workflow synchronization, RESTful API integration, Redux, Zustand, React Query, Expo/EAS builds, PostgreSQL/MySQL database design, Git version control, responsive UI, and reusable, production-grade components across mobile and web.",
-    "cta": "Contact me"
+    "cta": "Contact me",
+    "eyebrow": "Hi, I'm Lintang",
+    "tagline": "I build fast, maintainable web and mobile products, from React Native apps to Rails APIs, with tests and CI/CD that let teams ship with confidence.",
+    "currently": "Currently",
+    "viewWork": "View my work"
   },
   "quote": {
     "text": "Anyone can write code that a computer understands. Great programmers write code that humans can understand.",
     "author": "Martin Fowler"
   },
   "sections": {
-    "viewAll": "View all →",
-    "skills": "skills",
-    "experience": "experience",
-    "projects": "projects",
-    "contacts": "contacts",
-    "realWorldProjects": "real-world-projects",
-    "personalProjects": "personal-projects",
-    "certificates": "certificates",
-    "askMe": "ask-me-anything"
+    "viewAll": "View all",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contacts": "Contact",
+    "realWorldProjects": "Real-World Projects",
+    "personalProjects": "Personal Projects",
+    "certificates": "Certificates",
+    "askMe": "Ask Me Anything"
   },
   "experience": {
     "items": {
@@ -155,7 +159,14 @@
           "Managed source control, CI/CD pipelines, bug fixes, feature enhancements, and post-launch support."
         ]
       }
-    }
+    },
+    "overview": "Overview",
+    "highlights": "Key Highlights",
+    "techStack": "Tech Stack",
+    "links": "Links",
+    "nextProject": "Next project",
+    "prevProject": "Previous project",
+    "all": "All projects"
   },
   "personalProjects": {
     "items": {
@@ -195,8 +206,8 @@
     "send": "Send",
     "thinking": "Thinking...",
     "disclaimer": "Answers are AI-generated from my profile data and may not always be accurate.",
-    "promptLabel": "visitor@antonidev:~$",
-    "aiLabel": "lintang-ai@antonidev:~$",
+    "promptLabel": "You",
+    "aiLabel": "Lintang's AI",
     "errorGeneric": "Something went wrong. Please try again in a moment.",
     "errorRateLimited": "Too many questions at once — please wait a bit before trying again.",
     "suggestions": [
@@ -207,7 +218,7 @@
     ]
   },
   "contacts": {
-    "sayHello": "Say hello →",
+    "sayHello": "Say hello",
     "email": {
       "title": "Email",
       "desc": "Want to discuss a project or collaborate? Send a message anytime.",
@@ -241,5 +252,33 @@
         "desc": "Practices and architectures."
       }
     }
+  },
+  "about": {
+    "title": "About me",
+    "subtitle": "Engineering with a focus on quality, maintainability and delivery speed.",
+    "stack": "Tech stack"
+  },
+  "filters": {
+    "all": "All",
+    "website": "Website",
+    "mobile-app": "Mobile App",
+    "personal": "Personal"
+  },
+  "cta": {
+    "title": "Let's build something people love to use.",
+    "desc": "Open for collaboration, freelance projects and engineering roles.",
+    "button": "Hire me",
+    "getInTouch": "Get in touch",
+    "businessInquiry": "For business inquiries, send an email to",
+    "copy": "Copy email",
+    "copied": "Copied!"
+  },
+  "certificates": {
+    "viewCredential": "View credential"
+  },
+  "pages": {
+    "projectsDesc": "Production apps I have shipped for real businesses, plus personal products I build on the side.",
+    "skillsDesc": "The languages, frameworks and tools I use every day to build and ship web and mobile products.",
+    "certificatesDesc": "Courses and credentials that back up my learning."
   }
 }

@@ -1,31 +1,35 @@
 {
   "nav": {
-    "home": "home",
-    "skills": "skills",
-    "experience": "pengalaman",
-    "projects": "projects",
-    "askMe": "ask-me",
-    "contacts": "contacts"
+    "home": "Beranda",
+    "skills": "Keahlian",
+    "experience": "Pengalaman",
+    "projects": "Proyek",
+    "askMe": "Tanya Saya",
+    "contacts": "Kontak"
   },
   "hero": {
     "title": "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
     "desc": "Full-stack engineer dengan fokus kuat pada maintainability, automated testing, CI/CD pipeline, serta peningkatan produktivitas engineering, kualitas, dan alur kerja pengembangan — mencakup aplikasi mobile React Native untuk iOS dan Android, frontend React/Next.js, hingga sistem backend menggunakan Ruby on Rails, Laravel, dan Node.js. Berpengalaman dalam sinkronisasi alur kerja yang mendukung offline, integrasi RESTful API, Redux, Zustand, React Query, build Expo/EAS, desain database PostgreSQL/MySQL, version control Git, UI yang responsif, serta komponen production-grade yang reusable di mobile maupun web.",
-    "cta": "Hubungi saya"
+    "cta": "Hubungi saya",
+    "eyebrow": "Hai, saya Lintang",
+    "tagline": "Saya membangun produk web dan mobile yang cepat dan mudah dirawat, dari aplikasi React Native hingga API Rails, lengkap dengan testing dan CI/CD agar tim bisa merilis dengan percaya diri.",
+    "currently": "Saat ini",
+    "viewWork": "Lihat karya saya"
   },
   "quote": {
     "text": "Siapa pun bisa menulis kode yang dipahami komputer. Programmer hebat menulis kode yang dipahami manusia.",
     "author": "Martin Fowler"
   },
   "sections": {
-    "viewAll": "Lihat semua →",
-    "skills": "skills",
-    "experience": "pengalaman",
-    "projects": "projects",
-    "contacts": "contacts",
-    "realWorldProjects": "real-world-projects",
-    "personalProjects": "project-pribadi",
-    "certificates": "sertifikasi",
-    "askMe": "tanya-apa-saja"
+    "viewAll": "Lihat semua",
+    "skills": "Keahlian",
+    "experience": "Pengalaman",
+    "projects": "Proyek",
+    "contacts": "Kontak",
+    "realWorldProjects": "Proyek Profesional",
+    "personalProjects": "Proyek Pribadi",
+    "certificates": "Sertifikasi",
+    "askMe": "Tanya Apa Saja"
   },
   "experience": {
     "items": {
@@ -82,7 +86,7 @@
     "playStore": "Play Store",
     "appStore": "App Store",
     "details": "Detail",
-    "backToProjects": "Kembali ke projects",
+    "backToProjects": "Kembali ke proyek",
     "items": {
       "jod-board": {
         "title": "Jod — Jod Board",
@@ -155,7 +159,14 @@
           "Mengelola version control, pipeline CI/CD, perbaikan bug, peningkatan fitur, dan dukungan pasca-peluncuran."
         ]
       }
-    }
+    },
+    "overview": "Ringkasan",
+    "highlights": "Sorotan Utama",
+    "techStack": "Tech Stack",
+    "links": "Tautan",
+    "nextProject": "Proyek berikutnya",
+    "prevProject": "Proyek sebelumnya",
+    "all": "Semua proyek"
   },
   "personalProjects": {
     "items": {
@@ -195,8 +206,8 @@
     "send": "Kirim",
     "thinking": "Sedang berpikir...",
     "disclaimer": "Jawaban dihasilkan AI berdasarkan data profil saya dan mungkin tidak selalu akurat.",
-    "promptLabel": "visitor@antonidev:~$",
-    "aiLabel": "lintang-ai@antonidev:~$",
+    "promptLabel": "Anda",
+    "aiLabel": "AI Lintang",
     "errorGeneric": "Terjadi kesalahan. Silakan coba lagi sebentar.",
     "errorRateLimited": "Terlalu banyak pertanyaan sekaligus — mohon tunggu sebentar sebelum mencoba lagi.",
     "suggestions": [
@@ -207,7 +218,7 @@
     ]
   },
   "contacts": {
-    "sayHello": "Sapa saya →",
+    "sayHello": "Sapa saya",
     "email": {
       "title": "Email",
       "desc": "Ingin berdiskusi proyek atau kolaborasi? Kirim pesan kapan saja.",
@@ -241,5 +252,33 @@
         "desc": "Praktik dan arsitektur."
       }
     }
+  },
+  "about": {
+    "title": "Tentang saya",
+    "subtitle": "Engineering dengan fokus pada kualitas, maintainability, dan kecepatan pengiriman.",
+    "stack": "Tech stack"
+  },
+  "filters": {
+    "all": "Semua",
+    "website": "Website",
+    "mobile-app": "Aplikasi Mobile",
+    "personal": "Pribadi"
+  },
+  "cta": {
+    "title": "Mari bangun sesuatu yang disukai penggunanya.",
+    "desc": "Terbuka untuk kolaborasi, proyek freelance, dan posisi engineering.",
+    "button": "Hubungi saya",
+    "getInTouch": "Hubungi saya",
+    "businessInquiry": "Untuk keperluan bisnis, kirim email ke",
+    "copy": "Salin email",
+    "copied": "Tersalin!"
+  },
+  "certificates": {
+    "viewCredential": "Lihat kredensial"
+  },
+  "pages": {
+    "projectsDesc": "Aplikasi produksi yang saya rilis untuk bisnis nyata, ditambah produk pribadi yang saya bangun di sela waktu.",
+    "skillsDesc": "Bahasa, framework, dan tools yang saya pakai setiap hari untuk membangun dan merilis produk web dan mobile.",
+    "certificatesDesc": "Kursus dan kredensial yang mendukung proses belajar saya."
   }
 }
