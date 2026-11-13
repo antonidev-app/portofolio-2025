@@ -31,6 +31,11 @@ export default function ProjectCard({ project: p }) {
             {t(`filters.${p.category}`, { defaultValue: p.category })}
           </span>
         )}
+        {p.caseStudy && (
+          <span className="absolute right-3 top-3 rounded-full bg-lime px-3 py-1 text-[11px] font-semibold text-black">
+            {t("caseStudy.badge")}
+          </span>
+        )}
         <span className="absolute bottom-3 right-3 flex h-10 w-10 translate-y-2 items-center justify-center rounded-full bg-lime text-black opacity-0 transition-all group-hover:translate-y-0 group-hover:opacity-100">
           <ArrowUpRight size={18} />
         </span>

@@ -110,18 +110,24 @@ export default function HeroSection() {
           transition={{ delay: 0.15, duration: 0.8 }}
           className="relative mx-auto w-full max-w-sm"
         >
-          <div className="absolute inset-0 translate-x-4 translate-y-4 -skew-x-6 rounded-[2.5rem] bg-lime/90" />
-          <div className="absolute inset-0 -translate-x-3 -translate-y-2 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border border-white/10 bg-surface-2">
-            <Image
-              src="/images/hero.png"
-              alt="Lintang Luthfiantoni"
-              fill
-              priority
-              sizes="(min-width: 768px) 380px, 90vw"
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          <div className="relative aspect-[4/5]">
+            {/* shapes behind the portrait */}
+            <div className="absolute inset-0 translate-x-4 translate-y-4 -skew-x-6 rounded-[2.5rem] bg-lime" />
+            <div className="absolute inset-0 -translate-x-3 -translate-y-2 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
+
+            {/* original 4:5 card; the image file itself is pre-cropped (head to arms) and fits inside it */}
+            <div className="absolute inset-0 overflow-hidden rounded-[2.5rem] border border-white/10 bg-linear-to-b from-accent-strong to-[#0d4a22]">
+              <div className="absolute inset-x-[6%] bottom-0 top-[8%]">
+                <Image
+                  src="/images/hero-portrait.webp"
+                  alt="Lintang Luthfiantoni"
+                  fill
+                  priority
+                  sizes="(min-width: 768px) 360px, 90vw"
+                  className="object-contain object-bottom drop-shadow-[0_10px_30px_rgba(0,0,0,0.35)]"
+                />
+              </div>
+            </div>
           </div>
 
           {badges.map((b) => (

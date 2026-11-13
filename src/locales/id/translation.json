@@ -272,7 +272,8 @@
     "all": "Semua",
     "website": "Website",
     "mobile-app": "Aplikasi Mobile",
-    "personal": "Pribadi"
+    "personal": "Pribadi",
+    "case-study": "Studi Kasus"
   },
   "cta": {
     "title": "Mari bangun sesuatu yang disukai penggunanya.",
@@ -302,6 +303,101 @@
     "items": {
       "universitas-terbuka": {
         "degree": "Sarjana Sistem Informasi"
+      }
+    }
+  },
+  "caseStudy": {
+    "badge": "Studi kasus",
+    "challenge": "Tantangan",
+    "approach": "Yang saya kerjakan",
+    "outcome": "Hasil",
+    "role": "Peran saya",
+    "items": {
+      "jod": {
+        "role": "Mobile Developer (React Native)",
+        "context": "Aptus Technologies (Jod) · tim lintas fungsi bersama product, design, dan engineering",
+        "challenge": "Ribuan pekerja gig aktif mengandalkan aplikasi ini untuk clock-in/out, mengikuti update pekerjaan, dan menerima pembayaran. Aplikasi harus tetap akurat dan stabil di berbagai perangkat, jaringan tidak stabil, dan kondisi offline, sambil menangani data sensitif dengan aman.",
+        "approach": [
+          {
+            "title": "Alur real-time yang mendukung offline",
+            "text": "Meningkatkan alur clock-in/out dan update pekerjaan agar status tugas tetap sinkron antar layar, dengan deep linking dan sinkronisasi yang mendukung offline."
+          },
+          {
+            "title": "Penanganan data yang lebih efisien",
+            "text": "Mengoptimalkan penggunaan Redux dan Context API untuk mengurangi pemanggilan RESTful API yang tidak perlu di iOS dan Android."
+          },
+          {
+            "title": "Stabilitas lebih dulu",
+            "text": "Merefaktor modul lama dan memperkuat penanganan error serta pola debugging untuk menghadapi masalah perangkat, jaringan, dan konektivitas yang muncul di produksi."
+          },
+          {
+            "title": "Keamanan dan delivery",
+            "text": "Menambahkan SSL pinning dan secure storage, serta meningkatkan CI/CD dengan automated testing, quality check, code review, dan rilis berversi."
+          }
+        ],
+        "outcome": [
+          "Aplikasi lebih stabil dengan lebih sedikit crash setelah modul utama direfaktor.",
+          "Pemanggilan API berulang berkurang dan pengalaman terasa lebih responsif.",
+          "Penanganan data sensitif lebih aman dengan SSL pinning dan secure storage.",
+          "Alur rilis lebih andal di iOS dan Android."
+        ]
+      },
+      "getride-car": {
+        "role": "Freelance Mobile Developer (React Native)",
+        "context": "PT. Indo Teknologi Cemerlang · bekerja erat dengan tim backend dan product",
+        "challenge": "Aplikasi rental mobil lintas platform untuk Bali dan Singapura harus terasa cepat dan tepercaya: penyewa mencari dan memesan mobil, chat secara real-time, dan memantau pesanan, di iOS maupun Android.",
+        "approach": [
+          {
+            "title": "Alur rental dan pesanan",
+            "text": "Menyelesaikan alur rental end-to-end dan manajemen pesanan untuk Bali dan Singapura."
+          },
+          {
+            "title": "Chat dan update real-time",
+            "text": "Membangun chat dalam aplikasi dan update pesanan langsung agar penyewa dan driver tetap sinkron."
+          },
+          {
+            "title": "Performa startup",
+            "text": "Mempercepat startup aplikasi sebesar 30% lewat bundle splitting dan asset caching."
+          },
+          {
+            "title": "Integrasi yang stabil",
+            "text": "Menyepakati struktur data dengan tim backend sejak awal sehingga integrasi API jauh lebih stabil. Rilis didukung Jest, CI/CD, dan CodePush."
+          }
+        ],
+        "outcome": [
+          "Startup aplikasi 30% lebih cepat.",
+          "Integrasi API antara aplikasi dan backend lebih stabil.",
+          "Tersedia di Google Play dan App Store, melayani Bali dan Singapura."
+        ]
+      },
+      "grinstock": {
+        "role": "Solo developer (end-to-end)",
+        "context": "Produk pribadi · desain, pengembangan, dan deployment",
+        "challenge": "Membangun SaaS manajemen inventaris lengkap dari nol, dengan pelacakan stok real-time, manajemen pesanan, dan smart reordering, yang aman untuk banyak peran pengguna dan mudah dijalankan di produksi.",
+        "approach": [
+          {
+            "title": "Arsitektur full-stack",
+            "text": "Merancang dan membangun produk dengan React, Next.js, TypeScript, Node.js, Prisma, dan PostgreSQL."
+          },
+          {
+            "title": "Aman sejak desain",
+            "text": "Mengimplementasikan autentikasi dan role-based access control (RBAC) untuk administrator dan staf."
+          },
+          {
+            "title": "Delivery otomatis",
+            "text": "Meng-container-kan aplikasi dengan Docker dan menyiapkan pipeline CI/CD untuk deployment otomatis."
+          },
+          {
+            "title": "Operasional produksi",
+            "text": "Men-deploy dan merawatnya di VPS, termasuk konfigurasi server, SSL, reverse proxy, dan monitoring produksi."
+          }
+        ],
+        "outcome": [
+          "Produk live di grinstock.com.",
+          "Deployment otomatis yang dapat diulang.",
+          "Akses berbasis peran untuk administrator dan staf.",
+          "Monitoring produksi berjalan."
+        ]
       }
     }
   }

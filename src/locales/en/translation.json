@@ -272,7 +272,8 @@
     "all": "All",
     "website": "Website",
     "mobile-app": "Mobile App",
-    "personal": "Personal"
+    "personal": "Personal",
+    "case-study": "Case Studies"
   },
   "cta": {
     "title": "Let's build something people love to use.",
@@ -302,6 +303,101 @@
     "items": {
       "universitas-terbuka": {
         "degree": "Bachelor's Degree in Information Systems"
+      }
+    }
+  },
+  "caseStudy": {
+    "badge": "Case study",
+    "challenge": "The challenge",
+    "approach": "What I did",
+    "outcome": "Outcome",
+    "role": "My role",
+    "items": {
+      "jod": {
+        "role": "Mobile Developer (React Native)",
+        "context": "Aptus Technologies (Jod) · cross-functional team with product, design and engineering",
+        "challenge": "Thousands of active gig workers rely on the app to clock in and out, follow job updates and get paid. It had to stay accurate and stable across different devices, flaky networks and offline moments, while handling sensitive data safely.",
+        "approach": [
+          {
+            "title": "Real-time, offline-capable workflows",
+            "text": "Improved the clock-in/out and job-update flows so task state stays in sync across screens, with deep linking and offline-capable synchronization."
+          },
+          {
+            "title": "Leaner data handling",
+            "text": "Optimized Redux and Context API usage to cut unnecessary RESTful API calls on both iOS and Android."
+          },
+          {
+            "title": "Stability first",
+            "text": "Refactored legacy modules and strengthened error handling and debugging patterns to cope with hardware, network and connectivity issues seen in production."
+          },
+          {
+            "title": "Security and delivery",
+            "text": "Added SSL pinning and secure storage, and improved CI/CD with automated tests, quality checks, code reviews and versioned releases."
+          }
+        ],
+        "outcome": [
+          "More stable app with fewer crashes after refactoring the major modules.",
+          "Fewer redundant API calls and a more responsive experience.",
+          "Safer handling of sensitive data with SSL pinning and secure storage.",
+          "More reliable release workflow across iOS and Android."
+        ]
+      },
+      "getride-car": {
+        "role": "Freelance Mobile Developer (React Native)",
+        "context": "PT. Indo Teknologi Cemerlang · worked closely with backend and product teams",
+        "challenge": "A cross-platform car rental app for Bali and Singapore had to feel fast and trustworthy: renters browse and book cars, chat in real time and track their orders, on both iOS and Android.",
+        "approach": [
+          {
+            "title": "Rental and order flows",
+            "text": "Delivered the end-to-end rental flows and order management for Bali and Singapore."
+          },
+          {
+            "title": "Real-time chat and updates",
+            "text": "Built in-app chat and live order updates so renters and drivers stay in sync."
+          },
+          {
+            "title": "Startup performance",
+            "text": "Cut app startup time by 30% through bundle splitting and asset caching."
+          },
+          {
+            "title": "Stable integrations",
+            "text": "Agreed on data structures with the backend team early, which made API integration much more stable. Releases were supported by Jest tests, CI/CD and CodePush."
+          }
+        ],
+        "outcome": [
+          "30% faster app startup.",
+          "More stable API integration between the app and backend.",
+          "Live on Google Play and the App Store, serving Bali and Singapore."
+        ]
+      },
+      "grinstock": {
+        "role": "Solo developer (end-to-end)",
+        "context": "Personal product · design, development and deployment",
+        "challenge": "Build a complete inventory management SaaS from scratch, with real-time stock tracking, order management and smart reordering, that is secure for multiple user roles and simple to run in production.",
+        "approach": [
+          {
+            "title": "Full-stack architecture",
+            "text": "Designed and built the product with React, Next.js, TypeScript, Node.js, Prisma and PostgreSQL."
+          },
+          {
+            "title": "Secure by design",
+            "text": "Implemented authentication and role-based access control (RBAC) for administrators and staff."
+          },
+          {
+            "title": "Automated delivery",
+            "text": "Containerized the app with Docker and set up CI/CD pipelines for automated deployment."
+          },
+          {
+            "title": "Production operations",
+            "text": "Deployed and maintain it on a VPS, including server configuration, SSL, reverse proxy and production monitoring."
+          }
+        ],
+        "outcome": [
+          "A live product at grinstock.com.",
+          "Repeatable, automated deployments.",
+          "Role-based access for administrators and staff.",
+          "Production monitoring in place."
+        ]
       }
     }
   }
