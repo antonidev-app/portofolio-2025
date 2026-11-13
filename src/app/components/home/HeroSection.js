@@ -110,18 +110,23 @@ export default function HeroSection() {
           transition={{ delay: 0.15, duration: 0.8 }}
           className="relative mx-auto w-full max-w-sm"
         >
-          <div className="absolute inset-0 translate-x-4 translate-y-4 -skew-x-6 rounded-[2.5rem] bg-lime/90" />
-          <div className="absolute inset-0 -translate-x-3 -translate-y-2 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border border-white/10 bg-surface-2">
-            <Image
-              src="/images/hero.png"
-              alt="Lintang Luthfiantoni"
-              fill
-              priority
-              sizes="(min-width: 768px) 380px, 90vw"
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          <div className="relative aspect-[4/5]">
+            {/* shapes behind the portrait */}
+            <div className="absolute inset-x-0 bottom-0 top-[14%] translate-x-4 translate-y-3 -skew-x-6 rounded-[2.5rem] bg-lime" />
+            <div className="absolute inset-x-0 bottom-0 top-[14%] -translate-x-3 skew-x-3 rounded-[2.5rem] bg-accent-strong/80" />
+            <div className="absolute inset-x-0 bottom-0 top-[14%] rounded-[2.5rem] border border-white/10 bg-gradient-to-b from-accent-strong to-[#0d4a22]" />
+
+            {/* cutout portrait: head rises above the panel, bottom is clipped to the panel's rounded corners */}
+            <div className="absolute inset-x-0 -top-[2%] bottom-0 [clip-path:inset(0_-20%_0_-20%_round_0_0_2.5rem_2.5rem)]">
+              <Image
+                src="/images/hero-cutout.webp"
+                alt="Lintang Luthfiantoni"
+                fill
+                priority
+                sizes="(min-width: 768px) 380px, 90vw"
+                className="object-contain object-bottom drop-shadow-[0_10px_30px_rgba(0,0,0,0.35)]"
+              />
+            </div>
           </div>
 
           {badges.map((b) => (

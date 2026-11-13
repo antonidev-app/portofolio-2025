@@ -1,6 +1,7 @@
 export const personalProjects = [
   {
     slug: "grinstock",
+    caseStudy: true,
     title: "Grinstock — Inventory Management SaaS",
     tech: ["React.js", "Next.js", "TypeScript", "Node.js", "Prisma", "PostgreSQL", "Docker", "CI/CD", "Git", "Tailwind CSS"],
     repo: "https://github.com/antonidev-app/inventory-management",

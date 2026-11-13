@@ -19,6 +19,7 @@ export const projects = [
   },
   {
     slug: "jod",
+    caseStudy: true,
     title: "Jod — Gig Job Platform",
     tech: ["TypeScript", "React Native", "Fastlane", "Firebase", "Redux"],
     repo: "#",
@@ -38,6 +39,7 @@ export const projects = [
   },
   {
     slug: "getride-car",
+    caseStudy: true,
     title: "Get&Ride — Car Rental Platform",
     tech: ["TypeScript", "React Native", "Firebase", "Redux", "CodePush", "Jest", "CI/CD", "Git"],
     repo: "#",

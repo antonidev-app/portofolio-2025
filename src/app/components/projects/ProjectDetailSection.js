@@ -16,6 +16,11 @@ export default function ProjectDetailSection({ project, next }) {
     ? t(project.bulletsKey, { returnObjects: true, defaultValue: project.bullets })
     : project.bullets;
 
+  const cs = project.caseStudy
+    ? t(`caseStudy.items.${project.slug}`, { returnObjects: true, defaultValue: null })
+    : null;
+  const hasCaseStudy = cs && typeof cs === "object" && Array.isArray(cs.approach);
+
   const links = [
     [project.demo, "projects.demo"],
     [project.playStore, "projects.playStore"],
@@ -43,11 +48,18 @@ export default function ProjectDetailSection({ project, next }) {
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             className="mt-8"
           >
-            {project.category && (
-              <span className="rounded-full bg-lime px-3 py-1 text-xs font-semibold text-black">
-                {t(`filters.${project.category}`, { defaultValue: project.category })}
-              </span>
-            )}
+            <div className="flex flex-wrap gap-2">
+              {project.category && (
+                <span className="rounded-full bg-lime px-3 py-1 text-xs font-semibold text-black">
+                  {t(`filters.${project.category}`, { defaultValue: project.category })}
+                </span>
+              )}
+              {hasCaseStudy && (
+                <span className="rounded-full border border-lime px-3 py-1 text-xs font-semibold text-lime">
+                  {t("caseStudy.badge")}
+                </span>
+              )}
+            </div>
             <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl md:text-6xl">
               {title}
             </h1>
@@ -83,28 +95,78 @@ export default function ProjectDetailSection({ project, next }) {
         </Reveal>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-[1.6fr_1fr]">
-          <Reveal>
-            {bullets?.length > 0 && (
-              <>
-                <h2 className="text-2xl font-bold text-white">{t("projects.highlights")}</h2>
-                <ul className="mt-6 space-y-4">
-                  {bullets.map((bullet, i) => (
-                    <li
-                      key={`${project.slug}-bullet-${i}`}
-                      className="flex gap-4 rounded-2xl border border-line bg-surface p-5 text-sm leading-relaxed text-zinc-300"
-                    >
-                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent">
-                        <Check size={14} />
-                      </span>
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
-              </>
+          <div>
+            {hasCaseStudy ? (
+              <div className="space-y-14">
+                <Reveal>
+                  <h2 className="text-2xl font-bold text-white">{t("caseStudy.challenge")}</h2>
+                  <p className="mt-4 text-base leading-relaxed text-zinc-300">{cs.challenge}</p>
+                </Reveal>
+
+                <Reveal>
+                  <h2 className="text-2xl font-bold text-white">{t("caseStudy.approach")}</h2>
+                  <ol className="mt-6 space-y-4">
+                    {cs.approach.map((step, i) => (
+                      <li key={step.title} className="flex gap-5 rounded-3xl border border-line bg-surface p-6">
+                        <span className="font-mono text-sm text-accent">{String(i + 1).padStart(2, "0")}</span>
+                        <div>
+                          <h3 className="font-semibold text-white">{step.title}</h3>
+                          <p className="mt-2 text-sm leading-relaxed text-zinc-400">{step.text}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </Reveal>
+
+                <Reveal>
+                  <h2 className="text-2xl font-bold text-white">{t("caseStudy.outcome")}</h2>
+                  <ul className="mt-6 space-y-3">
+                    {cs.outcome.map((o) => (
+                      <li
+                        key={o}
+                        className="flex gap-4 rounded-2xl border border-accent/30 bg-accent/[0.06] p-5 text-sm leading-relaxed text-zinc-200"
+                      >
+                        <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-lime text-black">
+                          <Check size={14} />
+                        </span>
+                        <span>{o}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </div>
+            ) : (
+              <Reveal>
+                {bullets?.length > 0 && (
+                  <>
+                    <h2 className="text-2xl font-bold text-white">{t("projects.highlights")}</h2>
+                    <ul className="mt-6 space-y-4">
+                      {bullets.map((bullet, i) => (
+                        <li
+                          key={`${project.slug}-bullet-${i}`}
+                          className="flex gap-4 rounded-2xl border border-line bg-surface p-5 text-sm leading-relaxed text-zinc-300"
+                        >
+                          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent">
+                            <Check size={14} />
+                          </span>
+                          <span>{bullet}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+              </Reveal>
             )}
-          </Reveal>
+          </div>
 
           <Reveal delay={0.1} className="lg:sticky lg:top-24 lg:self-start">
+            {hasCaseStudy && (
+              <div className="mb-5 rounded-3xl border border-line bg-surface p-6">
+                <h2 className="text-lg font-bold text-white">{t("caseStudy.role")}</h2>
+                <p className="mt-3 font-medium text-lime">{cs.role}</p>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-400">{cs.context}</p>
+              </div>
+            )}
             <div className="rounded-3xl border border-line bg-surface p-6">
               <h2 className="text-lg font-bold text-white">{t("projects.techStack")}</h2>
               <div className="mt-4 flex flex-wrap gap-2">
