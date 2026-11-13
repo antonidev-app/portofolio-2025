@@ -26,7 +26,7 @@ export default function ExperienceSection() {
   return (
     <section id="experience" className="border-y border-line bg-surface/40 scroll-mt-24">
       <div className="mx-auto max-w-6xl px-6 py-24">
-        <SectionHeading index="02 / EXPERIENCE" title={t("sections.experience")} />
+        <SectionHeading title={t("sections.experience")} />
 
         <div className="relative mt-12 ml-2 border-l border-line pl-8 sm:ml-0 sm:pl-10">
           {groups.map((group, gi) => {

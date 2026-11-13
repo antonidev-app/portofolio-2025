@@ -79,7 +79,7 @@ export default function AskMeSection() {
 
   return (
     <section id="ask-me" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-24">
-      <SectionHeading index="04 / AI" title={t("sections.askMe")}>
+      <SectionHeading title={t("sections.askMe")}>
         {t("askMe.intro")}
       </SectionHeading>
 

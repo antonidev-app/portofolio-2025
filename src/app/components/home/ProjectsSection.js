@@ -20,7 +20,6 @@ export default function ProjectsSection() {
   return (
     <section id="projects" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-24">
       <SectionHeading
-        index="03 / WORK"
         title={t("sections.projects")}
         action={
           <Link href="/projects" className="text-sm text-zinc-400 hover:text-white">

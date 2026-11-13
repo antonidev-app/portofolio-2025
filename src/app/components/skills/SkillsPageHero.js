@@ -5,5 +5,5 @@ import PageHero from "../ui/PageHero";
 
 export default function SkillsPageHero() {
   const { t } = useTranslation();
-  return <PageHero eyebrow="TECH STACK" title={t("sections.skills")} description={t("pages.skillsDesc")} />;
+  return <PageHero title={t("sections.skills")} description={t("pages.skillsDesc")} />;
 }

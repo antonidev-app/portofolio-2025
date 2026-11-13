@@ -12,7 +12,7 @@ export default function AboutSection() {
 
   return (
     <section id="about" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-24">
-      <SectionHeading index="01 / ABOUT" title={t("about.title")}>
+      <SectionHeading title={t("about.title")}>
         {t("about.subtitle")}
       </SectionHeading>
 

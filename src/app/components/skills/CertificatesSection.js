@@ -14,7 +14,7 @@ export default function CertificatesSection() {
   return (
     <section id="certificates" className="border-t border-line bg-surface/40 scroll-mt-24">
       <div className="mx-auto max-w-6xl px-6 py-20">
-        <SectionHeading index="CREDENTIALS" title={t("sections.certificates")}>
+        <SectionHeading title={t("sections.certificates")}>
           {t("pages.certificatesDesc")}
         </SectionHeading>
 
