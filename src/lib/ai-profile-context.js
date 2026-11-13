@@ -40,8 +40,7 @@ function formatProjects(list, label) {
 }
 
 function formatEducation() {
-  return education.map((e) => `- ${e.degree}, ${e.school} (${e.startYear} – ${e.endYear})`).join("
-");
+  return education.map((e) => `- ${e.degree}, ${e.school} (${e.startYear} – ${e.endYear})`).join("\n");
 }
 
 function formatCertificates() {
