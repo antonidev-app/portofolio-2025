@@ -15,7 +15,7 @@ export const personalProjects = [
       "Containerized the application with Docker and configured CI/CD pipelines for automated deployment.",
       "Deployed and maintained the application on a VPS, including server configuration, SSL, reverse proxy, and production monitoring.",
     ],
-    image: "/images/grinstock.png",
+    image: "/images/grinstock.webp",
   },
   {
     slug: "ai-resume-builder",
@@ -31,7 +31,7 @@ export const personalProjects = [
       "Integrated AI workflows to rewrite professional summaries, improve bullet points, and optimize resumes based on ATS keywords.",
       "Built a responsive resume editor with live preview, reusable components, and scalable state management using Zustand.",
     ],
-    image: "/images/ai-resume-builder.png",
+    image: "/images/ai-resume-builder.webp",
   },
   {
     slug: "live-gallery-photo-app",
