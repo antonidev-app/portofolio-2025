@@ -34,6 +34,23 @@ export const personalProjects = [
     image: "/images/ai-resume-builder.webp",
   },
   {
+    slug: "ai-clipper",
+    title: "AI Clipper — Video to Short-form Clips CLI",
+    tech: ["Python", "faster-whisper", "OpenCV", "yt-dlp", "FFmpeg", "Anthropic API", "OpenAI API", "Git"],
+    repo: "",
+    demo: "",
+    titleKey: "personalProjects.items.ai-clipper.title",
+    descriptionKey: "personalProjects.items.ai-clipper.desc",
+    bulletsKey: "personalProjects.items.ai-clipper.bullets",
+    bullets: [
+      "Built a command-line tool that turns long videos (podcasts, streams, tutorials) into vertical 9:16 clips for TikTok, Reels and YouTube Shorts.",
+      "Transcribes with faster-whisper, asks an LLM (Gemini, OpenAI, Claude or local Ollama) to pick highlights, and downloads only the transcript and the chosen sections, never the full video.",
+      "Reframes clips to 9:16 so the camera follows the speaker (OpenCV face detection), burns in karaoke-style captions, and generates a thumbnail, titles, captions and hashtags per clip.",
+      "Added a performance log so posted clips can be tracked and compared by title style and duration.",
+    ],
+    image: "/images/ai-clipper.webp",
+  },
+  {
     slug: "live-gallery-photo-app",
     title: "Live Gallery Photo App",
     tech: ["React Native", "TypeScript", "Expo", "Node.js", "Cloudflare Workers", "Hono", "D1 (SQLite)", "R2 (S3-compatible)"],

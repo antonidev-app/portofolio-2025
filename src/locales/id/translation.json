@@ -89,18 +89,19 @@
     "details": "Detail",
     "backToProjects": "Kembali ke proyek",
     "items": {
-        "natcamp": {
-          "title": "NatCamp — Platform Booking Campsite & Homestay",
-          "desc": "Marketplace booking campsite, glamping, dan homestay di seluruh Malaysia, dengan pengalaman guest, host, dan admin dalam bahasa Inggris, Indonesia, dan Melayu.",
-          "bullets": [
-            "Membangun panel admin end to end: matriks role dan permission dengan role sales & marketing, dashboard dengan total per rentang tanggal dan grafik, antrean kerja \"perlu perhatian\" dengan badge sidebar langsung, log aktivitas, dan ekspor persetujuan legal.",
-            "Menambah kebijakan Terms, Privacy, dan Refund yang berversi dan dapat diedit serta dipublikasikan admin, mencatat setiap persetujuan pengguna, dan meminta persetujuan ulang saat versi baru terbit.",
-            "Membuat platform multi-bahasa dan multi-mata uang (Inggris, Indonesia, Melayu): email terjemahan, harga sesuai mata uang listing, pajak, invoice, dan pengecekan bank payout.",
-            "Merilis harga berdasarkan hari libur nasional dan sekolah Malaysia di kalender host, dengan deteksi long weekend dan aksi \"terapkan harga libur\".",
-            "Memindahkan test suite dan CI ke PostgreSQL dan PHP 8.4, memperbaiki bug pencarian dan zona waktu khusus Postgres, serta menyiapkan git hooks dan GitHub Actions.",
-            "Menyatukan UI guest, host, dan admin dalam satu design system, serta memecah halaman besar menjadi komponen per bagian."
-          ]
-        },
+      "natcamp": {
+        "title": "NatCamp — Platform Booking Campsite & Homestay",
+        "desc": "Marketplace booking campsite, glamping, dan homestay di seluruh Malaysia, dengan pengalaman guest, host, dan admin dalam bahasa Inggris, Indonesia, dan Melayu.",
+        "bullets": [
+          "Membangun panel admin end to end: matriks role dan permission dengan role sales & marketing, dashboard dengan total per rentang tanggal dan grafik, antrean kerja \"perlu perhatian\" dengan badge sidebar langsung, log aktivitas, dan ekspor persetujuan legal.",
+          "Menambah kebijakan Terms, Privacy, dan Refund yang berversi dan dapat diedit serta dipublikasikan admin, mencatat setiap persetujuan pengguna, dan meminta persetujuan ulang saat versi baru terbit.",
+          "Membuat platform multi-bahasa dan multi-mata uang (Inggris, Indonesia, Melayu): email terjemahan, harga sesuai mata uang listing, pajak, invoice, dan pengecekan bank payout.",
+          "Merilis harga berdasarkan hari libur nasional dan sekolah Malaysia di kalender host, dengan deteksi long weekend dan aksi \"terapkan harga libur\".",
+          "Memindahkan test suite dan CI ke PostgreSQL dan PHP 8.4, memperbaiki bug pencarian dan zona waktu khusus Postgres, serta menyiapkan git hooks dan GitHub Actions.",
+          "Menyatukan UI guest, host, dan admin dalam satu design system, serta memecah halaman besar menjadi komponen per bagian.",
+          "Menjalankan putaran end-to-end testing di alur guest, host, dan admin, melaporkan temuan sebagai tiket, dan memperbaiki banyak di antaranya langsung di kode."
+        ]
+      },
       "jod-board": {
         "title": "Jod — Jod Board",
         "desc": "Platform web pencarian kerja paruh waktu, gig, dan penuh waktu di Singapura, dengan fokus pada pekerja blue-collar, menawarkan asuransi dan poin reward untuk gig worker setiap pekerjaan selesai.",
@@ -116,7 +117,9 @@
         "bullets": [
           "Meningkatkan alur kerja real-time (clock-in/out, pembaruan pekerjaan) untuk sinkronisasi tugas yang lebih akurat di layar mobile React Native, mendukung deep linking dan sinkronisasi alur kerja yang mendukung offline.",
           "Memperkuat keamanan aplikasi mobile dengan secure storage dan SSL pinning untuk pengiriman aplikasi React Native yang lebih aman.",
-          "Merefaktor modul-modul utama untuk mengurangi crash dan meningkatkan stabilitas."
+          "Merefaktor modul-modul utama untuk mengurangi crash dan meningkatkan stabilitas.",
+          "Memperbaiki crash saat peluncuran di iOS dengan mengadopsi UIScene lifecycle, dan menunda pekerjaan startup dengan requestIdleCallback agar main thread tetap responsif.",
+          "Merilis penempatan kampanye iklan internal di aplikasi mobile."
         ]
       },
       "getride-car": {
@@ -126,6 +129,17 @@
           "Mengembangkan alur rental, chat real-time, dan manajemen pesanan di Bali dan Singapura.",
           "Mengoptimalkan performa startup sebesar 30% melalui bundle splitting dan asset caching, meningkatkan kualitas aplikasi dan responsivitas aplikasi mobile.",
           "Meningkatkan stabilitas integrasi API melalui koordinasi yang lebih erat dengan tim backend terkait struktur data."
+        ]
+      },
+      "getride-v2": {
+        "title": "Get&Ride v2 — Rewrite Aplikasi Rental Mobil (Dalam Pengembangan)",
+        "desc": "Rewrite total aplikasi customer Get&Ride dengan Expo dan Expo Router. Saat ini dalam pengembangan dan belum dipublikasikan ke Play Store maupun App Store.",
+        "bullets": [
+          "Membangun ulang aplikasi customer dari nol dengan Expo (SDK 54) dan Expo Router, arsitektur berbasis fitur, TanStack Query, Zustand, React Hook Form, dan Zod. Aplikasi masih dalam pengembangan dan belum rilis di store.",
+          "Menjadi kontributor terbesar dalam rewrite ini, dengan lebih dari separuh commit.",
+          "Membangun alur booking airport transfer dan car charter, dengan dan tanpa driver, termasuk verifikasi dokumen, location picker, dan langkah pembayaran.",
+          "Menambah dukungan multi-bahasa (termasuk Mandarin) dan harga multi-mata uang di balik feature flag.",
+          "Menyiapkan unit test Jest, alur end-to-end Maestro, Storybook, serta pipeline GitHub Actions berbasis tag yang memisahkan build native (EAS) dari update over-the-air."
         ]
       },
       "getride-driver": {
@@ -200,6 +214,16 @@
           "Membangun resume builder berbasis AI yang membantu pengguna membuat resume ramah ATS yang disesuaikan untuk masing-masing deskripsi pekerjaan.",
           "Mengintegrasikan alur kerja AI untuk menulis ulang ringkasan profesional, memperbaiki poin-poin bullet, dan mengoptimalkan resume berdasarkan kata kunci ATS.",
           "Membangun editor resume yang responsif dengan live preview, komponen reusable, dan state management yang scalable menggunakan Zustand."
+        ]
+      },
+      "ai-clipper": {
+        "title": "AI Clipper — CLI Video ke Klip Pendek",
+        "desc": "Tool command-line yang menemukan bagian terbaik dari video panjang dengan AI dan merendernya menjadi klip vertikal 9:16 dengan caption.",
+        "bullets": [
+          "Membangun tool command-line yang mengubah video panjang (podcast, live stream, tutorial) menjadi klip vertikal 9:16 untuk TikTok, Reels, dan YouTube Shorts.",
+          "Transkripsi dengan faster-whisper, meminta LLM (Gemini, OpenAI, Claude, atau Ollama lokal) memilih bagian terbaik, dan hanya mengunduh transkrip serta bagian yang dipilih, tidak pernah video penuh.",
+          "Mengubah klip ke 9:16 dengan kamera yang mengikuti pembicara (deteksi wajah OpenCV), menempelkan caption gaya karaoke, serta membuat thumbnail, judul, caption, dan hashtag untuk tiap klip.",
+          "Menambah log performa agar klip yang sudah diposting bisa dilacak dan dibandingkan berdasarkan gaya judul dan durasi."
         ]
       },
       "live-gallery-photo-app": {
@@ -325,39 +349,39 @@
     "outcome": "Hasil",
     "role": "Peran saya",
     "items": {
-        "natcamp": {
-          "role": "Full-stack Developer (Laravel + React)",
-          "context": "Proyek tim · bekerja dengan backend developer, product, dan QA berdasarkan backlog tiket",
-          "challenge": "NatCamp memungkinkan tamu mencari dan memesan campsite, glamping, dan homestay di Malaysia, host mengelola listing dan payout, dan admin mengoperasikan marketplace. Platform harus berjalan dalam tiga bahasa dan beberapa mata uang, menghitung harga dengan benar di sekitar hari libur lokal, menjaga catatan legal dapat diaudit, dan tetap mudah dioperasikan admin non-teknis.",
-          "approach": [
-            {
-              "title": "Operasional admin",
-              "text": "Membangun matriks role dan permission, dashboard dengan total per rentang tanggal dan grafik garis, antrean kerja yang menghitung apa yang menunggu admin (di-cache semenit) dan menampilkannya sebagai badge sidebar, plus log aktivitas dan penanganan tiket."
-            },
-            {
-              "title": "Legal dan kepatuhan",
-              "text": "Menyimpan Terms, Privacy, dan Refund policy sebagai versi, memungkinkan admin mengedit dan mempublikasikannya, mencatat setiap persetujuan pengguna, meminta persetujuan ulang untuk versi baru, dan mengekspor persetujuan ke CSV."
-            },
-            {
-              "title": "Bahasa dan mata uang",
-              "text": "Melengkapi bahasa Melayu, menjadikan Inggris default dan mengingat pilihan pengguna, memisahkan bahasa dari mata uang, dan membuat email, invoice, pajak, tanggal, serta bank payout mengikuti bahasa dan mata uang listing."
-            },
-            {
-              "title": "Harga hari libur",
-              "text": "Menambah tabel hari libur Malaysia dengan libur sekolah per kelompok dan deteksi long weekend, menandainya di kalender harga host, dan menambah aksi terapkan harga libur yang melewati tanggal yang diblokir."
-            },
-            {
-              "title": "Kualitas dan delivery",
-              "text": "Menjalankan test suite di PostgreSQL, memperbaiki pencarian case-insensitive dan default zona waktu, menstandarkan PHP 8.4, dan menyiapkan git hooks serta GitHub Actions. Menyatukan UI guest, host, dan admin dalam satu design system dan memecah halaman besar menjadi file per bagian."
-            }
-          ],
-          "outcome": [
-            "Platform live di natcamp.com untuk tamu, host, dan admin.",
-            "Admin langsung melihat apa yang perlu ditindak, dengan akses berbasis role untuk tiap area.",
-            "Harga, email, dan invoice mengikuti bahasa dan mata uang tiap listing.",
-            "Persetujuan legal yang dapat diaudit dan pipeline CI yang lebih cepat dan konsisten."
-          ]
-        },
+      "natcamp": {
+        "role": "Freelance Full-stack Developer & QA (Laravel + React)",
+        "context": "Proyek freelance · pengembangan full-stack dan end-to-end testing, bekerja dengan backend developer utama dan tim product",
+        "challenge": "NatCamp memungkinkan tamu mencari dan memesan campsite, glamping, dan homestay di Malaysia, host mengelola listing dan payout, dan admin mengoperasikan marketplace. Platform harus berjalan dalam tiga bahasa dan beberapa mata uang, menghitung harga dengan benar di sekitar hari libur lokal, menjaga catatan legal dapat diaudit, dan tetap mudah dioperasikan admin non-teknis.",
+        "approach": [
+          {
+            "title": "Operasional admin",
+            "text": "Membangun matriks role dan permission, dashboard dengan total per rentang tanggal dan grafik garis, antrean kerja yang menghitung apa yang menunggu admin (di-cache semenit) dan menampilkannya sebagai badge sidebar, plus log aktivitas dan penanganan tiket."
+          },
+          {
+            "title": "Legal dan kepatuhan",
+            "text": "Menyimpan Terms, Privacy, dan Refund policy sebagai versi, memungkinkan admin mengedit dan mempublikasikannya, mencatat setiap persetujuan pengguna, meminta persetujuan ulang untuk versi baru, dan mengekspor persetujuan ke CSV."
+          },
+          {
+            "title": "Bahasa dan mata uang",
+            "text": "Melengkapi bahasa Melayu, menjadikan Inggris default dan mengingat pilihan pengguna, memisahkan bahasa dari mata uang, dan membuat email, invoice, pajak, tanggal, serta bank payout mengikuti bahasa dan mata uang listing."
+          },
+          {
+            "title": "Harga hari libur",
+            "text": "Menambah tabel hari libur Malaysia dengan libur sekolah per kelompok dan deteksi long weekend, menandainya di kalender harga host, dan menambah aksi terapkan harga libur yang melewati tanggal yang diblokir."
+          },
+          {
+            "title": "Kualitas dan delivery",
+            "text": "Menjalankan test suite di PostgreSQL, memperbaiki pencarian case-insensitive dan default zona waktu, menstandarkan PHP 8.4, dan menyiapkan git hooks serta GitHub Actions. Juga menjalankan putaran QA end-to-end di staging dan memperbaiki masalah yang ditemukan. Menyatukan UI guest, host, dan admin dalam satu design system dan memecah halaman besar menjadi file per bagian."
+          }
+        ],
+        "outcome": [
+          "Platform live di natcamp.com untuk tamu, host, dan admin.",
+          "Admin langsung melihat apa yang perlu ditindak, dengan akses berbasis role untuk tiap area.",
+          "Harga, email, dan invoice mengikuti bahasa dan mata uang tiap listing.",
+          "Persetujuan legal yang dapat diaudit dan pipeline CI yang lebih cepat dan konsisten."
+        ]
+      },
       "jod": {
         "role": "Mobile Developer (React Native)",
         "context": "Aptus Technologies (Jod) · tim lintas fungsi bersama product, design, dan engineering",
