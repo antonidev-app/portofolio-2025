@@ -138,6 +138,7 @@ export const projects = [
   },
   {
     slug: "sis",
+    caseStudy: true,
     title: "SIS - Sistem Informasi Servis Twincom",
     tech: ["JavaScript", "React JS", "PHP", "Laravel", "MySQL", "Redux", "CI/CD"],
     repo: "#",
@@ -156,6 +157,7 @@ export const projects = [
   },
   {
     slug: "kbm-digital",
+    caseStudy: true,
     title: "KBM Digital",
     tech: ["React.js", "Next.js", "Laravel", "PostgreSQL", "Docker", "CI/CD", "Git", "Tailwind CSS"],
     repo: "#",
@@ -167,6 +169,8 @@ export const projects = [
       "Designed and developed a web-based management system from scratch to streamline mosque and Islamic learning center (TPA) operations.",
       "Built modules for managing teachers, students, classes, attendance, schedules, and learning activities.",
       "Implemented secure authentication and role-based access control (RBAC) for administrators, teachers, and staff.",
+      "Added an AI assistant that extracts attendance from teachers' messages through a swappable driver (Anthropic or OpenAI), plus WhatsApp announcements with a delivery log.",
+      "Deployed with Docker on a VPS with database backups and CI/CD.",
     ],
     image: "/images/kbm-digital.webp",
     featured: false,
