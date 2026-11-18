@@ -89,18 +89,19 @@
     "details": "Details",
     "backToProjects": "Back to projects",
     "items": {
-        "natcamp": {
-          "title": "NatCamp — Campsite & Homestay Booking Platform",
-          "desc": "Booking marketplace for campsites, glamping and homestays across Malaysia, with guest, host and admin experiences in English, Indonesian and Malay.",
-          "bullets": [
-            "Built the admin panel end to end: role-and-permission matrix with a sales & marketing role, a dashboard with date-range totals and charts, a \"needs your attention\" work queue with live sidebar badges, activity logs and legal-acceptance exports.",
-            "Added versioned Terms, Privacy and Refund policies that admins edit and publish, record each user's acceptance, and ask users to re-accept when a new version goes live.",
-            "Made the platform multi-language and multi-currency (English, Indonesian, Malay): translated emails, listing-currency pricing, taxes, invoices and payout bank checks.",
-            "Shipped Malaysia public and school holiday pricing on the host calendar, with long-weekend detection and an \"apply holiday price\" action.",
-            "Moved the test suite and CI to PostgreSQL and PHP 8.4, fixed Postgres-specific search and timezone bugs, and set up git hooks and GitHub Actions.",
-            "Unified the guest, host and admin UIs on one design system, and split oversized pages into per-section components."
-          ]
-        },
+      "natcamp": {
+        "title": "NatCamp — Campsite & Homestay Booking Platform",
+        "desc": "Booking marketplace for campsites, glamping and homestays across Malaysia, with guest, host and admin experiences in English, Indonesian and Malay.",
+        "bullets": [
+          "Built the admin panel end to end: role-and-permission matrix with a sales & marketing role, a dashboard with date-range totals and charts, a \"needs your attention\" work queue with live sidebar badges, activity logs and legal-acceptance exports.",
+          "Added versioned Terms, Privacy and Refund policies that admins edit and publish, record each user's acceptance, and ask users to re-accept when a new version goes live.",
+          "Made the platform multi-language and multi-currency (English, Indonesian, Malay): translated emails, listing-currency pricing, taxes, invoices and payout bank checks.",
+          "Shipped Malaysia public and school holiday pricing on the host calendar, with long-weekend detection and an \"apply holiday price\" action.",
+          "Moved the test suite and CI to PostgreSQL and PHP 8.4, fixed Postgres-specific search and timezone bugs, and set up git hooks and GitHub Actions.",
+          "Unified the guest, host and admin UIs on one design system, and split oversized pages into per-section components.",
+          "Ran end-to-end testing rounds across the guest, host and admin flows, reported the findings as tickets, and fixed many of them in code."
+        ]
+      },
       "jod-board": {
         "title": "Jod — Jod Board",
         "desc": "Job-search web platform for part-time, gig, and full-time jobs in Singapore, with a focus on blue-collar workers, offering insurance and rewards points for gig workers after each completed job.",
@@ -116,7 +117,9 @@
         "bullets": [
           "Improved real-time workflows (clock-in/out, job updates) for more accurate task synchronization across React Native mobile screens, supporting deep linking and offline-capable workflow synchronization.",
           "Strengthened mobile app security with secure storage and SSL pinning for safer React Native app delivery.",
-          "Refactored major modules to reduce crashes and improve stability."
+          "Refactored major modules to reduce crashes and improve stability.",
+          "Fixed an iOS launch crash by adopting the UIScene lifecycle, and deferred startup work with requestIdleCallback to keep the main thread responsive.",
+          "Shipped internal ads campaign placement in the mobile app."
         ]
       },
       "getride-car": {
@@ -126,6 +129,17 @@
           "Delivered rental flows, real-time chat, and order management across Bali and Singapore.",
           "Optimized startup performance by 30% through bundle splitting and asset caching, improving app quality and mobile app responsiveness.",
           "Improved API integration stability through closer coordination on data structures with backend teams."
+        ]
+      },
+      "getride-v2": {
+        "title": "Get&Ride v2 — Car Rental App Rewrite (In Development)",
+        "desc": "Ground-up rewrite of the Get&Ride customer app on Expo and Expo Router. Currently in development and not yet published to the Play Store or App Store.",
+        "bullets": [
+          "Rebuilt the customer app from scratch on Expo (SDK 54) and Expo Router with a feature-based architecture, TanStack Query, Zustand, React Hook Form and Zod. The app is still in development and not yet on the stores.",
+          "Was the largest contributor to the rewrite, with more than half of its commits.",
+          "Built booking flows for airport transfer and car charter, with and without a driver, including document verification, location pickers and payment steps.",
+          "Added multi-language support (including Chinese) and multi-currency pricing behind feature flags.",
+          "Set up Jest tests, Maestro end-to-end flows, Storybook and a tag-based GitHub Actions pipeline that separates native builds (EAS) from over-the-air updates."
         ]
       },
       "getride-driver": {
@@ -159,7 +173,9 @@
         "bullets": [
           "Designed and developed a web-based management system from scratch to streamline mosque and Islamic learning center (TPA) operations.",
           "Built modules for managing teachers, students, classes, attendance, schedules, and learning activities.",
-          "Implemented secure authentication and role-based access control (RBAC) for administrators, teachers, and staff."
+          "Implemented secure authentication and role-based access control (RBAC) for administrators, teachers, and staff.",
+          "Added an AI assistant that extracts attendance from teachers' messages through a swappable driver (Anthropic or OpenAI), plus WhatsApp announcements with a delivery log.",
+          "Deployed with Docker on a VPS with database backups and CI/CD."
         ]
       },
       "citra-mutiara-ilmu": {
@@ -200,6 +216,16 @@
           "Engineered an AI-powered resume builder that helps users create ATS-friendly resumes customized for individual job descriptions.",
           "Integrated AI workflows to rewrite professional summaries, improve bullet points, and optimize resumes based on ATS keywords.",
           "Built a responsive resume editor with live preview, reusable components, and scalable state management using Zustand."
+        ]
+      },
+      "ai-clipper": {
+        "title": "AI Clipper — Video to Short-form Clips CLI",
+        "desc": "Command-line tool that finds highlights in long videos with AI and renders them as vertical 9:16 clips with captions.",
+        "bullets": [
+          "Built a command-line tool that turns long videos (podcasts, streams, tutorials) into vertical 9:16 clips for TikTok, Reels and YouTube Shorts.",
+          "Transcribes with faster-whisper, asks an LLM (Gemini, OpenAI, Claude or local Ollama) to pick highlights, and downloads only the transcript and the chosen sections, never the full video.",
+          "Reframes clips to 9:16 so the camera follows the speaker (OpenCV face detection), burns in karaoke-style captions, and generates a thumbnail, titles, captions and hashtags per clip.",
+          "Added a performance log so posted clips can be tracked and compared by title style and duration."
         ]
       },
       "live-gallery-photo-app": {
@@ -325,39 +351,101 @@
     "outcome": "Outcome",
     "role": "My role",
     "items": {
-        "natcamp": {
-          "role": "Full-stack Developer (Laravel + React)",
-          "context": "Team project · worked with a lead backend developer, product and QA on a ticketed backlog",
-          "challenge": "NatCamp lets guests find and book campsites, glamping and homestays in Malaysia, hosts run their listings and payouts, and admins operate the marketplace. It had to work in three languages and several currencies, price correctly around local holidays, keep legal records auditable, and stay easy for non-technical admins to operate.",
-          "approach": [
-            {
-              "title": "Admin operations",
-              "text": "Built the roles and permissions matrix, a dashboard with date-range totals and line charts, a work queue that counts what is waiting for an admin (cached for a minute) and shows it as sidebar badges, plus activity logs and ticket handling."
-            },
-            {
-              "title": "Legal and compliance",
-              "text": "Stored Terms, Privacy and Refund policy as versions, let admins edit and publish them, recorded every user acceptance, asked users to accept new versions again, and exported acceptances to CSV."
-            },
-            {
-              "title": "Languages and currencies",
-              "text": "Completed Malay, set English as the default and remembered the choice, separated language from currency, and made emails, invoices, taxes, dates and payout banks follow the listing's language and currency."
-            },
-            {
-              "title": "Holiday pricing",
-              "text": "Added a Malaysian holiday table with school holidays per group and long-weekend detection, marked them on the host price calendar and added an apply-holiday-price action that skips blocked dates."
-            },
-            {
-              "title": "Quality and delivery",
-              "text": "Ran the test suite on PostgreSQL, fixed case-insensitive search and timezone defaults, standardized on PHP 8.4, and set up git hooks and GitHub Actions. Unified the guest, host and admin UIs on one design system and split large pages into per-section files."
-            }
-          ],
-          "outcome": [
-            "A live platform at natcamp.com for guests, hosts and admins.",
-            "Admins see what needs action at a glance, with role-based access to each area.",
-            "Prices, emails and invoices follow each listing's language and currency.",
-            "Auditable legal acceptances and a faster, more consistent CI pipeline."
-          ]
-        },
+      "natcamp": {
+        "role": "Freelance Full-stack Developer & QA (Laravel + React)",
+        "context": "Freelance project · full-stack development and end-to-end testing, working with the lead backend developer and product team",
+        "challenge": "NatCamp lets guests find and book campsites, glamping and homestays in Malaysia, hosts run their listings and payouts, and admins operate the marketplace. It had to work in three languages and several currencies, price correctly around local holidays, keep legal records auditable, and stay easy for non-technical admins to operate.",
+        "approach": [
+          {
+            "title": "Admin operations",
+            "text": "Built the roles and permissions matrix, a dashboard with date-range totals and line charts, a work queue that counts what is waiting for an admin (cached for a minute) and shows it as sidebar badges, plus activity logs and ticket handling."
+          },
+          {
+            "title": "Legal and compliance",
+            "text": "Stored Terms, Privacy and Refund policy as versions, let admins edit and publish them, recorded every user acceptance, asked users to accept new versions again, and exported acceptances to CSV."
+          },
+          {
+            "title": "Languages and currencies",
+            "text": "Completed Malay, set English as the default and remembered the choice, separated language from currency, and made emails, invoices, taxes, dates and payout banks follow the listing's language and currency."
+          },
+          {
+            "title": "Holiday pricing",
+            "text": "Added a Malaysian holiday table with school holidays per group and long-weekend detection, marked them on the host price calendar and added an apply-holiday-price action that skips blocked dates."
+          },
+          {
+            "title": "Quality and delivery",
+            "text": "Ran the test suite on PostgreSQL, fixed case-insensitive search and timezone defaults, standardized on PHP 8.4, and set up git hooks and GitHub Actions. Also ran end-to-end QA rounds on staging and fixed the issues found. Unified the guest, host and admin UIs on one design system and split large pages into per-section files."
+          }
+        ],
+        "outcome": [
+          "A live platform at natcamp.com for guests, hosts and admins.",
+          "Admins see what needs action at a glance, with role-based access to each area.",
+          "Prices, emails and invoices follow each listing's language and currency.",
+          "Auditable legal acceptances and a faster, more consistent CI pipeline."
+        ]
+      },
+      "kbm-digital": {
+        "role": "Solo developer (end-to-end)",
+        "context": "Mosque learning program · requirements, design, development, deployment and support",
+        "challenge": "A mosque learning program ran its classes on paper and chat groups: attendance, curriculum progress, class cash and meeting minutes lived in different places, and reports took hours to compile. Teachers needed something simple on a phone, and the admins needed reports they could trust.",
+        "approach": [
+          {
+            "title": "One system for the whole program",
+            "text": "Designed the product from a blueprint of the real workflow and built a Laravel API with a Next.js admin app: users and roles, classes, programs and schedules, curriculum with per-student progress, attendance, class cash, announcements and meeting minutes."
+          },
+          {
+            "title": "AI-assisted attendance",
+            "text": "Built an assistant that extracts attendance from a teacher's message, including multi-day entries and existing dates. It sits behind a driver interface so Anthropic or OpenAI can be swapped without touching the feature."
+          },
+          {
+            "title": "WhatsApp and reports",
+            "text": "Added WhatsApp announcements with a delivery log, and PDF and Excel export and import for students, teachers and reports."
+          },
+          {
+            "title": "Deployment",
+            "text": "Containerized the stack with Docker, deployed it to a shared VPS with database backups and CI/CD, and ran the WhatsApp gateway on its own server because it needs more memory than the shared VPS can spare."
+          }
+        ],
+        "outcome": [
+          "Live in production, with 62 students, 73 guardians, 9 teachers and 11 classes on record.",
+          "244 sessions and 1,250 student attendance records logged between September and mid-November 2026.",
+          "Around 340 WhatsApp messages sent and logged, and over 1,200 curriculum items tracked.",
+          "Role-based access so each person only sees their own classes."
+        ]
+      },
+      "sis": {
+        "role": "Lead developer (end-to-end)",
+        "context": "Twincom Service Center · requirements, architecture, frontend, API, database, deployment and maintenance since 2021",
+        "challenge": "A multi-branch service center repairs thousands of devices. Each unit moves from intake to diagnosis, repair, payment, quality check and return, with spare parts, deposits, warranties and technicians involved. The business needed one system that every branch and role could trust, and it had to keep evolving with the business.",
+        "approach": [
+          {
+            "title": "The full repair lifecycle",
+            "text": "Built intake with condition, accessory and problem checklists, repair work with technician assignment and spare parts, payments with deposits and discounts, returns, delivery notes and quality checks."
+          },
+          {
+            "title": "After-sales",
+            "text": "Added customer claims, warranty and RMA handling, and a pending-services meeting view with printable reports."
+          },
+          {
+            "title": "Roles and branches",
+            "text": "Role-based access and branch filtering, so branch staff, sales and admins each see the data that belongs to them, plus an activity log."
+          },
+          {
+            "title": "Accounting integration and delivery",
+            "text": "Integrated with Accurate accounting for customers, branch warehouses and delivery orders, and set up GitHub Actions deployment to production and development servers."
+          },
+          {
+            "title": "Long-term ownership",
+            "text": "Kept shipping fixes and features for years as the business changed, from payment calculation and filters to a reworked delivery-note flow."
+          }
+        ],
+        "outcome": [
+          "Running in production with 11 branches and 160+ user accounts in the system.",
+          "About 25,000 service receipts, 28,000 customer records and 24,000 payments recorded.",
+          "More than 67,000 activity-log entries, giving the business an audit trail.",
+          "Maintained and extended continuously since 2021."
+        ]
+      },
       "jod": {
         "role": "Mobile Developer (React Native)",
         "context": "Aptus Technologies (Jod) · cross-functional team with product, design and engineering",

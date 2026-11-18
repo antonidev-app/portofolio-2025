@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lintang Luthfiantoni - Resume</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm 12mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.38; color: #1a1a1a; margin: 0; }
+  h1 { font-size: 21pt; margin: 0 0 1px; letter-spacing: .2px; }
+  .role { font-size: 11pt; color: #0f5132; font-weight: 700; margin-bottom: 4px; }
+  .contact { font-size: 9pt; color: #333; }
+  .contact a { color: #333; text-decoration: none; }
+  h2 { font-size: 10.2pt; text-transform: uppercase; letter-spacing: 1px; color: #0f5132; border-bottom: 1.2px solid #0f5132; padding-bottom: 2px; margin: 12px 0 6px; }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin-bottom: 2px; }
+  .job { margin-bottom: 8px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 10px; }
+  .title { font-weight: 700; }
+  .meta { color: #444; white-space: nowrap; }
+  .sub { color: #333; font-style: italic; margin-bottom: 2px; }
+  .skills p { margin-bottom: 2px; padding-left: 122px; text-indent: -122px; }
+  .skills b { display: inline-block; width: 122px; text-indent: 0; }
+  .proj { margin-bottom: 7px; break-inside: avoid; }
+  .tech { color: #444; font-size: 8.8pt; }
+</style>
+</head>
+<body>
+
+<h1>Lintang Luthfiantoni</h1>
+<div class="role">Full-Stack Software Engineer | React Native &amp; Web</div>
+<div class="contact">
+  Banjarbaru, Indonesia (open to remote roles) &nbsp;|&nbsp; luthfiantoni027@gmail.com &nbsp;|&nbsp; +62 821-4850-7278<br>
+  <a href="https://www.linkedin.com/in/lintang-luthfiantoni-4747a61ab/">linkedin.com/in/lintang-luthfiantoni-4747a61ab</a> &nbsp;|&nbsp;
+  <a href="https://github.com/antoniluthfi">github.com/antoniluthfi</a> &nbsp;|&nbsp;
+  <a href="https://antonidev-portofolio.vercel.app">antonidev-portofolio.vercel.app</a>
+</div>
+
+<h2>Summary</h2>
+<p>Full-stack engineer with 6+ years of experience shipping production mobile apps (React Native, Expo) and web platforms (React, Next.js, Laravel, Ruby on Rails). Delivered features for gig-work, car-rental and travel-booking products used across Singapore, Indonesia and Malaysia. Strong on maintainability, automated testing, CI/CD and release engineering. Experienced in remote work with distributed teams, and open to any time zone, including night-shift overlap with US, European and Middle Eastern teams.</p>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Languages</b> TypeScript, JavaScript, PHP, Ruby, Python, HTML, CSS</p>
+  <p><b>Mobile</b> React Native, Expo (EAS, Expo Router), Redux, Zustand, TanStack Query, Firebase, CodePush/OTA updates, Fastlane, native modules</p>
+  <p><b>Web</b> React, Next.js, React Router, Inertia.js, Tailwind CSS, Bootstrap, React Hook Form, Zod</p>
+  <p><b>Backend</b> Laravel, Ruby on Rails, Node.js, REST APIs, PostgreSQL, MySQL, Sidekiq, AWS S3, Cloudflare R2</p>
+  <p><b>Quality &amp; DevOps</b> Jest, React Testing Library, Maestro (E2E), Storybook, GitHub Actions, Docker, Sentry, Firebase Crashlytics, feature flags</p>
+  <p><b>Practices</b> Clean architecture, code review, i18n (multi-language, multi-currency), mobile security (SSL pinning, secure storage), Agile, LLM API integration</p>
+</div>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="row"><span class="title">Full Stack Developer - Aptus Technologies Pte Ltd (Jod)</span><span class="meta">May 2025 - Present</span></div>
+  <div class="sub">Singapore (Remote)</div>
+  <ul>
+    <li>Built the careers module end to end across a Ruby on Rails API and a React Router web app: certificates, education, profile-setup wizard and job bookmarks, with validation and role-aware redirects.</li>
+    <li>Delivered frontend web features for jodapp.com covering core business operations, admin workflows and responsive interfaces; integrated AWS S3 for secure file management.</li>
+    <li>Applied SEO best practices to improve search visibility and organic traffic.</li>
+    <li>Maintain the React Native app: fixed an iOS launch crash by adopting the UIScene lifecycle, deferred startup work with <i>requestIdleCallback</i> to keep the main thread responsive, and shipped internal ads campaign placement.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span class="title">Mobile Developer - Aptus Technologies Pte Ltd (Jod)</span><span class="meta">Nov 2023 - May 2025</span></div>
+  <div class="sub">Singapore (Remote)</div>
+  <ul>
+    <li>Shipped roadmap features for thousands of active gig workers (clock-in/out, job updates, deep linking) with offline-capable synchronization on iOS and Android.</li>
+    <li>Reduced unnecessary REST API calls by optimizing Redux and Context API usage; refactored legacy modules and hardened error handling to cut crashes.</li>
+    <li>Added SSL pinning and secure storage to strengthen mobile security.</li>
+    <li>Improved CI/CD reliability with automated tests, quality checks, code reviews, release workflows and versioning.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span class="title">Freelance Mobile Developer (React Native) - PT. Indo Teknologi Cemerlang</span><span class="meta">Jan 2022 - Jul 2026</span></div>
+  <div class="sub">West Jakarta, Indonesia (Remote) - Get&amp;Ride car rental (customer and driver apps, Bali and Singapore)</div>
+  <ul>
+    <li>Delivered rental flows, order management, real-time chat, driver assignment and order tracking on iOS and Android; cut app startup time by 30% through bundle splitting and asset caching.</li>
+    <li>Led the rewrite of the customer app on Expo (SDK 54) and Expo Router with a feature-based architecture, TanStack Query and Zustand (largest contributor, 577 of 1,007 commits). Added Jest tests, Maestro E2E flows, and a tag-based GitHub Actions pipeline that separates native builds (EAS) from over-the-air updates.</li>
+    <li>Built airport-transfer and car-charter booking flows, document verification, multi-language support and multi-currency pricing behind feature flags.</li>
+    <li>Agreed API data structures early with backend teams, which stabilized integrations and releases.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span class="title">Frontend Developer - PT Solusi Teknologi Nusantara</span><span class="meta">Apr 2022 - Apr 2023</span></div>
+  <div class="sub">West Jakarta, Indonesia (Remote)</div>
+  <ul>
+    <li>Built responsive, mobile-first UI components with React.js and Tailwind CSS; refactored legacy components into modular hooks.</li>
+    <li>Improved rendering performance on key pages for low-end devices.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span class="title">Freelance Mobile Developer - PT Sentra Aktiva Indonesia</span><span class="meta">Dec 2021 - Mar 2022</span></div>
+  <div class="sub">West Jakarta, Indonesia (Remote)</div>
+  <ul>
+    <li>Built push notifications, real-time updates and deep linking; improved stability with better caching and data-fetching strategies.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span class="title">Fullstack Web Developer - CV Twin Group</span><span class="meta">Jul 2020 - Jan 2022</span></div>
+  <div class="sub">Banjarbaru, Indonesia (On-site)</div>
+  <ul>
+    <li>Built full-stack modules with React.js, Laravel and MySQL for service tracking, stock monitoring and financial reporting.</li>
+    <li>Improved backend-frontend communication for a 25% improvement in system performance; automated report generation, cutting manual processing time by 40%.</li>
+  </ul>
+</div>
+
+<h2>Selected Projects</h2>
+
+<div class="proj">
+  <div class="row"><span class="title">NatCamp - Campsite &amp; Homestay Booking Platform (Freelance)</span><span class="meta"><a href="https://natcamp.com" style="color:#444;text-decoration:none">natcamp.com</a></span></div>
+  <div class="tech">Laravel, React, Inertia.js, TypeScript, PostgreSQL, Tailwind CSS, GitHub Actions</div>
+  <ul>
+    <li>Full-stack development and end-to-end QA on a Malaysian marketplace: admin roles and permissions, work-queue dashboard, versioned legal documents with recorded acceptances, and Malaysian public and school holiday pricing.</li>
+    <li>Made the platform multi-language (EN, ID, MS) and multi-currency; moved the test suite and CI to PostgreSQL and PHP 8.4.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="row"><span class="title">KBM Digital - Learning Management for a Mosque Education Center</span><span class="meta"><a href="https://kbmdigital.my.id" style="color:#444;text-decoration:none">kbmdigital.my.id</a></span></div>
+  <div class="tech">Laravel, Next.js, TypeScript, PostgreSQL, Docker, Cloudflare R2, GitHub Actions</div>
+  <ul>
+    <li>Designed and built the system from scratch: attendance, classes, curriculum, finance, announcements, PDF/Excel export, and role-based access control.</li>
+    <li>Added an AI assistant that extracts attendance from free text through a provider-agnostic driver (Anthropic or OpenAI), and WhatsApp notifications; deployed with Docker on a VPS with CI/CD.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="row"><span class="title">Grinstock - Inventory Management SaaS</span><span class="meta"><a href="https://grinstock.com" style="color:#444;text-decoration:none">grinstock.com</a></span></div>
+  <div class="tech">Next.js, TypeScript, Node.js, Prisma, PostgreSQL, Docker</div>
+  <ul>
+    <li>Built a multi-role inventory SaaS with real-time stock tracking, order management and RBAC; containerized it, set up CI/CD, and run it on a VPS with SSL and a reverse proxy.</li>
+  </ul>
+</div>
+
+<div class="proj">
+  <div class="row"><span class="title">AI Clipper - CLI that turns long videos into 9:16 clips</span><span class="meta">Personal project</span></div>
+  <div class="tech">Python, faster-whisper, OpenCV, yt-dlp, FFmpeg, LLM APIs</div>
+  <ul>
+    <li>Transcribes a video, asks an LLM (Gemini, OpenAI, Claude or local Ollama) for highlights, then renders vertical clips with speaker-following reframing and burned-in captions.</li>
+  </ul>
+</div>
+
+<h2>Education &amp; Certifications</h2>
+<div class="row"><span><span class="title">Bachelor's Degree in Information Systems</span> - Universitas Terbuka (Open University)</span><span class="meta">2020 - 2024</span></div>
+<p style="margin-top:4px">Coursera: React Native; Mobile Development and JavaScript; Principles of UI/UX Design; Version Control; Android and Kotlin courses.</p>
+<p><span class="title">Languages:</span> Indonesian (native), English (professional working proficiency)</p>
+
+</body>
+</html>
