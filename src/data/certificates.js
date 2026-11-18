@@ -5,7 +5,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2023-05",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/R26UE26ZV7QV",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "mobile-development-javascript",
@@ -13,7 +13,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2023-04",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/FBAS47KPBSXR",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "working-with-data-android",
@@ -21,7 +21,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2023-03",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/L7Q2AWA2NGYM",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "advanced-programming-kotlin",
@@ -29,7 +29,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2023-02",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/ACLYNF3U8M8R",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "create-ui-android-studio",
@@ -37,7 +37,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2023-01",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/6LDCPZM2DQWM",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "principles-ui-ux-design",
@@ -45,7 +45,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2023-01",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/Y2D5X42LKCB5",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "programming-fundamentals-kotlin",
@@ -53,7 +53,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2022-12",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/MZGGFQZNA52",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "intro-android-mobile-dev",
@@ -61,7 +61,7 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2022-11",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/73H8ZZXJ28S7",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
   {
     slug: "version-control",
@@ -69,6 +69,6 @@ export const certificates = [
     issuer: "Coursera",
     issueDate: "2022-11",
     credentialUrl: "https://www.coursera.org/account/accomplishments/certificate/ZVYVAN7AL8YP",
-    image: "/images/meta.png",
+    image: "/images/meta.webp",
   },
 ];
