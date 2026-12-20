@@ -14,7 +14,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE: ghcr.io/antoniluthfi/portofolio-2025
+  IMAGE: ghcr.io/antonidev-app/portofolio-2025
 
 jobs:
   # The image is built on GitHub's runner; the VPS is shared with other live
