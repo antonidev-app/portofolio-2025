@@ -1,6 +1,7 @@
 import { Fira_Code, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import I18nProvider from './i18n-provider';
+import { SITE_URL } from "../lib/site";
 
 const firaCode = Fira_Code({
   variable: "--font-fira-code",
@@ -13,16 +14,17 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
   description: "Full-stack engineer specializing in React Native, React/Next.js, and Ruby on Rails/Laravel, with a strong focus on maintainability, automated testing, and CI/CD pipelines across mobile and web.",
   openGraph: {
     title: "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
     description: "Portfolio: full-stack & mobile projects, case studies, and technical stack.",
-    url: "https://antonidev-portofolio.vercel.app",
+    url: SITE_URL,
     siteName: "Antonidev",
     images: [
       {
-        url: "https://antonidev-portofolio.vercel.app/og-cover.png",
+        url: `${SITE_URL}/og-cover.png`,
         width: 1200,
         height: 630,
         alt: "Lintang Portfolio"
@@ -35,10 +37,10 @@ export const metadata = {
     card: "summary_large_image",
     title: "Lintang Luthfiantoni — Full Stack Engineer | React Native Developer | Frontend Developer",
     description: "Full-stack & React Native apps, performance, CI/CD.",
-    images: ["https://antonidev-portofolio.vercel.app/og-cover.png"]
+    images: [`${SITE_URL}/og-cover.png`]
   },
   alternates: {
-    canonical: "https://antonidev-portofolio.vercel.app"
+    canonical: "/"
   }
 };
 
