@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+.github
+.env*
+deploy
+README.md
+resume
