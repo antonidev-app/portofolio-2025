@@ -10,6 +10,7 @@ import AskMeSection from "./components/home/AskMeSection";
 import ContactsSection from "./components/home/ContactsSection";
 import Footer from "./components/home/Footer";
 import Script from "next/script";
+import { SITE_URL } from "../lib/site";
 
 export default function Home() {
   return (
@@ -36,7 +37,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "Person",
             "name": "Lintang Luthfiantoni",
-            "url": "https://antonidev-portofolio.vercel.app",
+            "url": SITE_URL,
             "jobTitle": "Full Stack Engineer | React Native Developer | Frontend Developer",
             "knowsAbout": ["React Native", "React", "Next.js", "TypeScript", "Ruby on Rails", "CI/CD", "Firebase"],
             "sameAs": [
