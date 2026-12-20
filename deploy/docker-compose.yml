@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/antoniluthfi/portofolio-2025:latest
+    image: ghcr.io/antonidev-app/portofolio-2025:latest
     container_name: portofolio-app
     restart: unless-stopped
     env_file:
